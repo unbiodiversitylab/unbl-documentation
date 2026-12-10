@@ -23,11 +23,11 @@ translation_status: machine
 
 2. Dans la légende, dans le coin inférieur gauche de la carte, cliquez sur l'icône ![Informations](images/icons/info-icon.png){.inline-icon} à côté du nom de l'ensemble de données.
 
-    ![Indice d'Intégrité de la Biodiversité (BII) dans la légende, informations repliées et icône d'informations mise en évidence](images/find-layer-info-01.png)
+    ![Indice d'Intégrité de la Biodiversité (BII) dans la légende, informations repliées et icône d'informations mise en évidence](images/find-layer-info-01.png){style="width:475px !important"}
 
     Les informations s'affichent dans la légende, sous le nom.
 
-    ![Informations sur l'Indice d'Intégrité de la Biodiversité (BII) dépliées dans la légende, avec l'icône d'informations mise en évidence](images/find-layer-info-02.png)
+    ![Informations sur l'Indice d'Intégrité de la Biodiversité (BII) dépliées dans la légende, avec l'icône d'informations mise en évidence](images/find-layer-info-02.png){style="width:475px !important"}
 
 3. Lisez les informations, en faisant défiler la légende vers le bas si nécessaire. Selon l'ensemble de données, elles comprennent :
 

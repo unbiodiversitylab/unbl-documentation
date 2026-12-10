@@ -18,11 +18,11 @@
 
 2. In the legend, in the bottom-left corner of the map, click the ![Information](images/icons/info-icon.png){.inline-icon} icon next to the dataset's name.
 
-    ![Biodiversity Intactness Index in the legend with its information collapsed and the info icon highlighted](images/find-layer-info-01.png)
+    ![Biodiversity Intactness Index in the legend with its information collapsed and the info icon highlighted](images/find-layer-info-01.png){style="width:475px !important"}
 
     The information opens inside the legend, below the name.
 
-    ![Biodiversity Intactness Index information expanded in the legend, with the info icon highlighted](images/find-layer-info-02.png)
+    ![Biodiversity Intactness Index information expanded in the legend, with the info icon highlighted](images/find-layer-info-02.png){style="width:475px !important"}
 
 3. Read the information, scrolling down in the legend if needed. Depending on the dataset, it shows:
 

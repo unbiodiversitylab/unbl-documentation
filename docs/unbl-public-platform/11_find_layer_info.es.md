@@ -23,11 +23,11 @@ translation_status: machine
 
 2. En la leyenda, en la esquina inferior izquierda del mapa, haga clic en el icono ![Información](images/icons/info-icon.png){.inline-icon} situado junto al nombre del conjunto de datos.
 
-    ![Índice de Integridad de la Biodiversidad en la leyenda con la información contraída y el icono de información resaltado](images/find-layer-info-01.png)
+    ![Índice de Integridad de la Biodiversidad en la leyenda con la información contraída y el icono de información resaltado](images/find-layer-info-01.png){style="width:475px !important"}
 
     La información se abre dentro de la leyenda, debajo del nombre.
 
-    ![Información del Índice de Integridad de la Biodiversidad desplegada en la leyenda, con el icono de información resaltado](images/find-layer-info-02.png)
+    ![Información del Índice de Integridad de la Biodiversidad desplegada en la leyenda, con el icono de información resaltado](images/find-layer-info-02.png){style="width:475px !important"}
 
 3. Lea la información y, si es necesario, desplácese hacia abajo en la leyenda. Según el conjunto de datos, se muestra:
 

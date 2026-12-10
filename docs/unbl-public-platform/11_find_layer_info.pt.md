@@ -23,11 +23,11 @@ translation_status: machine
 
 2. Na legenda, no canto inferior esquerdo do mapa, clique no ícone ![Informações](images/icons/info-icon.png){.inline-icon} junto ao nome do conjunto de dados.
 
-    ![Índice de Integridade da Biodiversidade na legenda com as informações recolhidas e o ícone de informações destacado](images/find-layer-info-01.png)
+    ![Índice de Integridade da Biodiversidade na legenda com as informações recolhidas e o ícone de informações destacado](images/find-layer-info-01.png){style="width:475px !important"}
 
     As informações abrem-se dentro da legenda, por baixo do nome.
 
-    ![Informações do Índice de Integridade da Biodiversidade expandidas na legenda, com o ícone de informações destacado](images/find-layer-info-02.png)
+    ![Informações do Índice de Integridade da Biodiversidade expandidas na legenda, com o ícone de informações destacado](images/find-layer-info-02.png){style="width:475px !important"}
 
 3. Leia as informações, deslocando a legenda para baixo se necessário. Consoante o conjunto de dados, são apresentados:
 
