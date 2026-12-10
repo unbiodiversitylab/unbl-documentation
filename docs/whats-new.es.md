@@ -11,6 +11,8 @@ Cambios recientes en esta guía del usuario. Si tiene preguntas, escríbanos a <
 ## Diciembre de 2026
 
 - **Series temporales**: la mayoría de los conjuntos de datos de series temporales tienen ahora una línea de tiempo con un botón Reproducir en su leyenda, en lugar de un menú desplegable de años. Consulte [¿Qué opciones tengo para visualizar conjuntos de datos de series temporales?](unbl-public-platform/13_time_series_data.md)
+- **Ordenar y agrupar la lista de conjuntos de datos**: ordene los conjuntos de datos de la A a la Z o de la Z a la A, vea primero los añadidos más recientemente o agrúpelos por categoría para explorarlos por tema. Consulte [¿Cómo puedo encontrar conjuntos de datos adicionales para mi país?](unbl-public-platform/9_find_layers.md#sort-and-group-the-dataset-list)
+- Mapa base **oscuro** en los controles del mapa. Consulte [¿Cómo agrego/elimino etiquetas de lugares, carreteras y vista satelital?](unbl-public-platform/6_manage_labels_and_basemaps.md)
 
 ## Noviembre de 2026
 
