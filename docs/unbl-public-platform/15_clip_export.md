@@ -22,7 +22,7 @@ Registered users on UN Biodiversity Lab are able to:
 
 To do this:
 
-1.	Click on the 'PLACES' button and select your places of interest.
+1.	Click on the 'PLACES' tab and select your places of interest.
 
 2.	Click on the ![More options (three dots)](images/icons/ellipsis-icon.png){style="display: inline; height: 1em; width: 2em;"} icon to the right of the country’s name and click on 'Download GeoJSON' to download the boundary file for your area of interest, or click on 'Clip and Export Layers' if you want to clip and download a specific dataset. If picking the latter option, follow the additional steps 3 - 6 outlined below.
 
