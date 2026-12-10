@@ -12,14 +12,14 @@ $$
 
 Après avoir effectué une analyse, vous pouvez consulter les résultats et évaluer si les paramètres sélectionnés ont conduit à une représentation acceptable pour chacune des caractéristiques de planification.
 
-Vous pouvez examiner la représentation des caractéristiques de planification en cliquant sur l'icône ![Informations](images/icons/info-icon.png){style="display: inline; height: 2em; width: 2em;"} dans la légende de la couche de l'analyse activée. Cela affichera une fenêtre d'informations avec la superficie totale allouée à chaque action basée sur la nature dans l'analyse, ainsi qu'un tableau indiquant le poids, la représentation globale, et la représentation individuelle de chaque action fondée sur la nature pour chaque caractéristique de planification.
+Vous pouvez examiner la représentation des caractéristiques de planification en cliquant sur l'icône ![Informations](images/icons/info-icon.png){.inline-icon} dans la légende de la couche de l'analyse activée. Cela affichera une fenêtre d'informations avec la superficie totale allouée à chaque action basée sur la nature dans l'analyse, ainsi qu'un tableau indiquant le poids, la représentation globale, et la représentation individuelle de chaque action fondée sur la nature pour chaque caractéristique de planification.
 
 <figure markdown>
 ![Fenêtre d'informations avec les tableaux d'allocation de surface par action et de représentation des caractéristiques](images/analyse-synergies-01.png)
 <figcaption>Figure 19. Boîte d'informations sur les représentations des caractéristiques</figcaption>
 </figure>
 
-Vous pouvez également enregistrer ces mêmes informations sur votre ordinateur local en cliquant sur le bouton ![Plus d'options (trois points)](images/icons/ellipsis-icon.png){style="display: inline; height: 2em; width: 2em; transform: rotate(90deg);"} à côté de l'entrée de votre analyse, puis en cliquant sur « Télécharger CSV » ou « Télécharger JSON », selon le format souhaité. Vous pouvez également cliquer sur « Télécharger le résumé Excel » pour télécharger une fiche d'information plus complète qui présente les descriptions des données et les métadonnées pour chaque élément de planification, les descriptions des objectifs politiques utilisés pour l'analyse, et les ressources d'analyse ELSA ainsi que les scores de représentation.
+Vous pouvez également enregistrer ces mêmes informations sur votre ordinateur local en cliquant sur le bouton ![Plus d'options (trois points)](images/icons/ellipsis-icon.png){.inline-icon} à côté de l'entrée de votre analyse, puis en cliquant sur « Télécharger CSV » ou « Télécharger JSON », selon le format souhaité. Vous pouvez également cliquer sur « Télécharger le résumé Excel » pour télécharger une fiche d'information plus complète qui présente les descriptions des données et les métadonnées pour chaque élément de planification, les descriptions des objectifs politiques utilisés pour l'analyse, et les ressources d'analyse ELSA ainsi que les scores de représentation.
 
 <figure markdown>
 ![Menu de l'analyse avec les options « Télécharger CSV », « Télécharger JSON » et « Télécharger le résumé Excel » encadrées](images/analyse-synergies-02.png)

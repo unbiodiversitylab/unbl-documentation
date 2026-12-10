@@ -18,10 +18,10 @@ O UN Biodiversity Lab pode ajudá-lo a navegar até uma área específica de int
 
 Para pesquisar uma área de interesse, pode:
 
-1. Clicar no ícone 'LOCAIS', escrever o nome do país ou jurisdição que pretende visualizar na caixa de pesquisa e selecionar o resultado pretendido na lista de resultados da pesquisa.
+1. Clicar no separador 'LOCAIS', escrever o nome do país ou jurisdição que pretende visualizar na caixa de pesquisa e selecionar o resultado pretendido na lista de resultados da pesquisa.
 
 	**OU**
 
-2. Clicar no ícone 'LOCAIS', clicar para expandir a caixa de filtros e selecionar o filtro pretendido. Em seguida, pode selecionar o local pretendido na lista de resultados da pesquisa.
+2. Clicar no separador 'LOCAIS', clicar para expandir a caixa de filtros e selecionar o filtro pretendido. Em seguida, pode selecionar o local pretendido na lista de resultados da pesquisa.
 
 ![Separador 'LOCAIS' com a caixa de pesquisa, os filtros e as opções de tipo de local destacados](images/find-country-01.png)

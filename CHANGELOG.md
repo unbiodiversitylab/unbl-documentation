@@ -19,6 +19,18 @@ Add an entry under **Unreleased** in the same PR as your change. Group entries a
   as a separate language (#43).
 
 ### Content
+- Customize dataset views: new legend screenshot in all five languages (now with a
+  Portuguese one), with alt text naming the layers shown; information, opacity, show and
+  hide icons retaken from the current legend (the show icon is no longer squashed).
+- Base map controls page: the new dark base map, a note that roads only appear at higher
+  zoom levels, and new screenshots of the MAP CONTROLS menu (all five languages).
+- Find datasets page: new section on sorting the dataset list (A–Z/Z–A, Date added)
+  and grouping it by category, with a new screenshot in all five languages. The page's
+  other screenshots retaken from the current app (figures 1, 3 and 4), and the optional
+  "navigate to your area of interest" step removed.
+- Time series datasets page rewritten for the legend timeline (Play, Pause, slider), with
+  the dropdown section removed and new screenshots of the Time series tag filter and a
+  timeline legend, in all five languages (Portuguese ones new).
 - Workspaces, adding data: Google Earth Engine layers can now show one band of a
   multi-band asset, and an image collection filtered to a date range (with a choice of
   composite), in all five languages; the translations are machine drafts awaiting
@@ -37,6 +49,8 @@ Add an entry under **Unreleased** in the same PR as your change. Group entries a
   chapters 1–6 updated. Translations of the text changes are pending.
 
 ### Site and tooling
+- Icons in the text (`{.inline-icon}`) sit in the line at their own proportions, with
+  no "Figure N" caption or lightbox; screenshot figure numbers no longer count them.
 - English pages use British spelling (UN style); admonitions use one syntax; broken
   links to page sections now fail the build (5 fixed).
 - The translation drift report ignores mechanical commits listed in
