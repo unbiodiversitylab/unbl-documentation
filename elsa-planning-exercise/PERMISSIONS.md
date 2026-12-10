@@ -14,7 +14,7 @@ contact and what was agreed. Keep the correspondence on file.
 
 | Party | Role | Contact | Requested | Received | Scope agreed |
 | --- | --- | --- | --- | --- | --- |
-| Trevor Wiens, Apropos Information Systems Inc. | Original creator | via aproposinfosystems.com | ☐ | ☐ | |
+| Trevor Wiens, Apropos Information Systems Inc. | Original creator | Now Louis toolkit (aproposinfosystems.com redirects there). No public email: use the form at louistoolkit.ca/en/contact/ (ask them to pass it to Trevor), phone 403-973-5901, or an introduction from the Marxan team | ☐ | ☐ | |
 | PacMARA | Current host, training partner | via pacmara.org | ☐ | ☐ | |
 | The University of Queensland | Current host | via the Marxan team | ☐ | ☐ | |
 | Marxan team | Maintainers of marxansolutions.org | marxancloud@gmail.com | ☐ | ☐ | |
