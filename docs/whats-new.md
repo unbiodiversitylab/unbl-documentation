@@ -4,6 +4,7 @@ Recent changes to this user guide. For questions, contact <support@unbiodiversit
 
 ## December 2026
 
+- **Time series**: most time series datasets now have a timeline with a Play button in their legend, instead of a dropdown of years. See [What options do I have to visualize time series datasets?](unbl-public-platform/13_time_series_data.md)
 - **Sort and group the dataset list**: sort datasets A–Z or Z–A, see the most recently added first, or group them by category to browse by theme. See [How do I find additional datasets for my country?](unbl-public-platform/9_find_layers.md#sort-and-group-the-dataset-list)
 - **Dark base map** in the map controls. See [How do I add/remove place labels, roads, and satellite view?](unbl-public-platform/6_manage_labels_and_basemaps.md)
 

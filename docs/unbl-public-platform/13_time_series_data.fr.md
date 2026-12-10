@@ -1,10 +1,11 @@
 ---
-source_rev: 84de361b4bb37116d7f5388c69d43eb4d5bb4e9d
+source_rev: dc318f7766f3fbc319f18635e48a8a643d60eeba
+translation_status: machine
 ---
 
 # Quelles sont les options disponibles pour visualiser les ensembles de données chronologiques ?
 
-Le UN Biodiversity Lab vous donne accès à des ensembles de données qui montrent les changements au fil du temps. Certains ensembles de données chronologiques sont visualisés sur plusieurs années à l'aide d'animations, d'autres peuvent être visualisés par année spécifique via le menu déroulant, et certains sont une combinaison des deux, avec la possibilité de visualiser des animations d'années particulières qui peuvent être choisies dans le menu déroulant.
+Le UN Biodiversity Lab vous donne accès à des ensembles de données qui montrent les changements au fil du temps. La plupart des ensembles de données chronologiques disposent d'une chronologie dans leur légende, qui vous permet d'afficher une année à la fois ou de lire les années sous forme d'animation.
 
 <details class="unbl-video">
   <summary>▶️ Vous préférez la vidéo ? Cliquez ici !</summary>
@@ -22,18 +23,15 @@ Le UN Biodiversity Lab vous donne accès à des ensembles de données qui montre
 
 Pour visualiser les ensembles de données chronologiques :
 
-1. Sélectionnez le tag « Time Series » dans l'onglet Filtres pour filtrer les ensembles de données disponibles sous forme de séries chronologiques.
+1. Dans l'onglet « DONNÉES », ouvrez « FILTRES » et sélectionnez l'étiquette « Time series » sous « Étiquettes du jeu de données » pour afficher les ensembles de données disponibles sous forme de séries chronologiques.
 
-2. Sélectionnez l'ensemble de données qui vous intéresse.
+    ![Filtres ouverts dans l'onglet DONNÉES, avec l'étiquette Time series sélectionnée sous Étiquettes du jeu de données](images/time-series-data-01.png){style="width:380px !important"}
 
-3. Personnalisez en fonction des options disponibles :
+2. Activez l'ensemble de données qui vous intéresse. Sa légende affiche une chronologie sous le nom de l'ensemble de données.
 
-	a) *Animation uniquement :* cliquez sur l'icône de lecture à gauche pour voir l'animation des changements survenus au cours de cette période. Sélectionnez une période spécifique (année, mois ou date) que vous souhaitez afficher sur la carte en cliquant directement sur la barre chronologique. Pour visualiser une période personnalisée, sélectionnez une période spécifique directement sur la barre chronologique, puis cliquez sur l'icône de lecture pour voir les changements survenus au cours de cette période.
+3. Utilisez la chronologie pour choisir ce que la carte affiche :
 
-	![Légende de Tree Cover Loss avec le bouton de lecture et la barre chronologique mis en évidence](images/time-series-data-01.png)
+    - Pour afficher une seule année (ou un mois ou une date), cliquez sur celle-ci dans la chronologie ou faites glisser le curseur jusqu'à elle.
+    - Pour animer les changements au fil du temps, cliquez sur le bouton Lire (l'icône en forme de triangle) à gauche de la chronologie. La carte passe d'une année à l'autre. Cliquez sur le bouton Pause (deux barres verticales) pour vous arrêter sur l'année affichée. Si la chronologie est sur sa dernière année, le bouton Lire reprend depuis la première.
 
-	**OU**
-
-	b) *Menu déroulant :* sélectionnez une année spécifique que vous souhaitez afficher sur la carte en la choisissant parmi les couches disponibles dans le menu déroulant de la légende. Une seule couche de période peut être visualisée à l'aide de cette option.
-
-	![Menu déroulant de la légende listant les années du Biodiversity Intactness Index, mis en évidence sur la carte](images/time-series-data-02.png)
+    ![Légende de l'Indice d'Habitat de la Biodiversité (BHI) avec sa chronologie de 2000 à 2024 mise en évidence, montrant le bouton Lire et le curseur sur 2024](images/time-series-data-02.png)
