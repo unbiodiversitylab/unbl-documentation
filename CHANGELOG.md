@@ -33,6 +33,8 @@ Add an entry under **Unreleased** in the same PR as your change. Group entries a
   chapters 1–6 updated. Translations of the text changes are pending.
 
 ### Site and tooling
+- Icons in the text (`{.inline-icon}`) sit in the line at their own proportions, with
+  no "Figure N" caption or lightbox; screenshot figure numbers no longer count them.
 - English pages use British spelling (UN style); admonitions use one syntax; broken
   links to page sections now fail the build (5 fixed).
 - The translation drift report ignores mechanical commits listed in

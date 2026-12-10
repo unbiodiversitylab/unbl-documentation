@@ -383,10 +383,14 @@ plugins:
       zoomable: true
       draggable: true
       skip_classes:
-        - custom-skip-class-name
+        - inline-icon
       auto_caption: false
       caption_position: bottom
   - caption:
+      figure:
+        ignore_classes:
+          - twemoji
+          - inline-icon
 
 # Appends includes/abbreviations[.<lang>].md to each page so acronyms get tooltips
 hooks:
