@@ -1,5 +1,5 @@
 ---
-source_rev: 95133a5f82b817771e93bcf0ec8be66a5040529b
+source_rev: eed8fa2cad70266414eeea8b802c9eacb03747db
 translation_status: machine
 ---
 # Pruébelo primero: un ejercicio práctico de planificación
