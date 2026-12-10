@@ -38,6 +38,17 @@
   height: auto;
 }
 
+/* Small UI icons inside a sentence: {.inline-icon}. mkdocs.yml keeps them out of
+   the lightbox and figure captions. Width follows the icon's own shape. */
+.md-typeset img.inline-icon {
+  display: inline;
+  height: 1.5em;
+  width: auto;
+  margin: 0 0.1em;
+  vertical-align: middle;
+  border-radius: 3px;
+}
+
 /* Custom header color */
 [data-md-color-primary=custom] {
   --md-primary-fg-color: #0099a1;
