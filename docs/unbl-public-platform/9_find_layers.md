@@ -45,3 +45,28 @@ Data on UN Biodiversity Lab include the best available global datasets related t
 5.	Click the toggle button again or click the **X** icon in the dataset legend to remove this dataset.
 
 	![Global Forest Cover toggled on, with FILTERS, the toggle and legend X icon highlighted](images/find-layers-04.png)
+
+## Sort and group the dataset list
+
+Above the dataset list, next to the number of datasets found, two menus change how the list is shown: **Sort by** and **Group by**.
+
+![Dataset list grouped by Category with Biodiversity open; the sort arrow, Sort by and Group by highlighted](images/find-layers-05.png)
+
+1.	To change the order of the list, choose an option from the **Sort by** menu:
+
+    - **Name** lists datasets alphabetically. This is the default.
+    - **Date added** lists the most recently added datasets first. Use it to see what is new in the catalogue.
+    - **Relevance** appears only while you are searching by name, and lists the closest matches first.
+
+2.	Click the arrow to the left of **Sort by** to reverse the order: A–Z or Z–A for **Name**, newest or oldest first for **Date added**. Point at the arrow to see which order is in use.
+
+3.	To browse datasets by theme, open the **Group by** menu and choose **Category**. The list is split into one heading per category, such as Agriculture, Biodiversity or Water, with the number of datasets in each.
+
+4.	Click a category heading to see its datasets, and click it again to close it. The datasets in each category follow the order you chose in **Sort by**.
+
+5.	To go back to a single list, choose **None** in the **Group by** menu. You can also choose **Type** to group datasets into Raster and Vector data.
+
+Grouping by category helps when you don't know the name of the dataset you need. Open the theme you are working on, for example Protected and Conserved Areas or Water, and look through everything UN Biodiversity Lab holds on it. The numbers next to the headings show how much data is available for each theme. Your search text, tags and filters still apply inside each category, so you can narrow a theme down further. To see the latest additions to a theme, sort by **Date added** while grouping by **Category**.
+
+!!! note
+    A dataset can belong to more than one category, so it can appear under several headings. The numbers next to the headings can therefore add up to more than the total number of datasets.

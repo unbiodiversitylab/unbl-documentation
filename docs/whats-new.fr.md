@@ -10,6 +10,10 @@ Modifications récentes de ce guide de l'utilisateur. Pour toute question, écri
 !!! note
     Certaines de ces mises à jour ne sont pour l'instant disponibles qu'en anglais ; leur traduction est en cours.
 
+## Décembre 2026
+
+- **Trier et regrouper la liste des ensembles de données** : triez les ensembles de données de A à Z ou de Z à A, affichez d'abord les plus récemment ajoutés, ou regroupez-les par catégorie pour les parcourir par thème. Voir [Comment trouver des ensembles de données supplémentaires pour mon pays ?](unbl-public-platform/9_find_layers.md#sort-and-group-the-dataset-list)
+
 ## Novembre 2026
 
 - **Journal des modifications des couches de données ELSA** : la nouvelle [Annexe 3](elsa/14_annex3.md) recense les modifications des couches de données mondiales par défaut d'ELSA, afin que les résultats produits à différentes dates puissent être comparés et cités correctement.

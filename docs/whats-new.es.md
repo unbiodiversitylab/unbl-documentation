@@ -8,6 +8,10 @@ translation_status: machine
 Cambios recientes en esta guía del usuario. Si tiene preguntas, escríbanos a <support@unbiodiversitylab.org>.
 
 
+## Diciembre de 2026
+
+- **Ordenar y agrupar la lista de conjuntos de datos**: ordene los conjuntos de datos de la A a la Z o de la Z a la A, vea primero los añadidos más recientemente o agrúpelos por categoría para explorarlos por tema. Consulte [¿Cómo puedo encontrar conjuntos de datos adicionales para mi país?](unbl-public-platform/9_find_layers.md#sort-and-group-the-dataset-list)
+
 ## Noviembre de 2026
 
 - **Registro de cambios de las capas de datos de ELSA**: el nuevo [Anexo 3](elsa/14_annex3.md) registra los cambios en las capas de datos globales predeterminadas de ELSA, para que los resultados obtenidos en distintos momentos puedan compararse y citarse correctamente.

@@ -2,6 +2,10 @@
 
 Recent changes to this user guide. For questions, contact <support@unbiodiversitylab.org>.
 
+## December 2026
+
+- **Sort and group the dataset list**: sort datasets A–Z or Z–A, see the most recently added first, or group them by category to browse by theme. See [How do I find additional datasets for my country?](unbl-public-platform/9_find_layers.md#sort-and-group-the-dataset-list)
+
 ## November 2026
 
 - **ELSA data layer change log**: the new [Annex 3](elsa/14_annex3.md) records changes to ELSA's global default data layers, so that results produced at different times can be compared and cited correctly.
