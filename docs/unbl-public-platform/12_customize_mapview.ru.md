@@ -22,4 +22,4 @@
 
 3. Чтобы временно скрыть набор данных на карте, нажмите на значок ![Показать (глаз)](images/icons/show-icon.png){style="display: inline; height: 2em; width: 2em;"}. Чтобы сделать его видимым снова, нажмите на значок ![Скрыть (перечёркнутый глаз)](images/icons/hide-icon.png){style="display: inline; height: 2em; width: 2em;"}.
 
-![Легенда со слоем Tree Cover Loss над WDPA с выделенными значками порядка, непрозрачности и видимости](images/customize-mapview-01.png)
+![Легенда со слоем «Потеря покрытия деревьев» над слоем «Сухопутные охраняемые территории WDPCA» с выделенными значками порядка, непрозрачности и видимости](images/customize-mapview-01.png)

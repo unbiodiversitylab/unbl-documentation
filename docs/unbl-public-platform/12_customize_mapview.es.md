@@ -22,4 +22,4 @@ Al seleccionar varios conjuntos de datos, puede personalizar el mapa ajustando s
 
 3. Para ocultar temporalmente un conjunto de datos en el mapa, haga clic en el ![Mostrar (ojo)](images/icons/show-icon.png){style="display: inline; height: 2em; width: 2em;"} icono. Para volver a hacerlo visible, haga clic en el ![Ocultar (ojo tachado)](images/icons/hide-icon.png){style="display: inline; height: 2em; width: 2em;"} icono.
 
-![Leyenda con Tree Cover Loss sobre WDPA, con los iconos de arrastre, opacidad y visibilidad resaltados](images/customize-mapview-01.png)
+![Leyenda con Pérdida de cobertura arbórea sobre Áreas Protegidas Terrestres WDPCA, con los iconos de arrastre, opacidad y visibilidad resaltados](images/customize-mapview-01.png)

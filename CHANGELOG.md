@@ -19,6 +19,8 @@ Add an entry under **Unreleased** in the same PR as your change. Group entries a
   as a separate language (#43).
 
 ### Content
+- Customize dataset views: new legend screenshot in all five languages (now with a
+  Portuguese one), with alt text naming the layers shown.
 - ELSA Annex 3: data layer change log, in all five languages, linked from Annex 2 and
   the ELSA guide index.
 - What's new page (all five languages); data storage info sheet added to the Workspaces
