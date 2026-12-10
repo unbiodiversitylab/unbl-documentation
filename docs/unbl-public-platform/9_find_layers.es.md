@@ -34,26 +34,26 @@ Los datos del UN Biodiversity Lab incluyen los mejores conjuntos de datos global
     
     b) Haga clic para expandir los filtros, ver y seleccionar las categorías de conjuntos de datos que le interesen. A continuación, puede seleccionar el conjunto de datos deseado de la lista de resultados de la búsqueda.
 
-	![Pestaña «DATOS» con el cuadro de búsqueda, los filtros expandidos, las etiquetas y la lista completa de categorías de conjuntos de datos](images/find-layers-01.png)
+	![Pestaña «DATOS» con el cuadro de búsqueda, los filtros expandidos, las etiquetas y la lista completa de categorías de conjuntos de datos](images/find-layers-01.png){ width="300" }
 	
 	**O**
 	
 	c) Haga clic para ampliar las etiquetas del conjunto de datos y seleccione la etiqueta que le interese. A continuación, puede seleccionar el conjunto de datos deseado de la lista.
 	
-	![Flecha de los filtros y menú desplegable de etiquetas de conjuntos de datos resaltados, con la lista de etiquetas](images/find-layers-02.png)
-	![Filtros con la etiqueta DPG Open Data y la categoría Agricultura seleccionadas y resaltadas](images/find-layers-03.png)
+	![Flecha de los filtros y menú desplegable de etiquetas de conjuntos de datos resaltados, con la lista de etiquetas](images/find-layers-02.png){ width="300" }
+	![Filtros con la etiqueta DPG Open Data y la categoría Agricultura seleccionadas y resaltadas](images/find-layers-03.png){ width="300" }
 
 3. Haga clic en el botón de activación situado a la derecha del nombre del conjunto de datos para cargar este conjunto de datos en el mapa.
 
 4. Vuelva a hacer clic en el botón de activación o haga clic en el icono X de la información del conjunto de datos para eliminar este conjunto de datos.
 
-	![Índice de Vegetación Diferencial Normalizada MODIS (NDVI) activado, con FILTROS, el botón de activación y el icono X de la leyenda resaltados](images/find-layers-04.png)
+	![Índice de Vegetación Diferencial Normalizada MODIS (NDVI) activado, con FILTROS, el botón de activación y el icono X de la leyenda resaltados](images/find-layers-04.png){ style="width:80%" }
 
 ## Ordenar y agrupar la lista de conjuntos de datos {#sort-and-group-the-dataset-list}
 
 Encima de la lista de conjuntos de datos, junto al número de conjuntos de datos encontrados, dos menús cambian la forma en que se muestra la lista: **Ordenar por** y **Agrupar por**.
 
-![Lista de conjuntos de datos agrupada por Categoría con Biodiversidad abierta; la flecha de orden, Ordenar por y Agrupar por resaltados](images/find-layers-05.png)
+![Lista de conjuntos de datos agrupada por Categoría con Biodiversidad abierta; la flecha de orden, Ordenar por y Agrupar por resaltados](images/find-layers-05.png){ style="width:80%" }
 
 1.	Para cambiar el orden de la lista, elija una opción en el menú **Ordenar por**:
 

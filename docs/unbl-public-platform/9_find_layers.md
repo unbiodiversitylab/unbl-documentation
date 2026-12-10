@@ -29,26 +29,26 @@ Data on UN Biodiversity Lab include the best available global datasets related t
     
     b) Click to expand the filters to view and select the dataset categories of your interest. You then can select the desired dataset from the search result list.
 
-	![DATASETS tab with search box, expanded FILTERS, Dataset tags and the full list of dataset categories](images/find-layers-01.png)
+	![DATASETS tab with search box, expanded FILTERS, Dataset tags and the full list of dataset categories](images/find-layers-01.png){ width="300" }
 	
 	**OR**
 	
 	c) Click to expand the dataset tags and select your tag of interest. You then can select the desired dataset from the list.
 	
-	![FILTERS arrow and Dataset tags dropdown highlighted, showing the list of tags](images/find-layers-02.png)
-	![Filters with the DPG Open Data tag and Agriculture category selected and highlighted](images/find-layers-03.png)
+	![FILTERS arrow and Dataset tags dropdown highlighted, showing the list of tags](images/find-layers-02.png){ width="300" }
+	![Filters with the DPG Open Data tag and Agriculture category selected and highlighted](images/find-layers-03.png){ width="300" }
 
 3.	Click the toggle button to the right of the dataset name to load this dataset to the map. 
 
 4.	Click the toggle button again or click the **X** icon in the dataset legend to remove this dataset.
 
-	![MODIS Normalized Difference Vegetation Index (NDVI) switched on, with FILTERS, the toggle and the legend X icon highlighted](images/find-layers-04.png)
+	![MODIS Normalized Difference Vegetation Index (NDVI) switched on, with FILTERS, the toggle and the legend X icon highlighted](images/find-layers-04.png){ style="width:80%" }
 
 ## Sort and group the dataset list
 
 Above the dataset list, next to the number of datasets found, two menus change how the list is shown: **Sort by** and **Group by**.
 
-![Dataset list grouped by Category with Biodiversity open; the sort arrow, Sort by and Group by highlighted](images/find-layers-05.png)
+![Dataset list grouped by Category with Biodiversity open; the sort arrow, Sort by and Group by highlighted](images/find-layers-05.png){ style="width:80%" }
 
 1.	To change the order of the list, choose an option from the **Sort by** menu:
 

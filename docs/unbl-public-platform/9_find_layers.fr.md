@@ -34,26 +34,26 @@ Les données du UN Biodiversity Lab comprennent les meilleurs ensembles de donn�
 
 	b) Cliquez pour développer les filtres afin d'afficher et de sélectionner les catégories d'ensembles de données qui vous intéressent. Vous pouvez ensuite sélectionner l'ensemble de données souhaité dans la liste des résultats de recherche.
 
-	![Onglet DONNÉES avec le champ de recherche, les filtres développés, les étiquettes et la liste complète des catégories d'ensembles de données](images/find-layers-01.png)
+	![Onglet DONNÉES avec le champ de recherche, les filtres développés, les étiquettes et la liste complète des catégories d'ensembles de données](images/find-layers-01.png){ width="300" }
 
 	**OU**
 
 	c) Cliquez pour développer les balises des ensembles de données et sélectionnez la balise qui vous intéresse. Vous pouvez ensuite sélectionner l'ensemble de données souhaité dans la liste.
 
-	![Flèche des filtres et menu déroulant des balises d'ensembles de données mis en évidence, avec la liste des balises](images/find-layers-02.png)
-	![Filtres avec la balise DPG Open Data et la catégorie Agriculture sélectionnées et mises en évidence](images/find-layers-03.png)
+	![Flèche des filtres et menu déroulant des balises d'ensembles de données mis en évidence, avec la liste des balises](images/find-layers-02.png){ width="300" }
+	![Filtres avec la balise DPG Open Data et la catégorie Agriculture sélectionnées et mises en évidence](images/find-layers-03.png){ width="300" }
 
 3. Cliquez sur le bouton à bascule situé à droite du nom de l'ensemble de données pour charger cet ensemble de données sur la carte.
 
 4. Cliquez à nouveau sur le bouton bascule, ou cliquez sur l'icône **X** dans la légende de l'ensemble de données pour supprimer cet ensemble de données.
 
-	![Indice de végétation à différence normalisée MODIS (NDVI) activé, avec FILTRES, le bouton à bascule et l'icône X de la légende mis en évidence](images/find-layers-04.png)
+	![Indice de végétation à différence normalisée MODIS (NDVI) activé, avec FILTRES, le bouton à bascule et l'icône X de la légende mis en évidence](images/find-layers-04.png){ style="width:80%" }
 
 ## Trier et regrouper la liste des ensembles de données {#sort-and-group-the-dataset-list}
 
 Au-dessus de la liste des ensembles de données, à côté du nombre d'ensembles de données trouvés, deux menus modifient l'affichage de la liste : **Trier par** et **Grouper par**.
 
-![Liste des ensembles de données groupée par Catégorie avec Biodiversité ouverte ; la flèche de tri, Trier par et Grouper par mis en évidence](images/find-layers-05.png)
+![Liste des ensembles de données groupée par Catégorie avec Biodiversité ouverte ; la flèche de tri, Trier par et Grouper par mis en évidence](images/find-layers-05.png){ style="width:80%" }
 
 1.	Pour changer l'ordre de la liste, choisissez une option dans le menu **Trier par** :
 
