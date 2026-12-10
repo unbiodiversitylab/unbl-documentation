@@ -1,5 +1,5 @@
 ---
-source_rev: 39835a234aa3775ea2f70503c0b705434792bc5e
+source_rev: 1ace3edd663c265dd8cbae7485a4d536ac743cc2
 translation_status: machine
 ---
 
@@ -12,6 +12,7 @@ Modifications récentes de ce guide de l'utilisateur. Pour toute question, écri
 
 ## Décembre 2026
 
+- **Trier et regrouper la liste des ensembles de données** : triez les ensembles de données de A à Z ou de Z à A, affichez d'abord les plus récemment ajoutés, ou regroupez-les par catégorie pour les parcourir par thème. Voir [Comment trouver des ensembles de données supplémentaires pour mon pays ?](unbl-public-platform/9_find_layers.md#sort-and-group-the-dataset-list)
 - Carte de base **sombre** dans les commandes de la carte. Voir [Comment ajouter/supprimer les étiquettes de lieux, les routes et la vue satellite ?](unbl-public-platform/6_manage_labels_and_basemaps.md)
 
 ## Novembre 2026
