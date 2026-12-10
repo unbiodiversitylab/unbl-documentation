@@ -1,3 +1,8 @@
+---
+source_rev: 1c3ca8499a67344ee13305836fecdcf282d05e93
+translation_status: machine
+---
+
 # ¿Qué opciones tengo para visualizar conjuntos de datos de series temporales?
 
 El UN Biodiversity Lab le proporciona acceso a conjuntos de datos que muestran los cambios a lo largo del tiempo. Los conjuntos de datos de series temporales tienen una línea de tiempo en su leyenda, que le permite mostrar un año cada vez o reproducir los años como una animación.
