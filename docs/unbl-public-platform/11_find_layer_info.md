@@ -33,7 +33,7 @@
     - **SUGGESTED CITATION**: how to cite the dataset, and how to cite UN Biodiversity Lab when you use maps, charts or statistics from the platform
     - **LICENSE**: the terms for using the data
 
-4. To collapse the information, click the ![Information](images/icons/info-icon.png){.inline-icon} icon again.
+4. To collapse the information, click the ![Information (expanded)](images/icons/info-icon-expanded.png){.inline-icon} icon again.
 
 !!! tip
     You can also read a dataset's information before loading it. In the **DATASETS** tab, click the ![Information](images/icons/info-icon.png){.inline-icon} icon next to the dataset's toggle. The information opens in a panel beside the sidebar; click the close button (X) to close it.

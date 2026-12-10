@@ -40,7 +40,7 @@ translation_status: machine
 
     Si la información se tradujo automáticamente, un aviso encima de la descripción lo indica.
 
-4. Para contraer la información, vuelva a hacer clic en el icono ![Información](images/icons/info-icon.png){.inline-icon}.
+4. Para contraer la información, vuelva a hacer clic en el icono ![Información (desplegada)](images/icons/info-icon-expanded.png){.inline-icon}.
 
 !!! tip
     También puede consultar la información de un conjunto de datos antes de cargarlo. En la pestaña **DATOS**, haga clic en el icono ![Información](images/icons/info-icon.png){.inline-icon} situado junto al botón de activación del conjunto de datos. La información se abre en un panel junto a la barra lateral; haga clic en el botón de cierre (X) para cerrarlo.

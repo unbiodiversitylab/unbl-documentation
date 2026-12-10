@@ -40,7 +40,7 @@ translation_status: machine
 
     Se as informações tiverem sido traduzidas automaticamente, um aviso acima da descrição indica-o.
 
-4. Para recolher as informações, clique novamente no ícone ![Informações](images/icons/info-icon.png){.inline-icon}.
+4. Para recolher as informações, clique novamente no ícone ![Informações (expandidas)](images/icons/info-icon-expanded.png){.inline-icon}.
 
 !!! tip
     Também pode consultar as informações de um conjunto de dados antes de o carregar. No separador **CONJUNTOS DE DADOS**, clique no ícone ![Informações](images/icons/info-icon.png){.inline-icon} junto ao botão de ativação do conjunto de dados. As informações abrem-se num painel ao lado da barra lateral; clique no botão de fecho (X) para o fechar.
