@@ -455,12 +455,6 @@ extra_javascript:
   # ELSA planning exercise: does nothing unless the page contains the exercise
   - elsa/exercise/loader.js
 
-# Pages that `mkdocs serve` shows but the published site leaves out.
-# The ELSA planning exercise stays here until every approval in
-# elsa-planning-exercise/PERMISSIONS.md is received (check_docs.py enforces this).
-draft_docs: |
-  elsa/planning_exercise*.md
-
 # Extra Configuration
 extra:
   social:

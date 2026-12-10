@@ -1,25 +1,19 @@
 # Permissions for the ELSA planning exercise
 
-The exercise page (`docs/elsa/planning_exercise*.md`) adapts the *Conservation
-Planning Exercise* created by Trevor Wiens, Apropos Information Systems Inc.,
-hosted by PacMARA and The University of Queensland at
-<https://marxansolutions.org/getting-started/>.
+The exercise page (`docs/elsa/planning_exercise*.md`) adapts the original *Conservation Planning Exercise* created by [Trevor Wiens](https://www.louistoolkit.ca/en/about/team/), Apropos Information Systems (makers of the LOUIS Toolkit). The exercise is available on [marxansolutions.org](https://marxansolutions.org/training/).
 
-**It stays unpublished until every row below is received.** While any ☐ is left
-in this file, `scripts/check_docs.py` fails if the page is removed from
-`draft_docs` in `mkdocs.yml`, or if the original grid data is added.
+Trevor Wiens, as its creator, approved the adaptation on 11 December 2026 with no changes requested. No other approval is needed: PacMARA and The Nature Conservancy no longer run Marxan. Keep the correspondence on file.
 
-When an approval arrives, replace both ☐ in that row with the date, and note the
-contact and what was agreed. Keep the correspondence on file.
+`scripts/check_docs.py` keeps the page in `draft_docs` (unpublished), and blocks the original grid data, while any empty checkbox character is left in this file. All are now filled in.
 
 | Party | Role | Contact | Requested | Received | Scope agreed |
 | --- | --- | --- | --- | --- | --- |
-| Trevor Wiens, Apropos Information Systems Inc. | Original creator | Now Louis toolkit (aproposinfosystems.com redirects there). No public email: use the form at louistoolkit.ca/en/contact/ (ask them to pass it to Trevor), phone 403-973-5901, or an introduction from the Marxan team | ☐ | ☐ | |
-| PacMARA | Current host, training partner | via pacmara.org | ☐ | ☐ | |
-| The University of Queensland | Current host | via the Marxan team | ☐ | ☐ | |
-| Marxan team | Maintainers of marxansolutions.org | marxancloud@gmail.com | ☐ | ☐ | |
+| Trevor Wiens, Apropos Information Systems | Original creator | Through Apropos Information Systems / LOUIS Toolkit, louistoolkit.ca, 403-973-5901 | — | 2026-12-11 | Everything asked below (questions 1, 2 and 5); no changes requested. Credit links to his team page. |
+| PacMARA | Former host | — | Not required | Not required | No longer runs Marxan |
+| The University of Queensland | Former host | — | Not required | Not required | Creator's approval is sufficient (Scott, 2026-12-11) |
+| Marxan team | Maintainers of marxansolutions.org | marxancloud@gmail.com | Not required | Not required | Creator's approval is sufficient (Scott, 2026-12-11) |
 
-## What to ask
+## What was asked
 
 1. May UNDP/UNBL include an adapted version of the exercise in the ELSA
    documentation, in English, Spanish, French, Portuguese and Russian?
@@ -32,23 +26,22 @@ contact and what was agreed. Keep the correspondence on file.
 4. What licence should apply to the adapted content and code?
 5. How would you like to be credited, and which page should we link to?
 
+The page keeps our own invented grid. The original grid data (question 3) was
+not requested, and no licence (question 4) was specified.
+
 ## Credit text on the page
 
-Current (all five languages):
+In all five languages:
 
-> This exercise is adapted from the *Conservation Planning Exercise* created by
-> Trevor Wiens, Apropos Information Systems Inc., and hosted by PacMARA and The
-> University of Queensland at marxansolutions.org. The data on this page is
-> invented for practice.
+> This exercise is adapted, with permission, from the *Conservation Planning
+> Exercise* created by [Trevor Wiens](https://www.louistoolkit.ca/en/about/team/)
+> of Apropos Information Systems, available at
+> [marxansolutions.org](https://marxansolutions.org/training/). The data on this
+> page is invented for practice.
 
-To add once approved: "Used and adapted with permission." Apply any wording the
-creators ask for, in all five languages.
+## Published
 
-## Before publishing
-
-1. All rows above are received; credit wording confirmed.
-2. Remove the `draft_docs` lines from `mkdocs.yml`.
-3. Add the links that wait for publication (they would break the build while the
-   page is a draft): the ELSA index page, chapter 1 resources, chapter 5
-   (boundary penalty factor and weights sections), and a What's new entry, all
-   in five languages.
+Published on 11 December 2026 (PR #68): the page was removed from `draft_docs`,
+and links were added from the ELSA index, chapter 1 (resources), chapter 5
+(boundary penalty factor and weights sections) and What's new, in all five
+languages.

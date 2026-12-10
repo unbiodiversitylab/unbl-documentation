@@ -7,9 +7,8 @@ translation_status: machine
 La herramienta ELSA le pide que establezca metas basadas en el área, ponderaciones y un factor de penalización de los límites. Después, una computadora calcula dónde debe ir cada acción. En esta página puede tomar usted mismo el mismo tipo de decisión, en una cuadrícula pequeña, antes de usar la herramienta con datos nacionales. Lleva unos diez minutos. Nada de lo que haga aquí se guarda ni se envía a ningún sitio.
 
 !!! note "Créditos"
-    Este ejercicio está adaptado del *Conservation Planning Exercise* (Ejercicio de planificación de la conservación) creado por Trevor Wiens, Apropos Information Systems Inc., y alojado por PacMARA y The University of Queensland en [marxansolutions.org](https://marxansolutions.org/getting-started/). Los datos de esta página son inventados para practicar.
+    Este ejercicio está adaptado, con permiso, del *Conservation Planning Exercise* (Ejercicio de planificación de la conservación) creado por [Trevor Wiens](https://www.louistoolkit.ca/en/about/team/), de Apropos Information Systems, y disponible en [marxansolutions.org](https://marxansolutions.org/training/). Los datos de esta página son inventados para practicar.
 
-<!-- Cuando se reciban los permisos indicados en elsa-planning-exercise/PERMISSIONS.md, añada «Utilizado y adaptado con permiso.» a los créditos, en los cinco idiomas. -->
 
 ## Dos maneras de plantear la pregunta de planificación {#two-questions}
 

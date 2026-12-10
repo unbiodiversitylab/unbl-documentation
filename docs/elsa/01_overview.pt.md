@@ -17,3 +17,5 @@ Para mais informações sobre a ciência que sustenta o processo de priorizaçã
 - [Pré-publicação: Uma estrutura operacional para mapear Áreas Essenciais de Suporte à Vida (ELSAs) para a biodiversidade, o clima e o desenvolvimento sustentável](https://www.biorxiv.org/content/10.1101/2024.11.25.625159v1.full.pdf)
 
 - [Nota Técnica: Ferramentas de Priorização Espacial Disponíveis para Apoiar Processos Nacionais de Planeamento Espacial](https://unbiodiversitylab.org/pt/integrated-spatial-planning/)
+
+- [Experimente primeiro: um exercício prático de planeamento](planning_exercise.md): defina por si próprio metas, pesos e um fator de penalização de fronteira numa pequena grelha, em cerca de dez minutos.

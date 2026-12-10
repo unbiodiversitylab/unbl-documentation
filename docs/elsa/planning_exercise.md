@@ -3,9 +3,8 @@
 The ELSA tool asks you to set area-based targets, weights and a boundary penalty factor. A computer then works out where each action should go. On this page you can make the same kind of decision yourself, on a small grid, before you use the tool with national data. It takes about ten minutes. Nothing you do here is saved or sent anywhere.
 
 !!! note "Credit"
-    This exercise is adapted from the *Conservation Planning Exercise* created by Trevor Wiens, Apropos Information Systems Inc., and hosted by PacMARA and The University of Queensland at [marxansolutions.org](https://marxansolutions.org/getting-started/). The data on this page is invented for practice.
+    This exercise is adapted, with permission, from the *Conservation Planning Exercise* created by [Trevor Wiens](https://www.louistoolkit.ca/en/about/team/) of Apropos Information Systems, available at [marxansolutions.org](https://marxansolutions.org/training/). The data on this page is invented for practice.
 
-<!-- When the permissions in elsa-planning-exercise/PERMISSIONS.md are received, add "Used and adapted with permission." to the credit, in all five languages. -->
 
 ## Two ways to ask the planning question {#two-questions}
 

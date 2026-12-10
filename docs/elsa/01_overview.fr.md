@@ -17,3 +17,5 @@ Pour plus d'informations sur les données scientifiques qui sous-tendent le proc
 - [Prépublication : Cadre opérationnel pour cartographier les aires essentielles au maintien de la vie (ELSA) pour la biodiversité, le climat et le développement durable](https://www.biorxiv.org/content/10.1101/2024.11.25.625159v1.full.pdf)
 
 - [Note technique : Outils d'aménagement du territoire disponibles pour soutenir les processus nationaux de planification spatiale](https://unbiodiversitylab.org/fr/integrated-spatial-planning/)
+
+- [Essayez d'abord : un exercice pratique de planification](planning_exercise.md) : définissez vous-même des objectifs, des pondérations et un facteur de pénalité de limites sur une petite grille, en une dizaine de minutes.

@@ -6,8 +6,8 @@
  *                        target per action (the problem the ELSA tool solves
  *                        with prioritizr's maximum utility objective).
  *
- * Adapted from the Conservation Planning Exercise by Trevor Wiens, Apropos
- * Information Systems Inc. Plain JavaScript, no libraries, nothing is saved or
+ * Adapted, with permission, from the Conservation Planning Exercise by
+ * Trevor Wiens, Apropos Information Systems. Plain JavaScript, no libraries, nothing is saved or
  * sent anywhere. Loaded by loader.js. Scoring rules must match
  * scripts/check_docs.py (check_exercise) and elsa-planning-exercise/solve.R.
  */
