@@ -121,7 +121,9 @@ docs/elsa/images/creating-analysis-05.fr.png   French version, if one exists
 - Keep each image under **1 MB** and no wider than about 1600 px: crop to the relevant
   area, not full-screen captures. No GIFs. Tutorial videos are embedded from YouTube
   (see the `unbl-video` blocks on public platform pages).
-- Shared icons live in `images/icons/` and aren't localized.
+- Shared icons live in `images/icons/` and aren't localized. Put one in a sentence with
+  `![Information](images/icons/info-icon.png){.inline-icon}`: the class sizes it to the
+  text and keeps it out of the lightbox and figure captions. No inline `style`.
 
 ## Checking your work
 
