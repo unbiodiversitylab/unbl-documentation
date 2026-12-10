@@ -1,5 +1,6 @@
 ---
-source_rev: 7d0c639514079856284ffd6d269b0caf62a4ac8f
+source_rev: 9f2c974a5b0eb11740ff604704a25cea2e14b5e1
+translation_status: machine
 ---
 
 # Comment ajouter/supprimer des étiquettes de lieu, des routes, et la vue satellite de la carte de base ?
@@ -18,14 +19,14 @@ source_rev: 7d0c639514079856284ffd6d269b0caf62a4ac8f
   </div>
 </details>
 
-Plusieurs options vous permettent de personnaliser la carte de base. Elles sont disponibles sous l'icône « Commandes de la carte » en bas à droite et comprennent :
+Plusieurs options vous permettent de personnaliser la carte de base. Elles sont disponibles sous le bouton « COMMANDES DE LA CARTE » en bas à droite et comprennent :
 
-1. *Étiquettes :* les étiquettes indiquent le nom des lieux, y compris les pays, les États, les villes et les monuments représentatifs. Cliquez sur le bouton pour activer les étiquettes et cliquez à nouveau pour les masquer.
+1. *Globe 3D :* activez *Globe 3D*, en haut du menu « COMMANDES DE LA CARTE », pour afficher la carte sous forme de globe en trois dimensions au lieu d'une carte plane. Désactivez-le pour revenir à la carte plane. Votre choix est conservé dans le lien de la carte : les personnes avec qui vous partagez le lien voient donc la même vue.
 
-2. *Routes :* cliquez sur le bouton pour afficher les routes ; désactivez-le pour les masquer.
+2. *Arrière-plan de la carte :* vous pouvez choisir un arrière-plan en niveaux de gris, sombre ou satellite pour la carte. Cliquez sur l'arrière-plan de votre choix pour l'activer. Les ensembles de données aux couleurs claires s'affichent généralement mieux sur des arrière-plans plus sombres, car le contraste est plus élevé.
 
-3. *Arrière-plan de la carte :* nous proposons des options en niveaux de gris et satellite pour l'arrière-plan de la carte. Cliquez sur le bouton pour activer l'arrière-plan de votre choix.
+3. *Étiquettes :* les étiquettes indiquent le nom des lieux, y compris les pays, les États, les villes et les monuments représentatifs. Cliquez sur le bouton pour activer les étiquettes et cliquez à nouveau pour les masquer.
 
-4. *Globe 3D :* activez *Globe 3D*, en haut du menu « Commandes de la carte », pour afficher la carte sous forme de globe en trois dimensions au lieu d'une carte plane. Désactivez-le pour revenir à la carte plane. Votre choix est conservé dans le lien de la carte : les personnes avec qui vous partagez le lien voient donc la même vue.
+4. *Routes :* cliquez sur le bouton pour afficher les routes ; désactivez-le pour les masquer. Les routes n'apparaissent qu'à des niveaux de zoom élevés.
 
-![Carte de base satellite avec les options des « Commandes de la carte » mises en évidence : niveaux de gris, satellite, étiquettes et routes](images/manage-labels-and-basemaps-01.png)
+![Globe 3D avec la carte de base satellite et le menu « COMMANDES DE LA CARTE » ouvert : Globe 3D, Niveaux de gris, Sombre, Satellite, Étiquettes et Routes](images/manage-labels-and-basemaps-01.png)

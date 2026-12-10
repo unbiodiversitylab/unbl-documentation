@@ -1,6 +1,6 @@
 # What options do I have to visualize time series datasets?
 
-UN Biodiversity Lab provides you with access to datasets that show change over time. Some time series datasets are visualized over multiple years with animation, others can be visualized by specific year via the dropdown menu, and some are a combination of both with the ability to visualize animations of particular years that can be chosen from the dropdown menu. 
+UN Biodiversity Lab provides you with access to datasets that show change over time. Most time series datasets have a timeline in their legend, so you can show one year at a time or play the years as an animation.
 
 <details class="unbl-video">
   <summary>▶️ Prefer video? Click here!</summary>
@@ -16,19 +16,15 @@ UN Biodiversity Lab provides you with access to datasets that show change over t
   </div>
 </details>
 
-1.  Select the "Time series" tag in the filters tab to filter for datasets which are available as time series.
+1. In the 'DATASETS' tab, open 'FILTERS' and select the 'Time series' tag under 'Dataset tags' to list the datasets that are available as time series.
 
-2.	Select the dataset of interest. 
-3.	Customize based on the options available:
-	
-	a)	*Animation only*: Click on the play icon to the left to see the animation of changes over this time period. Select a specific time (year, month, or date) you want to show on the map by clicking directly on the timeline bar. To visualize a customized time range, select a specific time directly on the timeline bar and then click on the play icon to see changes over this time period.
-	
-	![Tree Cover Loss legend with the play button and timeline bar highlighted](images/time-series-data-01.png)
-	
-	**OR**
-	
-	b)	*Dropdown menu*: Select a specific year you want to show on the map by choosing it from the available layers in the dropdown menu on the legend. Only a single time period layer can be visualized using this option.
+    ![Filters open in the DATASETS tab, with the Time series tag selected under Dataset tags](images/time-series-data-01.png){style="width:380px !important"}
 
-	![Legend dropdown listing Biodiversity Intactness Index years, highlighted over the map](images/time-series-data-02.png)
+2. Switch on the dataset of interest. Its legend shows a timeline below the dataset name.
 
+3. Use the timeline to choose what the map shows:
 
+    - To show a single year (or month or date), click it on the timeline or drag the slider to it.
+    - To animate the changes over time, click the Play button (the triangle icon) to the left of the timeline. The map steps through the years in turn. Click the Pause button (two vertical bars) to stop on the year shown. If the timeline is on its last year, the Play button starts again from the first.
+
+    ![Biodiversity Habitat Index legend with its timeline from 2000 to 2024 highlighted, showing the Play button and the slider on 2024](images/time-series-data-02.png)
