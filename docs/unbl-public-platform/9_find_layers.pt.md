@@ -1,3 +1,8 @@
+---
+source_rev: 04130de1a0908198f60912961877c2780110b2d0
+translation_status: machine
+---
+
 # Como encontro conjuntos de dados adicionais para o meu país?
 
 Os dados no UN Biodiversity Lab incluem os melhores conjuntos de dados globais disponíveis relacionados com a natureza e o bem-estar humano, variando de biodiversidade a serviços dos ecossistemas, a dados socioeconómicos. Também incluímos conjuntos de dados regionais quando recomendado pelos utilizadores do UN Biodiversity Lab. Pode visualizar conjuntos de dados no UN Biodiversity Lab globalmente ou dentro de uma área de interesse.
