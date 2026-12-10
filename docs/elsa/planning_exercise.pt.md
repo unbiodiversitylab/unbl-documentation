@@ -70,7 +70,7 @@ O primeiro separador abaixo apresenta o problema clássico com que muitos planea
 
 ## Porque é que um computador faz isto {#why-a-computer}
 
-Uma grelha de 100 unidades de planeamento pode ser selecionada de 2^100^ formas diferentes, cerca de um milhão de milhões de milhões de milhões de milhões. Ninguém as conseguiria verificar uma a uma. Um país na ferramenta ELSA tem dezenas de milhares de unidades de planeamento.
+Uma grelha de 100 unidades de planeamento pode ser selecionada de 2^100^ formas diferentes, cerca de um milhão de milhões de milhões de milhões de milhões. Ninguém as conseguiria verificar uma a uma. Um país na ferramenta ELSA tem centenas de milhares de unidades de planeamento.
 
 - A **pesquisa do computador** utiliza o recozimento simulado (*simulated annealing*), o método utilizado pelo Marxan. Faz muitas pequenas alterações aleatórias e mantém a maior parte das alterações que melhoram a pontuação. Encontra boas respostas rapidamente, mas cada execução dá uma resposta ligeiramente diferente, e não consegue saber a que distância está da melhor resposta.
 - A **melhor resposta** foi calculada com o prioritizr, o software em que assenta a ferramenta ELSA, utilizando um solver exato. Numa grelha tão pequena, é a melhor resposta possível para essas definições. Para um país inteiro, a ferramenta ELSA para quando a sua resposta está a menos de 5% da melhor resposta possível, para que uma análise demore minutos e não dias.

@@ -65,7 +65,7 @@ The first tab below is the classic puzzle that many planners learn with. The sec
 
 ## Why a computer does this {#why-a-computer}
 
-A grid of 100 planning units can be selected in 2^100^ different ways, about a million million million million million. Nobody could check them one by one. A country in the ELSA tool has tens of thousands of planning units.
+A grid of 100 planning units can be selected in 2^100^ different ways, about a million million million million million. Nobody could check them one by one. A country in the ELSA tool has hundreds of thousands of planning units.
 
 - **Computer search** uses simulated annealing, the method that Marxan uses. It makes many small random changes and keeps most of the changes that improve the score. It finds good answers quickly, but each run gives a slightly different answer, and it cannot tell how far it is from the best answer.
 - **Best answer** was calculated with prioritizr, the software behind the ELSA tool, using an exact solver. On a grid this small it is the best possible answer for those settings. For a whole country, the ELSA tool stops when its answer is within 5% of the best possible answer, so that an analysis takes minutes rather than days.

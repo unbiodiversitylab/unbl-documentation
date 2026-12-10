@@ -70,7 +70,7 @@ Le premier onglet ci-dessous présente le problème classique avec lequel de nom
 
 ## Pourquoi un ordinateur s'en charge {#why-a-computer}
 
-Une grille de 100 unités de planification peut être sélectionnée de 2^100^ façons différentes, soit environ un million de millions de millions de millions de millions. Personne ne pourrait les vérifier une par une. Dans l'outil ELSA, un pays compte des dizaines de milliers d'unités de planification.
+Une grille de 100 unités de planification peut être sélectionnée de 2^100^ façons différentes, soit environ un million de millions de millions de millions de millions. Personne ne pourrait les vérifier une par une. Dans l'outil ELSA, un pays compte des centaines de milliers d'unités de planification.
 
 - La **recherche par ordinateur** utilise le recuit simulé, la méthode utilisée par Marxan. Elle apporte de nombreuses petites modifications aléatoires et conserve la plupart de celles qui améliorent le score. Elle trouve rapidement de bonnes solutions, mais chaque exécution donne une solution légèrement différente, et elle ne peut pas savoir à quelle distance elle se trouve de la meilleure solution.
 - La **meilleure solution** a été calculée avec prioritizr, le logiciel sur lequel repose l'outil ELSA, à l'aide d'un solveur exact. Sur une grille aussi petite, c'est la meilleure solution possible pour ces paramètres. Pour un pays entier, l'outil ELSA s'arrête lorsque sa solution se trouve à moins de 5 % de la meilleure solution possible, afin qu'une analyse prenne quelques minutes plutôt que plusieurs jours.

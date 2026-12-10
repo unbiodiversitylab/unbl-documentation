@@ -69,7 +69,7 @@ La primera pestaña de abajo es el rompecabezas clásico con el que aprenden muc
 
 ## Por qué lo hace una computadora {#why-a-computer}
 
-Una cuadrícula de 100 unidades de planificación se puede seleccionar de 2^100^ maneras diferentes, aproximadamente un quintillón (un 1 seguido de 30 ceros). Nadie podría comprobarlas una por una. Un país en la herramienta ELSA tiene decenas de miles de unidades de planificación.
+Una cuadrícula de 100 unidades de planificación se puede seleccionar de 2^100^ maneras diferentes, aproximadamente un quintillón (un 1 seguido de 30 ceros). Nadie podría comprobarlas una por una. Un país en la herramienta ELSA tiene cientos de miles de unidades de planificación.
 
 - La **búsqueda por computadora** utiliza el recocido simulado (simulated annealing), el método que utiliza Marxan. Hace muchos pequeños cambios al azar y conserva la mayoría de los cambios que mejoran la puntuación. Encuentra buenas respuestas rápidamente, pero cada ejecución da una respuesta ligeramente distinta y no puede saber a qué distancia está de la mejor respuesta.
 - La **mejor respuesta** se calculó con prioritizr, el software en el que se basa la herramienta ELSA, utilizando un solucionador exacto. En una cuadrícula tan pequeña, es la mejor respuesta posible para esos ajustes. Para un país entero, la herramienta ELSA se detiene cuando su respuesta está a menos del 5 % de la mejor respuesta posible, de modo que un análisis tarde minutos en lugar de días.
