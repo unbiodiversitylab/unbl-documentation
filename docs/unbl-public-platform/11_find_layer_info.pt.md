@@ -1,3 +1,8 @@
+---
+source_rev: 65b8f52f6d82509062df6c4fa1cf404ff9daf3f4
+translation_status: machine
+---
+
 # Como posso encontrar mais informações sobre cada conjunto de dados?
 
 <details class="unbl-video">
