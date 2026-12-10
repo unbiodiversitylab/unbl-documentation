@@ -33,7 +33,7 @@ translation_status: machine
 
     - une description de l'ensemble de données
     - des détails tels que la résolution, la version des données, la période et la date de publication
-    - **EN SAVOIR PLUS** : des liens pour en savoir plus sur l'ensemble de données et pour télécharger les données
+    - **EN SAVOIR PLUS** : des liens pour en savoir plus sur l'ensemble de données et pour télécharger les données, qui renvoient vers l'article dont est issu l'ensemble de données ou vers le site de son fournisseur
     - **SOURCE(S)** : les organisations qui ont produit les données
     - **CITATION SUGGÉRÉE** : comment citer l'ensemble de données, et comment citer UN Biodiversity Lab lorsque vous utilisez des cartes, des graphiques ou des statistiques issus de la plateforme
     - **LICENCE** : les conditions d'utilisation des données

@@ -33,7 +33,7 @@ translation_status: machine
 
     - uma descrição do conjunto de dados
     - detalhes como a resolução, a versão dos dados, o período de tempo e a data de publicação
-    - **SAIBA MAIS**: ligações para saber mais sobre o conjunto de dados e para descarregar os dados
+    - **SAIBA MAIS**: ligações para saber mais sobre o conjunto de dados e para descarregar os dados, que remetem para o artigo de onde provém o conjunto de dados ou para o sítio Web do seu fornecedor
     - **FONTE(S)**: as organizações que produziram os dados
     - **CITAÇÃO SUGERIDA**: como citar o conjunto de dados e como citar o UN Biodiversity Lab quando utilizar mapas, gráficos ou estatísticas da plataforma
     - **LICENÇA**: as condições de utilização dos dados

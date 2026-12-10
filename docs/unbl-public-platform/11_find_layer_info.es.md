@@ -33,7 +33,7 @@ translation_status: machine
 
     - una descripción del conjunto de datos
     - detalles como la resolución, la versión de datos, el período de tiempo y la fecha de publicación
-    - **MÁS INFORMACIÓN**: enlaces para saber más sobre el conjunto de datos y para descargar los datos
+    - **MÁS INFORMACIÓN**: enlaces para saber más sobre el conjunto de datos y para descargar los datos, que le llevan al artículo del que procede el conjunto de datos o al sitio web de su proveedor
     - **FUENTE(S)**: las organizaciones que produjeron los datos
     - **CITA SUGERIDA**: cómo citar el conjunto de datos y cómo citar UN Biodiversity Lab cuando utilice mapas, gráficos o estadísticas de la plataforma
     - **LICENCIA**: las condiciones de uso de los datos

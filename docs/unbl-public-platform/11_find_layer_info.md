@@ -28,7 +28,7 @@
 
     - a description of the dataset
     - details such as its resolution, data version, time period and publication date
-    - **LEARN MORE**: links to read more about the dataset and to download the data
+    - **LEARN MORE**: links to read more about the dataset and to download the data, which take you to the paper the dataset originated from or to the dataset provider's site
     - **SOURCE(S)**: the organizations that produced the data
     - **SUGGESTED CITATION**: how to cite the dataset, and how to cite UN Biodiversity Lab when you use maps, charts or statistics from the platform
     - **LICENSE**: the terms for using the data
