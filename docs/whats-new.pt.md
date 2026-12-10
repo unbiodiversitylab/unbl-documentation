@@ -1,5 +1,5 @@
 ---
-source_rev: 6dd6a238cfb7fb6644015819c60137efc5c95969
+source_rev: 39835a234aa3775ea2f70503c0b705434792bc5e
 translation_status: machine
 ---
 
@@ -7,6 +7,10 @@ translation_status: machine
 
 Alterações recentes neste guia do utilizador. Em caso de dúvidas, escreva para <support@unbiodiversitylab.org>.
 
+
+## Dezembro de 2026
+
+- Mapa base **escuro** no menu 'CONTROLES DE MAPA'. Consulte [Como adiciono/removo etiquetas de locais, estradas e a vista de satélite?](unbl-public-platform/6_manage_labels_and_basemaps.md)
 
 ## Novembro de 2026
 

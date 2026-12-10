@@ -1,5 +1,5 @@
 ---
-source_rev: 6dd6a238cfb7fb6644015819c60137efc5c95969
+source_rev: 39835a234aa3775ea2f70503c0b705434792bc5e
 translation_status: machine
 ---
 
@@ -9,6 +9,10 @@ Modifications récentes de ce guide de l'utilisateur. Pour toute question, écri
 
 !!! note
     Certaines de ces mises à jour ne sont pour l'instant disponibles qu'en anglais ; leur traduction est en cours.
+
+## Décembre 2026
+
+- Carte de base **sombre** dans les commandes de la carte. Voir [Comment ajouter/supprimer les étiquettes de lieux, les routes et la vue satellite ?](unbl-public-platform/6_manage_labels_and_basemaps.md)
 
 ## Novembre 2026
 

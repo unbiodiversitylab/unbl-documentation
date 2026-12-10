@@ -22,6 +22,8 @@ Add an entry under **Unreleased** in the same PR as your change. Group entries a
 - Customize dataset views: new legend screenshot in all five languages (now with a
   Portuguese one), with alt text naming the layers shown; information, opacity, show and
   hide icons retaken from the current legend (the show icon is no longer squashed).
+- Base map controls page: the new dark base map, a note that roads only appear at higher
+  zoom levels, and new screenshots of the MAP CONTROLS menu (all five languages).
 - ELSA Annex 3: data layer change log, in all five languages, linked from Annex 2 and
   the ELSA guide index.
 - What's new page (all five languages); data storage info sheet added to the Workspaces

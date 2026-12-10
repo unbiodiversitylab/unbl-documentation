@@ -1,5 +1,5 @@
 ---
-source_rev: 6dd6a238cfb7fb6644015819c60137efc5c95969
+source_rev: 39835a234aa3775ea2f70503c0b705434792bc5e
 translation_status: machine
 ---
 
@@ -7,6 +7,10 @@ translation_status: machine
 
 Последние изменения в этом руководстве пользователя. С вопросами обращайтесь по адресу <support@unbiodiversitylab.org>.
 
+
+## Декабрь 2026 года
+
+- **Тёмная** базовая карта в элементах управления картой. См. [Как мне добавить/удалить метки мест, дороги и спутниковый вид?](unbl-public-platform/6_manage_labels_and_basemaps.md)
 
 ## Ноябрь 2026 года
 
