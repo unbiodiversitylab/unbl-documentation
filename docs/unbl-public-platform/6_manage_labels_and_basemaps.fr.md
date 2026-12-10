@@ -1,5 +1,6 @@
 ---
-source_rev: 7d0c639514079856284ffd6d269b0caf62a4ac8f
+source_rev: 39835a234aa3775ea2f70503c0b705434792bc5e
+translation_status: machine
 ---
 
 # Comment ajouter/supprimer des étiquettes de lieu, des routes, et la vue satellite de la carte de base ?

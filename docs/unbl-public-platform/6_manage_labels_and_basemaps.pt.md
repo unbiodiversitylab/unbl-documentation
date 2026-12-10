@@ -1,3 +1,8 @@
+---
+source_rev: 39835a234aa3775ea2f70503c0b705434792bc5e
+translation_status: machine
+---
+
 # Como adiciono/removo etiquetas de locais, estradas e a vista de satélite do mapa base?
 
 <details class="unbl-video">

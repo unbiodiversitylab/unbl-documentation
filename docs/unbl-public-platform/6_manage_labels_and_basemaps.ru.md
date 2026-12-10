@@ -1,3 +1,8 @@
+---
+source_rev: 39835a234aa3775ea2f70503c0b705434792bc5e
+translation_status: machine
+---
+
 # Как мне добавить/удалить метки мест, дороги и спутниковый вид в базовой карте?
 
 <details class="unbl-video">
