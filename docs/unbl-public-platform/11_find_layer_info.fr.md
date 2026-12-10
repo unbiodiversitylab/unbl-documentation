@@ -1,5 +1,6 @@
 ---
-source_rev: 44959cf2c6aee55b94e602a356d6e8b88bac3acb
+source_rev: d69a1e5af348655fdd217792129d5fe9b446f6f7
+translation_status: machine
 ---
 
 # Comment trouver plus d'informations sur chaque ensemble de données ?
@@ -18,8 +19,40 @@ source_rev: 44959cf2c6aee55b94e602a356d6e8b88bac3acb
   </div>
 </details>
 
-1. Sélectionnez l'ensemble de données et chargez-le sur la carte.
+1. Sélectionnez un ensemble de données et chargez-le sur la carte.
 
-2. Dans le coin inférieur gauche de la carte, une légende indique le nom et la symbologie de tous les ensembles de données actuellement activés sur la carte. Cliquez sur l'icône ![Informations](images/icons/info-icon.png){.inline-icon} pour afficher les informations relatives à l'ensemble de données. Vous pouvez également cliquer sur la même icône ![Informations](images/icons/info-icon.png){.inline-icon} située juste à côté du bouton d'activation de chaque ensemble de données dans l'onglet de recherche d'ensembles de données. Les informations fournies comprennent une description de l'ensemble de données, l'organisation source, des citations et des liens pour télécharger les données.
+2. Dans la légende, dans le coin inférieur gauche de la carte, cliquez sur l'icône ![Informations](images/icons/info-icon.png){.inline-icon} à côté du nom de l'ensemble de données.
 
-![Fenêtre d'informations de Crop Suitability ouverte depuis la légende, avec EN SAVOIR PLUS et les sources mises en évidence](images/find-layer-info-01.png)
+    ![Indice d'Intégrité de la Biodiversité (BII) dans la légende, informations repliées et icône d'informations mise en évidence](images/find-layer-info-01.png){style="width:475px !important"}
+
+    Les informations s'affichent dans la légende, sous le nom.
+
+    ![Informations sur l'Indice d'Intégrité de la Biodiversité (BII) dépliées dans la légende, avec l'icône d'informations mise en évidence](images/find-layer-info-02.png){style="width:475px !important"}
+
+3. Lisez les informations, en faisant défiler la légende vers le bas si nécessaire. Selon l'ensemble de données, elles comprennent :
+
+    - une description de l'ensemble de données
+    - des détails tels que la résolution, la version des données, la période et la date de publication
+    - **EN SAVOIR PLUS** : des liens pour en savoir plus sur l'ensemble de données et pour télécharger les données, qui renvoient vers l'article dont est issu l'ensemble de données ou vers le site de son fournisseur
+    - **SOURCE(S)** : les organisations qui ont produit les données
+    - **CITATION SUGGÉRÉE** : comment citer l'ensemble de données, et comment citer UN Biodiversity Lab lorsque vous utilisez des cartes, des graphiques ou des statistiques issus de la plateforme
+    - **LICENCE** : les conditions d'utilisation des données
+
+    Si les informations ont été traduites automatiquement, un avertissement au-dessus de la description le signale.
+
+4. Pour replier les informations, cliquez de nouveau sur l'icône ![Informations (développées)](images/icons/info-icon-expanded.png){.inline-icon}.
+
+!!! tip
+    Vous pouvez aussi consulter les informations d'un ensemble de données avant de le charger. Dans l'onglet **DONNÉES**, cliquez sur l'icône ![Informations](images/icons/info-icon.png){.inline-icon} à côté du bouton d'activation de l'ensemble de données. Les informations s'ouvrent dans un panneau à côté de la barre latérale ; cliquez sur le bouton de fermeture (X) pour le fermer.
+
+## Informations sur une zone d'un ensemble de données vectorielles
+
+Certains ensembles de données du UN Biodiversity Lab sont des données vectorielles : ils sont constitués de formes, comme des polygones, plutôt que d'une image continue. Pour ces ensembles de données, vous pouvez cliquer sur une forme de la carte pour afficher plus d'informations sur cette zone.
+
+1. Dans l'onglet **DONNÉES**, ouvrez **FILTRES** et sélectionnez **Vecteur** sous **Type de jeu de données** pour afficher les ensembles de données vectorielles, puis chargez-en un sur la carte.
+
+2. Cliquez sur l'une de ses formes sur la carte. Une fenêtre contextuelle s'ouvre avec des informations sur cette zone. Son contenu dépend de l'ensemble de données.
+
+    ![Fenêtre contextuelle Occurrences d’espèces GBIF - Vecteur pour une maille du nord-ouest de l'Italie, indiquant 1288 occurrences d'Amphibia dans les catégories En danger critique et En danger, et une liste d'occurrences de Salamandra lanzai avec photos](images/find-layer-info-03.png)
+
+3. Pour fermer la fenêtre contextuelle, cliquez sur le bouton de fermeture (X).
