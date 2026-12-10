@@ -45,7 +45,7 @@ Los datos del UN Biodiversity Lab incluyen los mejores conjuntos de datos global
 
 3. Haga clic en el botón de activación situado a la derecha del nombre del conjunto de datos para cargar este conjunto de datos en el mapa.
 
-4. Vuelva a hacer clic en el botón de activación o haga clic en el icono X de la información del conjunto de datos para eliminar este conjunto de datos.
+4. Vuelva a hacer clic en el botón de activación o haga clic en el icono **X** de la leyenda del conjunto de datos para eliminar este conjunto de datos.
 
 	![Índice de Vegetación Diferencial Normalizada MODIS (NDVI) activado, con FILTROS, el botón de activación y el icono X de la leyenda resaltados](images/find-layers-04.png){ style="width:80%" }
 

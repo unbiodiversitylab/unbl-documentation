@@ -64,7 +64,7 @@ Above the dataset list, next to the number of datasets found, two menus change h
 
 5.	To go back to a single list, choose **None** in the **Group by** menu. You can also choose **Type** to group datasets into Raster and Vector data.
 
-Grouping by category helps when you don't know the name of the dataset you need. Open the theme you are working on, for example Protected and Conserved Areas or Water, and look through everything UN Biodiversity Lab holds on it. The numbers next to the headings show how much data is available for each theme. Your search text, tags and filters still apply inside each category, so you can narrow a theme down further. To see the latest additions to a theme, sort by **Date added** while grouping by **Category**.
+Grouping by category helps when you do not know the name of the dataset you need. Open the theme you are working on, for example Protected and Conserved Areas or Water, and look through everything UN Biodiversity Lab holds on it. The numbers next to the headings show how much data is available for each theme. Your search text, tags and filters still apply inside each category, so you can narrow a theme down further. To see the latest additions to a theme, sort by **Date added** while grouping by **Category**.
 
 !!! note
     A dataset can belong to more than one category, so it can appear under several headings. The numbers next to the headings can therefore add up to more than the total number of datasets.

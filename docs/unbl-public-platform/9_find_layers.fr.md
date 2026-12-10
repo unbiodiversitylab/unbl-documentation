@@ -38,10 +38,10 @@ Les données du UN Biodiversity Lab comprennent les meilleurs ensembles de donn�
 
 	**OU**
 
-	c) Cliquez pour développer les balises des ensembles de données et sélectionnez la balise qui vous intéresse. Vous pouvez ensuite sélectionner l'ensemble de données souhaité dans la liste.
+	c) Cliquez pour développer les étiquettes des ensembles de données et sélectionnez l'étiquette qui vous intéresse. Vous pouvez ensuite sélectionner l'ensemble de données souhaité dans la liste.
 
-	![Flèche des filtres et menu déroulant des balises d'ensembles de données mis en évidence, avec la liste des balises](images/find-layers-02.png){ width="300" }
-	![Filtres avec la balise DPG Open Data et la catégorie Agriculture sélectionnées et mises en évidence](images/find-layers-03.png){ width="300" }
+	![Flèche des filtres et menu déroulant des étiquettes d'ensembles de données mis en évidence, avec la liste des étiquettes](images/find-layers-02.png){ width="300" }
+	![Filtres avec l'étiquette DPG Open Data et la catégorie Agriculture sélectionnées et mises en évidence](images/find-layers-03.png){ width="300" }
 
 3. Cliquez sur le bouton à bascule situé à droite du nom de l'ensemble de données pour charger cet ensemble de données sur la carte.
 
@@ -69,7 +69,7 @@ Au-dessus de la liste des ensembles de données, à côté du nombre d'ensembles
 
 5.	Pour revenir à une seule liste, choisissez **Aucun** dans le menu **Grouper par**. Vous pouvez aussi choisir **Type** pour regrouper les ensembles de données en données raster et vecteur.
 
-Le regroupement par catégorie est utile lorsque vous ne connaissez pas le nom de l'ensemble de données dont vous avez besoin. Ouvrez le thème sur lequel vous travaillez, par exemple Aires Protégées et Conservées ou Eau, et parcourez tout ce que le UN Biodiversity Lab propose sur ce sujet. Les nombres à côté des titres indiquent la quantité de données disponibles pour chaque thème. Votre texte de recherche, vos balises et vos filtres s'appliquent toujours dans chaque catégorie : vous pouvez donc affiner un thème davantage. Pour voir les derniers ajouts à un thème, triez par **Date d'ajout** tout en regroupant par **Catégorie**.
+Le regroupement par catégorie est utile lorsque vous ne connaissez pas le nom de l'ensemble de données dont vous avez besoin. Ouvrez le thème sur lequel vous travaillez, par exemple Aires Protégées et Conservées ou Eau, et parcourez tout ce que le UN Biodiversity Lab propose sur ce sujet. Les nombres à côté des titres indiquent la quantité de données disponibles pour chaque thème. Votre texte de recherche, vos étiquettes et vos filtres s'appliquent toujours dans chaque catégorie : vous pouvez donc affiner un thème davantage. Pour voir les derniers ajouts à un thème, triez par **Date d'ajout** tout en regroupant par **Catégorie**.
 
 !!! note
     Un ensemble de données peut appartenir à plusieurs catégories et donc apparaître sous plusieurs titres. La somme des nombres affichés à côté des titres peut donc dépasser le nombre total d'ensembles de données.
