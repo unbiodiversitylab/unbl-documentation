@@ -1,5 +1,5 @@
 ---
-source_rev: 84de361b4bb37116d7f5388c69d43eb4d5bb4e9d
+source_rev: 4a9ffaad7d0237143c06c8dad6852738a9575175
 translation_status: machine
 ---
 # Editar uma execução de análise ELSA

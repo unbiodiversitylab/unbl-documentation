@@ -1,3 +1,7 @@
+---
+source_rev: 4a9ffaad7d0237143c06c8dad6852738a9575175
+translation_status: machine
+---
 # Herramienta de Planificación Espacial Integrada ELSA del UN Biodiversity Lab Guía del usuario   
 
 El objetivo de esta guía del usuario es ofrecer una visión general clara y concisa sobre el uso de la herramienta de planificación espacial integrada del UN Biodiversity Lab (UNBL) para las Áreas Esenciales para el Soporte de la Vida (ELSA, por sus siglas en inglés). Esta herramienta se ha desarrollado para ayudar a los países a utilizar la planificación espacial integrada con el fin de apoyar la aplicación del Marco Mundial de Biodiversidad Kunming-Montreal mediante un enfoque de Planificación Sistemática de la Conservación (SCP) respaldado por el UNBL.  

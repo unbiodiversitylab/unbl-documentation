@@ -1,5 +1,5 @@
 ---
-source_rev: be39f8f2e5aa0c69faa532076a4f4e8b7c307cce
+source_rev: 4a9ffaad7d0237143c06c8dad6852738a9575175
 translation_status: machine
 ---
 # Visão Geral da Ferramenta de Planeamento Espacial Integrado ELSA
