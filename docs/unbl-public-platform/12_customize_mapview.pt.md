@@ -22,4 +22,4 @@ Ao selecionar vários conjuntos de dados, pode personalizar o mapa ajustando a s
 
 3. Para ocultar temporariamente um conjunto de dados no mapa, clique no ícone ![Mostrar (olho)](images/icons/show-icon.png){.inline-icon}. Para o tornar novamente visível, clique no ícone ![Ocultar (olho riscado)](images/icons/hide-icon.png){.inline-icon}.
 
-![Legenda com Tree Cover Loss acima de WDPA, com os ícones de ordem, opacidade e visibilidade destacados](images/customize-mapview-01.png)
+![Legenda com Perda de Cobertura Arbórea acima de Áreas Protegidas Terrestres WDPCA, com os ícones de ordem, opacidade e visibilidade destacados](images/customize-mapview-01.png)

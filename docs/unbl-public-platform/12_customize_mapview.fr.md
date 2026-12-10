@@ -1,5 +1,5 @@
 ---
-source_rev: 44959cf2c6aee55b94e602a356d6e8b88bac3acb
+source_rev: 6591ab68394a564237206261eb1855077549e0b8
 translation_status: machine
 ---
 
@@ -27,4 +27,4 @@ Lorsque vous sélectionnez plusieurs ensembles de données, vous pouvez personna
 
 3. Pour masquer temporairement un ensemble de données sur la carte, cliquez sur l'icône ![Afficher (œil)](images/icons/show-icon.png){.inline-icon} (Masquer l'ensemble de données). Pour le rendre à nouveau visible, cliquez sur l'icône ![Masquer (œil barré)](images/icons/hide-icon.png){.inline-icon} (Afficher l'ensemble de données).
 
-![Légende avec Tree Cover Loss au-dessus de WDPA, mettant en évidence les icônes d'ordre, d'opacité et de visibilité](images/customize-mapview-01.png)
+![Légende avec « Perte de couverture arboriculaire » au-dessus de « Aires Protégées Terrestres WDPCA », mettant en évidence les icônes d'ordre, d'opacité et de visibilité](images/customize-mapview-01.png)

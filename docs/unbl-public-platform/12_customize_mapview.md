@@ -22,4 +22,4 @@ When selecting multiple datasets, you can customize the map by adjusting their o
 
 3. To temporarily hide a dataset on the map, click on the ![Show (eye)](images/icons/show-icon.png){.inline-icon} icon. To make it visible again, click on the ![Hide (crossed-out eye)](images/icons/hide-icon.png){.inline-icon} icon.
 
-![Legend with Tree Cover Loss above WDPA, highlighting the drag handle, opacity and visibility icons](images/customize-mapview-01.png)
+![Legend with Tree Cover Loss above Terrestrial Protected Areas WDPCA, highlighting the drag handle, opacity and visibility icons](images/customize-mapview-01.png)
