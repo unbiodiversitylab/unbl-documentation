@@ -11,6 +11,7 @@ Alterações recentes neste guia do utilizador. Em caso de dúvidas, escreva par
 ## Dezembro de 2026
 
 - **Ordenar e agrupar a lista de conjuntos de dados**: ordene os conjuntos de dados de A a Z ou de Z a A, veja primeiro os adicionados mais recentemente ou agrupe-os por categoria para os explorar por tema. Consulte [Como encontro conjuntos de dados adicionais para o meu país?](unbl-public-platform/9_find_layers.md#sort-and-group-the-dataset-list)
+- Mapa base **escuro** no menu 'CONTROLES DE MAPA'. Consulte [Como adiciono/removo etiquetas de locais, estradas e a vista de satélite?](unbl-public-platform/6_manage_labels_and_basemaps.md)
 
 ## Novembro de 2026
 

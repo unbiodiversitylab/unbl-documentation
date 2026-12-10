@@ -18,10 +18,10 @@ El UN Biodiversity Lab puede ayudarle a navegar hasta una zona específica de in
 
 Para buscar un área de interés, puede:
 
-1. Haga clic en el icono «LUGARES», escriba el nombre del país o jurisdicción que le interese en el cuadro de búsqueda y seleccione el lugar deseado de la lista de resultados de búsqueda.
+1. Haga clic en la pestaña «LUGARES», escriba el nombre del país o jurisdicción que le interese en el cuadro de búsqueda y seleccione el lugar deseado de la lista de resultados de búsqueda.
 
 	**O**
 
-2. Haga clic en el icono «LUGARES»; luego haga clic para expandir el cuadro de filtros y seleccionar el filtro que le interese. A continuación, puede seleccionar el lugar deseado en la lista de resultados de búsqueda.
+2. Haga clic en la pestaña «LUGARES»; luego haga clic para expandir el cuadro de filtros y seleccionar el filtro que le interese. A continuación, puede seleccionar el lugar deseado en la lista de resultados de búsqueda.
 
 ![Pestaña «LUGARES» con el cuadro de búsqueda, los filtros y las opciones de tipo de lugar resaltados](images/find-country-01.png)

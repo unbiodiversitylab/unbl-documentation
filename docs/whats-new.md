@@ -5,6 +5,7 @@ Recent changes to this user guide. For questions, contact <support@unbiodiversit
 ## December 2026
 
 - **Sort and group the dataset list**: sort datasets A–Z or Z–A, see the most recently added first, or group them by category to browse by theme. See [How do I find additional datasets for my country?](unbl-public-platform/9_find_layers.md#sort-and-group-the-dataset-list)
+- **Dark base map** in the map controls. See [How do I add/remove place labels, roads, and satellite view?](unbl-public-platform/6_manage_labels_and_basemaps.md)
 
 ## November 2026
 
