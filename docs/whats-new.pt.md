@@ -10,7 +10,7 @@ Alterações recentes neste guia do utilizador. Em caso de dúvidas, escreva par
 
 ## Dezembro de 2026
 
-- As **informações dos conjuntos de dados** abrem-se agora dentro da legenda: passos e capturas de ecrã atualizados, e como voltar a recolhê-las. Consulte [Como posso encontrar mais informações sobre cada conjunto de dados?](unbl-public-platform/11_find_layer_info.md)
+- As **informações dos conjuntos de dados** abrem-se agora dentro da legenda: passos e capturas de ecrã atualizados, e como voltar a recolhê-las. Uma nova secção explica como clicar numa forma de um conjunto de dados vetorial para ver informações sobre essa área. Consulte [Como posso encontrar mais informações sobre cada conjunto de dados?](unbl-public-platform/11_find_layer_info.md)
 
 ## Novembro de 2026
 

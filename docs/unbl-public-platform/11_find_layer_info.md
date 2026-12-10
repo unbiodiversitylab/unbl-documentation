@@ -37,3 +37,15 @@
 
 !!! tip
     You can also read a dataset's information before loading it. In the **DATASETS** tab, click the ![Information](images/icons/info-icon.png){.inline-icon} icon next to the dataset's toggle. The information opens in a panel beside the sidebar; click the close button (X) to close it.
+
+## Information about an area of a vector dataset
+
+Some datasets on UN Biodiversity Lab are vector datasets: they are made of shapes, such as polygons, rather than a continuous image. For these datasets, you can click a shape on the map to see more information about that area.
+
+1. In the **DATASETS** tab, open **FILTERS** and select **Vector** under **Dataset type** to list the vector datasets, then load one of them on the map.
+
+2. Click one of its shapes on the map. A pop-up opens with information about that area. What it shows depends on the dataset.
+
+    ![GBIF Species Occurrences pop-up for a grid square in north-west Italy, showing 1288 Amphibia occurrences in the Critically Endangered and Endangered categories and a list of Salamandra lanzai records with photos](images/find-layer-info-03.png)
+
+3. To close the pop-up, click the close button (X).

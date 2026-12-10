@@ -12,7 +12,7 @@ Modifications récentes de ce guide de l'utilisateur. Pour toute question, écri
 
 ## Décembre 2026
 
-- Les **informations sur les ensembles de données** s'ouvrent désormais dans la légende : étapes et captures d'écran mises à jour, et comment les replier. Voir [Comment trouver plus d'informations sur chaque ensemble de données ?](unbl-public-platform/11_find_layer_info.md)
+- Les **informations sur les ensembles de données** s'ouvrent désormais dans la légende : étapes et captures d'écran mises à jour, et comment les replier. Une nouvelle section explique comment cliquer sur une forme d'un ensemble de données vectorielles pour afficher des informations sur cette zone. Voir [Comment trouver plus d'informations sur chaque ensemble de données ?](unbl-public-platform/11_find_layer_info.md)
 
 ## Novembre 2026
 

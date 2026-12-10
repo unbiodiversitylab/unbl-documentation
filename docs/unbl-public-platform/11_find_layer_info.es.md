@@ -44,3 +44,15 @@ translation_status: machine
 
 !!! tip
     También puede consultar la información de un conjunto de datos antes de cargarlo. En la pestaña **DATOS**, haga clic en el icono ![Información](images/icons/info-icon.png){.inline-icon} situado junto al botón de activación del conjunto de datos. La información se abre en un panel junto a la barra lateral; haga clic en el botón de cierre (X) para cerrarlo.
+
+## Información sobre una zona de un conjunto de datos vectorial
+
+Algunos conjuntos de datos del UN Biodiversity Lab son conjuntos de datos vectoriales: están formados por formas, como polígonos, en lugar de una imagen continua. En estos conjuntos de datos, puede hacer clic en una forma del mapa para ver más información sobre esa zona.
+
+1. En la pestaña **DATOS**, abra **FILTROS** y seleccione **Vectorial** en **Tipo de conjunto de datos** para ver los conjuntos de datos vectoriales; después, cargue uno de ellos en el mapa.
+
+2. Haga clic en una de sus formas en el mapa. Se abre una ventana emergente con información sobre esa zona. Lo que muestra depende del conjunto de datos.
+
+    ![Ventana emergente de Ocurrencias de especies en GBIF - Vector para una celda de la cuadrícula en el noroeste de Italia, con 1288 ocurrencias de Amphibia en las categorías En Peligro Crítico y En Peligro y una lista de registros de Salamandra lanzai con fotos](images/find-layer-info-03.png)
+
+3. Para cerrar la ventana emergente, haga clic en el botón de cierre (X).

@@ -4,7 +4,7 @@ Recent changes to this user guide. For questions, contact <support@unbiodiversit
 
 ## December 2026
 
-- **Dataset information** now opens inside the legend: updated steps and screenshots, and how to collapse it again. See [How do I find more information about each dataset?](unbl-public-platform/11_find_layer_info.md)
+- **Dataset information** now opens inside the legend: updated steps and screenshots, and how to collapse it again. A new section explains how to click a shape of a vector dataset to see information about that area. See [How do I find more information about each dataset?](unbl-public-platform/11_find_layer_info.md)
 
 ## November 2026
 

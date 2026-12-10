@@ -44,3 +44,15 @@ translation_status: machine
 
 !!! tip
     Vous pouvez aussi consulter les informations d'un ensemble de données avant de le charger. Dans l'onglet **DONNÉES**, cliquez sur l'icône ![Informations](images/icons/info-icon.png){.inline-icon} à côté du bouton d'activation de l'ensemble de données. Les informations s'ouvrent dans un panneau à côté de la barre latérale ; cliquez sur le bouton de fermeture (X) pour le fermer.
+
+## Informations sur une zone d'un ensemble de données vectorielles
+
+Certains ensembles de données du UN Biodiversity Lab sont des données vectorielles : ils sont constitués de formes, comme des polygones, plutôt que d'une image continue. Pour ces ensembles de données, vous pouvez cliquer sur une forme de la carte pour afficher plus d'informations sur cette zone.
+
+1. Dans l'onglet **DONNÉES**, ouvrez **FILTRES** et sélectionnez **Vecteur** sous **Type de jeu de données** pour afficher les ensembles de données vectorielles, puis chargez-en un sur la carte.
+
+2. Cliquez sur l'une de ses formes sur la carte. Une fenêtre contextuelle s'ouvre avec des informations sur cette zone. Son contenu dépend de l'ensemble de données.
+
+    ![Fenêtre contextuelle Occurrences d’espèces GBIF - Vecteur pour une maille du nord-ouest de l'Italie, indiquant 1288 occurrences d'Amphibia dans les catégories En danger critique et En danger, et une liste d'occurrences de Salamandra lanzai avec photos](images/find-layer-info-03.png)
+
+3. Pour fermer la fenêtre contextuelle, cliquez sur le bouton de fermeture (X).
