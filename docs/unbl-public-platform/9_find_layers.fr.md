@@ -24,11 +24,9 @@ Les données du UN Biodiversity Lab comprennent les meilleurs ensembles de donn�
   </div>
 </details>
 
-1. Naviguez vers la zone qui vous intéresse, si vous le souhaitez. Vous pouvez également rester sur la vue mondiale.
+1. Cliquez sur l'onglet DONNÉES.
 
-2. Cliquez sur l'onglet DONNÉES.
-
-3. Pour rechercher un ensemble de données, vous pouvez soit :
+2. Pour rechercher un ensemble de données, vous pouvez soit :
 
 	a) Saisissez le nom de l'ensemble de données que vous souhaitez consulter dans le champ de recherche et sélectionnez le résultat souhaité dans la liste des ensembles de données (*remarque : votre recherche doit comporter au moins 3 caractères*).
 
@@ -36,20 +34,20 @@ Les données du UN Biodiversity Lab comprennent les meilleurs ensembles de donn�
 
 	b) Cliquez pour développer les filtres afin d'afficher et de sélectionner les catégories d'ensembles de données qui vous intéressent. Vous pouvez ensuite sélectionner l'ensemble de données souhaité dans la liste des résultats de recherche.
 
-	![Onglet DATASETS avec le champ de recherche, les filtres développés et les cases des catégories d'ensembles de données](images/find-layers-01.png)
+	![Onglet DONNÉES avec le champ de recherche, les filtres développés, les étiquettes et la liste complète des catégories d'ensembles de données](images/find-layers-01.png)
 
 	**OU**
 
 	c) Cliquez pour développer les balises des ensembles de données et sélectionnez la balise qui vous intéresse. Vous pouvez ensuite sélectionner l'ensemble de données souhaité dans la liste.
 
 	![Flèche des filtres et menu déroulant des balises d'ensembles de données mis en évidence, avec la liste des balises](images/find-layers-02.png)
-	![Filtres avec la balise CongoPeat et la catégorie Agriculture sélectionnées et mises en évidence](images/find-layers-03.png)
+	![Filtres avec la balise DPG Open Data et la catégorie Agriculture sélectionnées et mises en évidence](images/find-layers-03.png)
 
-4. Cliquez sur le bouton à bascule situé à droite du nom de l'ensemble de données pour charger cet ensemble de données sur la carte.
+3. Cliquez sur le bouton à bascule situé à droite du nom de l'ensemble de données pour charger cet ensemble de données sur la carte.
 
-5. Cliquez à nouveau sur le bouton bascule, ou cliquez sur l'icône **X** dans la légende de l'ensemble de données pour supprimer cet ensemble de données.
+4. Cliquez à nouveau sur le bouton bascule, ou cliquez sur l'icône **X** dans la légende de l'ensemble de données pour supprimer cet ensemble de données.
 
-	![Global Forest Cover activé, avec les filtres, le bouton à bascule et l'icône X de la légende mis en évidence](images/find-layers-04.png)
+	![Indice de végétation à différence normalisée MODIS (NDVI) activé, avec FILTRES, le bouton à bascule et l'icône X de la légende mis en évidence](images/find-layers-04.png)
 
 ## Trier et regrouper la liste des ensembles de données {#sort-and-group-the-dataset-list}
 

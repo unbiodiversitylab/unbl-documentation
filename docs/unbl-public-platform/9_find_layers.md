@@ -19,11 +19,9 @@ Data on UN Biodiversity Lab include the best available global datasets related t
   </div>
 </details>
 
-1.	Navigate to your area of interest, if preferred. You can also stay on the global view. 
+1.	Click on the 'DATASETS' tab.
 
-2.	Click on the 'DATASETS' tab icon.
-
-3.	To search for a dataset, you can either:
+2.	To search for a dataset, you can either:
 
 	a) Type the name of the dataset you want to view into the search box and select the desired result in the dataset list (note: your search must include at least 3 characters).
     
@@ -31,20 +29,20 @@ Data on UN Biodiversity Lab include the best available global datasets related t
     
     b) Click to expand the filters to view and select the dataset categories of your interest. You then can select the desired dataset from the search result list.
 
-	![DATASETS tab with search box, expanded FILTERS and dataset category checkboxes](images/find-layers-01.png)
+	![DATASETS tab with search box, expanded FILTERS, Dataset tags and the full list of dataset categories](images/find-layers-01.png)
 	
 	**OR**
 	
 	c) Click to expand the dataset tags and select your tag of interest. You then can select the desired dataset from the list.
 	
 	![FILTERS arrow and Dataset tags dropdown highlighted, showing the list of tags](images/find-layers-02.png)
-	![Filters with the CongoPeat tag and Agriculture category selected and highlighted](images/find-layers-03.png)
+	![Filters with the DPG Open Data tag and Agriculture category selected and highlighted](images/find-layers-03.png)
 
-4.	Click the toggle button to the right of the dataset name to load this dataset to the map. 
+3.	Click the toggle button to the right of the dataset name to load this dataset to the map. 
 
-5.	Click the toggle button again or click the **X** icon in the dataset legend to remove this dataset.
+4.	Click the toggle button again or click the **X** icon in the dataset legend to remove this dataset.
 
-	![Global Forest Cover toggled on, with FILTERS, the toggle and legend X icon highlighted](images/find-layers-04.png)
+	![MODIS Normalized Difference Vegetation Index (NDVI) switched on, with FILTERS, the toggle and the legend X icon highlighted](images/find-layers-04.png)
 
 ## Sort and group the dataset list
 

@@ -20,7 +20,9 @@ Add an entry under **Unreleased** in the same PR as your change. Group entries a
 
 ### Content
 - Find datasets page: new section on sorting the dataset list (A–Z/Z–A, Date added)
-  and grouping it by category, with a new screenshot in all five languages.
+  and grouping it by category, with a new screenshot in all five languages. The page's
+  other screenshots retaken from the current app (figures 1, 3 and 4), and the optional
+  "navigate to your area of interest" step removed.
 - ELSA Annex 3: data layer change log, in all five languages, linked from Annex 2 and
   the ELSA guide index.
 - What's new page (all five languages); data storage info sheet added to the Workspaces

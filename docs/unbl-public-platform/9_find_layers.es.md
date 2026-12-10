@@ -24,11 +24,9 @@ Los datos del UN Biodiversity Lab incluyen los mejores conjuntos de datos global
   </div>
 </details>
 
-1. Navegue hasta su área de interés, si lo prefiere. También puede permanecer en la vista global.
+1. Haga clic en la pestaña «DATOS».
 
-2. Haga clic en la pestaña «DATOS».
-
-3. Para buscar un conjunto de datos, puede:
+2. Para buscar un conjunto de datos, puede:
 
 	a) Escribir el nombre del conjunto de datos que desea ver en el cuadro de búsqueda y seleccionar el resultado deseado en la lista de conjuntos de datos (*nota: su búsqueda debe incluir al menos 3 caracteres*).
     
@@ -36,20 +34,20 @@ Los datos del UN Biodiversity Lab incluyen los mejores conjuntos de datos global
     
     b) Haga clic para expandir los filtros, ver y seleccionar las categorías de conjuntos de datos que le interesen. A continuación, puede seleccionar el conjunto de datos deseado de la lista de resultados de la búsqueda.
 
-	![Pestaña «DATOS» con el cuadro de búsqueda, los filtros expandidos y las casillas de categorías de conjuntos de datos](images/find-layers-01.png)
+	![Pestaña «DATOS» con el cuadro de búsqueda, los filtros expandidos, las etiquetas y la lista completa de categorías de conjuntos de datos](images/find-layers-01.png)
 	
 	**O**
 	
 	c) Haga clic para ampliar las etiquetas del conjunto de datos y seleccione la etiqueta que le interese. A continuación, puede seleccionar el conjunto de datos deseado de la lista.
 	
 	![Flecha de los filtros y menú desplegable de etiquetas de conjuntos de datos resaltados, con la lista de etiquetas](images/find-layers-02.png)
-	![Filtros con la etiqueta CongoPeat y la categoría Agricultura seleccionadas y resaltadas](images/find-layers-03.png)
+	![Filtros con la etiqueta DPG Open Data y la categoría Agricultura seleccionadas y resaltadas](images/find-layers-03.png)
 
-4. Haga clic en el botón de activación situado a la derecha del nombre del conjunto de datos para cargar este conjunto de datos en el mapa.
+3. Haga clic en el botón de activación situado a la derecha del nombre del conjunto de datos para cargar este conjunto de datos en el mapa.
 
-5. Vuelva a hacer clic en el botón de activación o haga clic en el icono X de la información del conjunto de datos para eliminar este conjunto de datos.
+4. Vuelva a hacer clic en el botón de activación o haga clic en el icono X de la información del conjunto de datos para eliminar este conjunto de datos.
 
-	![Global Forest Cover activado, con los filtros, el botón de activación y el icono X de la leyenda resaltados](images/find-layers-04.png)
+	![Índice de Vegetación Diferencial Normalizada MODIS (NDVI) activado, con FILTROS, el botón de activación y el icono X de la leyenda resaltados](images/find-layers-04.png)
 
 ## Ordenar y agrupar la lista de conjuntos de datos {#sort-and-group-the-dataset-list}
 
