@@ -36,8 +36,7 @@ In all five languages:
 > This exercise is adapted, with permission, from the *Conservation Planning
 > Exercise* created by [Trevor Wiens](https://www.louistoolkit.ca/en/about/team/)
 > of Apropos Information Systems, available at
-> [marxansolutions.org](https://marxansolutions.org/training/). The data on this
-> page is invented for practice.
+> [marxansolutions.org](https://marxansolutions.org/training/).
 
 ## Published
 

@@ -8,7 +8,7 @@ translation_status: machine
 A ferramenta ELSA pede ao utilizador que defina metas baseadas em área, pesos e um fator de penalização de fronteira. Em seguida, um computador determina onde deve ficar cada ação. Nesta página, pode tomar o mesmo tipo de decisão por si próprio, numa pequena grelha, antes de utilizar a ferramenta com dados nacionais. O exercício demora cerca de dez minutos. Nada do que fizer aqui é guardado ou enviado para qualquer lado.
 
 !!! note "Créditos"
-    Este exercício é uma adaptação, autorizada, do *Conservation Planning Exercise* (Exercício de Planeamento da Conservação), criado por [Trevor Wiens](https://www.louistoolkit.ca/en/about/team/), da Apropos Information Systems, e disponível em [marxansolutions.org](https://marxansolutions.org/training/). Os dados desta página são fictícios e servem apenas para praticar.
+    Este exercício é uma adaptação, autorizada, do *Conservation Planning Exercise* (Exercício de Planeamento da Conservação), criado por [Trevor Wiens](https://www.louistoolkit.ca/en/about/team/), da Apropos Information Systems, e disponível em [marxansolutions.org](https://marxansolutions.org/training/).
 
 
 ## Duas formas de colocar a questão de planeamento {#two-questions}

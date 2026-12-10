@@ -8,7 +8,7 @@ translation_status: machine
 L'outil ELSA vous demande de définir des objectifs basés sur les zones, des pondérations et un facteur de pénalité de limites. Un ordinateur détermine ensuite où chaque action doit être placée. Sur cette page, vous pouvez prendre vous-même le même type de décision, sur une petite grille, avant d'utiliser l'outil avec des données nationales. Cela prend environ dix minutes. Rien de ce que vous faites ici n'est enregistré ni envoyé.
 
 !!! note "Crédits"
-    Cet exercice est adapté, avec autorisation, du *Conservation Planning Exercise* (exercice de planification de la conservation) créé par [Trevor Wiens](https://www.louistoolkit.ca/en/about/team/), d'Apropos Information Systems, et disponible sur [marxansolutions.org](https://marxansolutions.org/training/). Les données de cette page sont fictives et servent uniquement à l'entraînement.
+    Cet exercice est adapté, avec autorisation, du *Conservation Planning Exercise* (exercice de planification de la conservation) créé par [Trevor Wiens](https://www.louistoolkit.ca/en/about/team/), d'Apropos Information Systems, et disponible sur [marxansolutions.org](https://marxansolutions.org/training/).
 
 
 ## Deux façons de poser la question de planification {#two-questions}
