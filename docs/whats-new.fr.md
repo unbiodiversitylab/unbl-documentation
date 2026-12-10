@@ -10,6 +10,10 @@ Modifications récentes de ce guide de l'utilisateur. Pour toute question, écri
 !!! note
     Certaines de ces mises à jour ne sont pour l'instant disponibles qu'en anglais ; leur traduction est en cours.
 
+## Décembre 2026
+
+- Carte de base **sombre** dans les commandes de la carte. Voir [Comment ajouter/supprimer les étiquettes de lieux, les routes et la vue satellite ?](unbl-public-platform/6_manage_labels_and_basemaps.md)
+
 ## Novembre 2026
 
 - **Journal des modifications des couches de données ELSA** : la nouvelle [Annexe 3](elsa/14_annex3.md) recense les modifications des couches de données mondiales par défaut d'ELSA, afin que les résultats produits à différentes dates puissent être comparés et cités correctement.

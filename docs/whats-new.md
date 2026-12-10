@@ -2,6 +2,10 @@
 
 Recent changes to this user guide. For questions, contact <support@unbiodiversitylab.org>.
 
+## December 2026
+
+- **Dark base map** in the map controls. See [How do I add/remove place labels, roads, and satellite view?](unbl-public-platform/6_manage_labels_and_basemaps.md)
+
 ## November 2026
 
 - **ELSA data layer change log**: the new [Annex 3](elsa/14_annex3.md) records changes to ELSA's global default data layers, so that results produced at different times can be compared and cited correctly.

@@ -8,6 +8,10 @@ translation_status: machine
 Cambios recientes en esta guía del usuario. Si tiene preguntas, escríbanos a <support@unbiodiversitylab.org>.
 
 
+## Diciembre de 2026
+
+- Mapa base **oscuro** en los controles del mapa. Consulte [¿Cómo agrego/elimino etiquetas de lugares, carreteras y vista satelital?](unbl-public-platform/6_manage_labels_and_basemaps.md)
+
 ## Noviembre de 2026
 
 - **Registro de cambios de las capas de datos de ELSA**: el nuevo [Anexo 3](elsa/14_annex3.md) registra los cambios en las capas de datos globales predeterminadas de ELSA, para que los resultados obtenidos en distintos momentos puedan compararse y citarse correctamente.
