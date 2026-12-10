@@ -384,9 +384,15 @@ plugins:
       draggable: true
       skip_classes:
         - custom-skip-class-name
+        - inline-icon
       auto_caption: false
       caption_position: bottom
+  # Inline icons ({.inline-icon}) aren't figures: no lightbox, no "Figure N" caption
   - caption:
+      figure:
+        ignore_classes:
+          - twemoji
+          - inline-icon
 
 # Appends includes/abbreviations[.<lang>].md to each page so acronyms get tooltips
 hooks:

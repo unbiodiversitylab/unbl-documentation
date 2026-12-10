@@ -8,6 +8,10 @@ translation_status: machine
 Cambios recientes en esta guía del usuario. Si tiene preguntas, escríbanos a <support@unbiodiversitylab.org>.
 
 
+## Diciembre de 2026
+
+- La **información de los conjuntos de datos** se abre ahora dentro de la leyenda: pasos y capturas de pantalla actualizados, y cómo volver a contraerla. Consulte [¿Cómo puedo encontrar más información sobre cada conjunto de datos?](unbl-public-platform/11_find_layer_info.md)
+
 ## Noviembre de 2026
 
 - **Registro de cambios de las capas de datos de ELSA**: el nuevo [Anexo 3](elsa/14_annex3.md) registra los cambios en las capas de datos globales predeterminadas de ELSA, para que los resultados obtenidos en distintos momentos puedan compararse y citarse correctamente.

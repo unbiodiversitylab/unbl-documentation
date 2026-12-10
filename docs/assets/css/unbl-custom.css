@@ -38,6 +38,15 @@
   height: auto;
 }
 
+/* Icons inside a sentence ({.inline-icon}): roughly the height of the text */
+.md-typeset img.inline-icon {
+  display: inline;
+  height: 1.4em;
+  width: auto;
+  margin: 0 0.1em;
+  vertical-align: middle;
+}
+
 /* Custom header color */
 [data-md-color-primary=custom] {
   --md-primary-fg-color: #0099a1;

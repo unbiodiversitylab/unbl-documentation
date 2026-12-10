@@ -14,8 +14,28 @@
   </div>
 </details>
 
-1. Seleccione el conjunto de datos y cárguelo en el mapa.
+1. Seleccione un conjunto de datos y cárguelo en el mapa.
 
-2. En la esquina inferior izquierda de la vista del mapa, habrá una leyenda que muestra el nombre y la simbología de todos los conjuntos de datos actualmente activados en el mapa. Haga clic en el ![Información](images/icons/info-icon.png){style="display: inline; height: 2em; width: 2em;"} icono para ver la información del conjunto de datos. También puede hacer clic en el mismo ![Información](images/icons/info-icon.png){style="display: inline; height: 2em; width: 2em;"} icono situado junto al botón de activación de cada conjunto de datos en la pestaña de búsqueda de conjuntos de datos. La información proporciona una descripción del conjunto de datos, la organización de origen, citas y enlaces para descargar los datos.
+2. En la leyenda, en la esquina inferior izquierda del mapa, haga clic en el icono ![Información](images/icons/info-icon.png){.inline-icon} situado junto al nombre del conjunto de datos.
 
-![Ventana de información de Crop Suitability abierta desde la leyenda, con «MÁS INFORMACIÓN» y las fuentes resaltadas](images/find-layer-info-01.png)
+    ![Índice de Integridad de la Biodiversidad en la leyenda con la información contraída y el icono de información resaltado](images/find-layer-info-01.png)
+
+    La información se abre dentro de la leyenda, debajo del nombre.
+
+    ![Información del Índice de Integridad de la Biodiversidad desplegada en la leyenda, con el icono de información resaltado](images/find-layer-info-02.png)
+
+3. Lea la información y, si es necesario, desplácese hacia abajo en la leyenda. Según el conjunto de datos, se muestra:
+
+    - una descripción del conjunto de datos
+    - detalles como la resolución, la versión de datos, el período de tiempo y la fecha de publicación
+    - **MÁS INFORMACIÓN**: enlaces para saber más sobre el conjunto de datos y para descargar los datos
+    - **FUENTE(S)**: las organizaciones que produjeron los datos
+    - **CITA SUGERIDA**: cómo citar el conjunto de datos y cómo citar UN Biodiversity Lab cuando utilice mapas, gráficos o estadísticas de la plataforma
+    - **LICENCIA**: las condiciones de uso de los datos
+
+    Si la información se tradujo automáticamente, un aviso encima de la descripción lo indica.
+
+4. Para contraer la información, vuelva a hacer clic en el icono ![Información](images/icons/info-icon.png){.inline-icon}.
+
+!!! tip
+    También puede consultar la información de un conjunto de datos antes de cargarlo. En la pestaña **DATOS**, haga clic en el icono ![Información](images/icons/info-icon.png){.inline-icon} situado junto al botón de activación del conjunto de datos. La información se abre en un panel junto a la barra lateral; haga clic en el botón de cierre (X) para cerrarlo.

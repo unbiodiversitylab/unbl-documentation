@@ -10,6 +10,10 @@ Modifications récentes de ce guide de l'utilisateur. Pour toute question, écri
 !!! note
     Certaines de ces mises à jour ne sont pour l'instant disponibles qu'en anglais ; leur traduction est en cours.
 
+## Décembre 2026
+
+- Les **informations sur les ensembles de données** s'ouvrent désormais dans la légende : étapes et captures d'écran mises à jour, et comment les replier. Voir [Comment trouver plus d'informations sur chaque ensemble de données ?](unbl-public-platform/11_find_layer_info.md)
+
 ## Novembre 2026
 
 - **Journal des modifications des couches de données ELSA** : la nouvelle [Annexe 3](elsa/14_annex3.md) recense les modifications des couches de données mondiales par défaut d'ELSA, afin que les résultats produits à différentes dates puissent être comparés et cités correctement.

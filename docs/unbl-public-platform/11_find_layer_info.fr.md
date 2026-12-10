@@ -18,8 +18,28 @@ source_rev: 44959cf2c6aee55b94e602a356d6e8b88bac3acb
   </div>
 </details>
 
-1. Sélectionnez l'ensemble de données et chargez-le sur la carte.
+1. Sélectionnez un ensemble de données et chargez-le sur la carte.
 
-2. Dans le coin inférieur gauche de la carte, une légende indique le nom et la symbologie de tous les ensembles de données actuellement activés sur la carte. Cliquez sur l'icône ![Informations](images/icons/info-icon.png){style="display: inline; height: 2em; width: 2em;"} pour afficher les informations relatives à l'ensemble de données. Vous pouvez également cliquer sur la même icône ![Informations](images/icons/info-icon.png){style="display: inline; height: 2em; width: 2em;"} située juste à côté du bouton d'activation de chaque ensemble de données dans l'onglet de recherche d'ensembles de données. Les informations fournies comprennent une description de l'ensemble de données, l'organisation source, des citations et des liens pour télécharger les données.
+2. Dans la légende, dans le coin inférieur gauche de la carte, cliquez sur l'icône ![Informations](images/icons/info-icon.png){.inline-icon} à côté du nom de l'ensemble de données.
 
-![Fenêtre d'informations de Crop Suitability ouverte depuis la légende, avec EN SAVOIR PLUS et les sources mises en évidence](images/find-layer-info-01.png)
+    ![Indice d'Intégrité de la Biodiversité (BII) dans la légende, informations repliées et icône d'informations mise en évidence](images/find-layer-info-01.png)
+
+    Les informations s'affichent dans la légende, sous le nom.
+
+    ![Informations sur l'Indice d'Intégrité de la Biodiversité (BII) dépliées dans la légende, avec l'icône d'informations mise en évidence](images/find-layer-info-02.png)
+
+3. Lisez les informations, en faisant défiler la légende vers le bas si nécessaire. Selon l'ensemble de données, elles comprennent :
+
+    - une description de l'ensemble de données
+    - des détails tels que la résolution, la version des données, la période et la date de publication
+    - **EN SAVOIR PLUS** : des liens pour en savoir plus sur l'ensemble de données et pour télécharger les données
+    - **SOURCE(S)** : les organisations qui ont produit les données
+    - **CITATION SUGGÉRÉE** : comment citer l'ensemble de données, et comment citer UN Biodiversity Lab lorsque vous utilisez des cartes, des graphiques ou des statistiques issus de la plateforme
+    - **LICENCE** : les conditions d'utilisation des données
+
+    Si les informations ont été traduites automatiquement, un avertissement au-dessus de la description le signale.
+
+4. Pour replier les informations, cliquez de nouveau sur l'icône ![Informations](images/icons/info-icon.png){.inline-icon}.
+
+!!! tip
+    Vous pouvez aussi consulter les informations d'un ensemble de données avant de le charger. Dans l'onglet **DONNÉES**, cliquez sur l'icône ![Informations](images/icons/info-icon.png){.inline-icon} à côté du bouton d'activation de l'ensemble de données. Les informations s'ouvrent dans un panneau à côté de la barre latérale ; cliquez sur le bouton de fermeture (X) pour le fermer.

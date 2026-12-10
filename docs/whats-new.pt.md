@@ -8,6 +8,10 @@ translation_status: machine
 Alterações recentes neste guia do utilizador. Em caso de dúvidas, escreva para <support@unbiodiversitylab.org>.
 
 
+## Dezembro de 2026
+
+- As **informações dos conjuntos de dados** abrem-se agora dentro da legenda: passos e capturas de ecrã atualizados, e como voltar a recolhê-las. Consulte [Como posso encontrar mais informações sobre cada conjunto de dados?](unbl-public-platform/11_find_layer_info.md)
+
 ## Novembro de 2026
 
 - **Registo de alterações das camadas de dados do ELSA**: o novo [Anexo 3](elsa/14_annex3.md) regista as alterações às camadas de dados globais predefinidas do ELSA, para que os resultados produzidos em momentos diferentes possam ser comparados e citados corretamente.

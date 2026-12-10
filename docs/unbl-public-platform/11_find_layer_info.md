@@ -14,8 +14,26 @@
   </div>
 </details>
 
-1.	Select the dataset and load it to the map.
+1. Select a dataset and load it on the map.
 
-2.	In the bottom-left corner of the map view, there will be a legend showing the name and symbology of all datasets currently toggled on the map.  Click on the ![Information](images/icons/info-icon.png){style="display: inline; height: 2em; width: 2em;"} icon to view the dataset information. Alternatively, click on the same ![Information](images/icons/info-icon.png){style="display: inline; height: 2em; width: 2em;"} icon directly next to the toggle button for each dataset in the dataset search tab. The information provides a description of the dataset, source organization, citations, and links to download the data. 
+2. In the legend, in the bottom-left corner of the map, click the ![Information](images/icons/info-icon.png){.inline-icon} icon next to the dataset's name.
 
-![Crop Suitability info window opened from the legend, with LEARN MORE and SOURCE(S) highlighted](images/find-layer-info-01.png)
+    ![Biodiversity Intactness Index in the legend with its information collapsed and the info icon highlighted](images/find-layer-info-01.png)
+
+    The information opens inside the legend, below the name.
+
+    ![Biodiversity Intactness Index information expanded in the legend, with the info icon highlighted](images/find-layer-info-02.png)
+
+3. Read the information, scrolling down in the legend if needed. Depending on the dataset, it shows:
+
+    - a description of the dataset
+    - details such as its resolution, data version, time period and publication date
+    - **LEARN MORE**: links to read more about the dataset and to download the data
+    - **SOURCE(S)**: the organizations that produced the data
+    - **SUGGESTED CITATION**: how to cite the dataset, and how to cite UN Biodiversity Lab when you use maps, charts or statistics from the platform
+    - **LICENSE**: the terms for using the data
+
+4. To collapse the information, click the ![Information](images/icons/info-icon.png){.inline-icon} icon again.
+
+!!! tip
+    You can also read a dataset's information before loading it. In the **DATASETS** tab, click the ![Information](images/icons/info-icon.png){.inline-icon} icon next to the dataset's toggle. The information opens in a panel beside the sidebar; click the close button (X) to close it.
