@@ -26,11 +26,11 @@ Once your preferred workspace(s) is/are selected, you can use the ‘PLACES’ t
 	
 To search for a place, you can either:
 
-1.	Click on the ‘PLACES’ button, type the name of the country or jurisdiction you want to view into the search box, and select the desired result in the search result list. 
+1.	Click on the ‘PLACES’ tab, type the name of the country or jurisdiction you want to view into the search box, and select the desired result in the search result list. 
 
 	**OR**
 	
-2.	Click on the ‘PLACES’ button, click to expand the filters box, and select your filter of interest. You then can select the desired place from the search result list. 
+2.	Click on the ‘PLACES’ tab, click to expand the filters box, and select your filter of interest. You then can select the desired place from the search result list. 
 
 !!! note
 	Places are filtered by *Country* type by default upon opening the UNBL map view.  If your place is of a different category, such as a *Protected Area* or *Cross-Boundary Area* and not *Country* type, then you need to click on the ‘CLEAR’ button to clear all filters, or expand the ‘FILTERS’ dropdown menu and uncheck the country box and select your filter of interest to find your place.
@@ -43,7 +43,7 @@ You can clip selected datasets from the UNBL public platform to an added place i
 
 To clip a dataset to your area of interest and download:
 
-1.	Click on the ‘PLACES’ button and select your place of interest.
+1.	Click on the ‘PLACES’ tab and select your place of interest.
 
 2.	Click on the ![More options (three dots)](images/icons/ellipsis.png){.inline-icon} icon to the right of the place’s name and click on ‘Clip and Export Layers’. 
 

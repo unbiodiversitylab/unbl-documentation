@@ -26,7 +26,7 @@ Los usuarios registrados en UN Biodiversity Lab pueden:
 
 Para ello:
 
-1. Haga clic en el botón «LUGARES» y seleccione los lugares de su interés.
+1. Haga clic en la pestaña «LUGARES» y seleccione los lugares de su interés.
 
 2. Haga clic en el icono ![Más opciones (tres puntos)](images/icons/ellipsis-icon.png){.inline-icon} situado a la derecha del nombre del país y seleccione «Descargar GeoJSON» para descargar el archivo de límites de la zona que le interese, o haga clic en «Recortar y exportar capas» si desea recortar y descargar un conjunto de datos específico. Si elige la segunda opción, siga los pasos adicionales 3 a 6 que se describen a continuación.
 

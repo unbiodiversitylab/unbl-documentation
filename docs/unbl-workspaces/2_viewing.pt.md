@@ -31,11 +31,11 @@ Uma vez selecionado(s) o(s) seu(s) espaço(s) de trabalho preferido(s), pode usa
 
 Para pesquisar um lugar, pode:
 
-1.	Clicar no botão 'PLACES', escrever o nome do país ou jurisdição que deseja ver na caixa de pesquisa, e selecionar o resultado desejado na lista de resultados de pesquisa.
+1.	Clicar no separador 'PLACES', escrever o nome do país ou jurisdição que deseja ver na caixa de pesquisa, e selecionar o resultado desejado na lista de resultados de pesquisa.
 
 	**OU**
 
-2.	Clicar no botão 'PLACES', clicar para expandir a caixa de filtros, e selecionar o seu filtro de interesse. Pode então selecionar o lugar desejado da lista de resultados de pesquisa.
+2.	Clicar no separador 'PLACES', clicar para expandir a caixa de filtros, e selecionar o seu filtro de interesse. Pode então selecionar o lugar desejado da lista de resultados de pesquisa.
 
 !!! note
 	Os lugares são filtrados por tipo *Country* por defeito ao abrir a vista do mapa UNBL. Se o seu lugar for de uma categoria diferente, como *Protected Area* ou *Cross-Boundary Area* e não tipo *Country*, então precisa de clicar no botão 'CLEAR' para limpar todos os filtros, ou expandir o menu suspenso 'FILTERS' e desmarcar a caixa de país e selecionar o seu filtro de interesse para encontrar o seu lugar.
@@ -48,7 +48,7 @@ Pode recortar conjuntos de dados selecionados da plataforma pública UNBL para u
 
 Para recortar um conjunto de dados para a sua área de interesse e descarregar:
 
-1.	Clique no botão 'PLACES' e selecione o seu lugar de interesse.
+1.	Clique no separador 'PLACES' e selecione o seu lugar de interesse.
 
 2.	Clique no ícone ![Mais opções (três pontos)](images/icons/ellipsis.png){.inline-icon} à direita do nome do lugar e clique em 'Clip and Export Layers'.
 

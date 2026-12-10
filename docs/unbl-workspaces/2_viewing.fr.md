@@ -31,11 +31,11 @@ Une fois que votre/vos espace(s) de travail préféré(s) est/sont sélectionné
 
 Pour rechercher un lieu, vous pouvez soit :
 
-1.	Cliquer sur le bouton « LIEUX », taper le nom du pays ou de la juridiction que vous souhaitez visualiser dans la barre de recherche, et sélectionner le résultat souhaité dans la liste des résultats de recherche.
+1.	Cliquer sur l'onglet « LIEUX », taper le nom du pays ou de la juridiction que vous souhaitez visualiser dans la barre de recherche, et sélectionner le résultat souhaité dans la liste des résultats de recherche.
 
 	**OU**
 
-2.	Cliquer sur le bouton « LIEUX », cliquer pour développer la boîte de filtres, et sélectionner votre filtre d'intérêt. Vous pouvez ensuite sélectionner le lieu souhaité dans la liste des résultats de recherche.
+2.	Cliquer sur l'onglet « LIEUX », cliquer pour développer la boîte de filtres, et sélectionner votre filtre d'intérêt. Vous pouvez ensuite sélectionner le lieu souhaité dans la liste des résultats de recherche.
 
 !!! note
 	Les lieux sont filtrés par type *pays* par défaut lors de l'ouverture de la vue cartographique du UNBL. Si votre lieu est d'une catégorie différente, comme une *aire protégée* ou *aire transfrontalière* et non de type *pays*, vous devez cliquer sur le bouton « EFFACER » pour effacer tous les filtres, ou développer le menu déroulant « FILTRES » et décocher la case pays et sélectionner votre filtre d'intérêt pour trouver votre lieu.
@@ -48,7 +48,7 @@ Vous pouvez découper des jeux de données sélectionnés de la plateforme publi
 
 Pour découper un jeu de données selon votre zone d'intérêt et le télécharger :
 
-1.	Cliquez sur le bouton « LIEUX » et sélectionnez votre lieu d'intérêt.
+1.	Cliquez sur l'onglet « LIEUX » et sélectionnez votre lieu d'intérêt.
 
 2.	Cliquez sur l'icône ![Plus d'options (trois points)](images/icons/ellipsis.png){.inline-icon} à droite du nom du lieu et cliquez sur « Couper et exporter les couches ».
 
