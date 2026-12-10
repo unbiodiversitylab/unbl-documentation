@@ -10,7 +10,7 @@ Cambios recientes en esta guía del usuario. Si tiene preguntas, escríbanos a <
 
 ## Diciembre de 2026
 
-- **Series temporales**: los conjuntos de datos de series temporales tienen ahora una línea de tiempo con un botón Reproducir en su leyenda, en lugar de un menú desplegable de años. Consulte [¿Qué opciones tengo para visualizar conjuntos de datos de series temporales?](unbl-public-platform/13_time_series_data.md)
+- **Series temporales**: la mayoría de los conjuntos de datos de series temporales tienen ahora una línea de tiempo con un botón Reproducir en su leyenda, en lugar de un menú desplegable de años. Consulte [¿Qué opciones tengo para visualizar conjuntos de datos de series temporales?](unbl-public-platform/13_time_series_data.md)
 
 ## Noviembre de 2026
 

@@ -10,7 +10,7 @@ Alterações recentes neste guia do utilizador. Em caso de dúvidas, escreva par
 
 ## Dezembro de 2026
 
-- **Séries temporais**: os conjuntos de dados de séries temporais têm agora uma linha do tempo com um botão Reproduzir na legenda, em vez de um menu suspenso de anos. Consulte [Que opções tenho para visualizar conjuntos de dados de séries temporais?](unbl-public-platform/13_time_series_data.md)
+- **Séries temporais**: a maioria dos conjuntos de dados de séries temporais tem agora uma linha do tempo com um botão Reproduzir na legenda, em vez de um menu suspenso de anos. Consulte [Que opções tenho para visualizar conjuntos de dados de séries temporais?](unbl-public-platform/13_time_series_data.md)
 
 ## Novembro de 2026
 

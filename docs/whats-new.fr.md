@@ -12,7 +12,7 @@ Modifications récentes de ce guide de l'utilisateur. Pour toute question, écri
 
 ## Décembre 2026
 
-- **Séries chronologiques** : les ensembles de données chronologiques disposent désormais d'une chronologie avec un bouton Lire dans leur légende, au lieu d'un menu déroulant des années. Voir [Quelles sont les options disponibles pour visualiser les ensembles de données chronologiques ?](unbl-public-platform/13_time_series_data.md)
+- **Séries chronologiques** : la plupart des ensembles de données chronologiques disposent désormais d'une chronologie avec un bouton Lire dans leur légende, au lieu d'un menu déroulant des années. Voir [Quelles sont les options disponibles pour visualiser les ensembles de données chronologiques ?](unbl-public-platform/13_time_series_data.md)
 
 ## Novembre 2026
 

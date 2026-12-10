@@ -5,7 +5,7 @@ translation_status: machine
 
 # ¿Qué opciones tengo para visualizar conjuntos de datos de series temporales?
 
-El UN Biodiversity Lab le proporciona acceso a conjuntos de datos que muestran los cambios a lo largo del tiempo. Los conjuntos de datos de series temporales tienen una línea de tiempo en su leyenda, que le permite mostrar un año cada vez o reproducir los años como una animación.
+El UN Biodiversity Lab le proporciona acceso a conjuntos de datos que muestran los cambios a lo largo del tiempo. La mayoría de los conjuntos de datos de series temporales tienen una línea de tiempo en su leyenda, que le permite mostrar un solo año o reproducir los años como una animación.
 
 <details class="unbl-video">
   <summary>▶️ ¿Prefieres el vídeo? ¡Haz clic aquí!</summary>
@@ -32,6 +32,6 @@ Para visualizar conjuntos de datos de series temporales:
 3. Utilice la línea de tiempo para elegir lo que muestra el mapa:
 
     - Para mostrar un solo año (o mes o fecha), haga clic en él en la línea de tiempo o arrastre el control deslizante hasta él.
-    - Para animar los cambios a lo largo del tiempo, haga clic en el botón «Reproducir» a la izquierda de la línea de tiempo. El mapa recorre los años uno tras otro. Haga clic en «Pausar» para detenerse en el año mostrado. Si la línea de tiempo está en su último año, «Reproducir» vuelve a empezar desde el primero.
+    - Para animar los cambios a lo largo del tiempo, haga clic en el botón Reproducir (el icono de triángulo) a la izquierda de la línea de tiempo. El mapa recorre los años uno tras otro. Haga clic en el botón Pausar (dos barras verticales) para detenerse en el año mostrado. Si la línea de tiempo está en su último año, el botón Reproducir vuelve a empezar desde el primero.
 
     ![Leyenda del Índice de Hábitat de Biodiversidad con su línea de tiempo de 2000 a 2024 resaltada, que muestra el botón Reproducir y el control deslizante en 2024](images/time-series-data-02.png)

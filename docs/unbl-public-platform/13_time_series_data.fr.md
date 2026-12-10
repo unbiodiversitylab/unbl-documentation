@@ -5,7 +5,7 @@ translation_status: machine
 
 # Quelles sont les options disponibles pour visualiser les ensembles de données chronologiques ?
 
-Le UN Biodiversity Lab vous donne accès à des ensembles de données qui montrent les changements au fil du temps. Les ensembles de données chronologiques disposent d'une chronologie dans leur légende, qui vous permet d'afficher une année à la fois ou de lire les années sous forme d'animation.
+Le UN Biodiversity Lab vous donne accès à des ensembles de données qui montrent les changements au fil du temps. La plupart des ensembles de données chronologiques disposent d'une chronologie dans leur légende, qui vous permet d'afficher une année à la fois ou de lire les années sous forme d'animation.
 
 <details class="unbl-video">
   <summary>▶️ Vous préférez la vidéo ? Cliquez ici !</summary>
@@ -31,7 +31,7 @@ Pour visualiser les ensembles de données chronologiques :
 
 3. Utilisez la chronologie pour choisir ce que la carte affiche :
 
-    - Pour afficher une seule année (ou un mois ou une date), cliquez dessus sur la chronologie ou faites glisser le curseur jusqu'à elle.
-    - Pour animer les changements au fil du temps, cliquez sur le bouton « Lire » à gauche de la chronologie. La carte passe d'une année à l'autre. Cliquez sur « Pause » pour vous arrêter sur l'année affichée. Si la chronologie est sur sa dernière année, « Lire » reprend depuis la première.
+    - Pour afficher une seule année (ou un mois ou une date), cliquez sur celle-ci dans la chronologie ou faites glisser le curseur jusqu'à elle.
+    - Pour animer les changements au fil du temps, cliquez sur le bouton Lire (l'icône en forme de triangle) à gauche de la chronologie. La carte passe d'une année à l'autre. Cliquez sur le bouton Pause (deux barres verticales) pour vous arrêter sur l'année affichée. Si la chronologie est sur sa dernière année, le bouton Lire reprend depuis la première.
 
-    ![Légende de l'Indice d’Habitat de la Biodiversité (BHI) avec sa chronologie de 2000 à 2024 mise en évidence, montrant le bouton Lire et le curseur sur 2024](images/time-series-data-02.png)
+    ![Légende de l'Indice d'Habitat de la Biodiversité (BHI) avec sa chronologie de 2000 à 2024 mise en évidence, montrant le bouton Lire et le curseur sur 2024](images/time-series-data-02.png)
