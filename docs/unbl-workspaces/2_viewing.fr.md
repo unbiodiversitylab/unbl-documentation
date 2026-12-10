@@ -31,11 +31,11 @@ Une fois que votre/vos espace(s) de travail préféré(s) est/sont sélectionné
 
 Pour rechercher un lieu, vous pouvez soit :
 
-1.	Cliquer sur le bouton « LIEUX », taper le nom du pays ou de la juridiction que vous souhaitez visualiser dans la barre de recherche, et sélectionner le résultat souhaité dans la liste des résultats de recherche.
+1.	Cliquer sur l'onglet « LIEUX », taper le nom du pays ou de la juridiction que vous souhaitez visualiser dans la barre de recherche, et sélectionner le résultat souhaité dans la liste des résultats de recherche.
 
 	**OU**
 
-2.	Cliquer sur le bouton « LIEUX », cliquer pour développer la boîte de filtres, et sélectionner votre filtre d'intérêt. Vous pouvez ensuite sélectionner le lieu souhaité dans la liste des résultats de recherche.
+2.	Cliquer sur l'onglet « LIEUX », cliquer pour développer la boîte de filtres, et sélectionner votre filtre d'intérêt. Vous pouvez ensuite sélectionner le lieu souhaité dans la liste des résultats de recherche.
 
 !!! note
 	Les lieux sont filtrés par type *pays* par défaut lors de l'ouverture de la vue cartographique du UNBL. Si votre lieu est d'une catégorie différente, comme une *aire protégée* ou *aire transfrontalière* et non de type *pays*, vous devez cliquer sur le bouton « EFFACER » pour effacer tous les filtres, ou développer le menu déroulant « FILTRES » et décocher la case pays et sélectionner votre filtre d'intérêt pour trouver votre lieu.
@@ -48,9 +48,9 @@ Vous pouvez découper des jeux de données sélectionnés de la plateforme publi
 
 Pour découper un jeu de données selon votre zone d'intérêt et le télécharger :
 
-1.	Cliquez sur le bouton « LIEUX » et sélectionnez votre lieu d'intérêt.
+1.	Cliquez sur l'onglet « LIEUX » et sélectionnez votre lieu d'intérêt.
 
-2.	Cliquez sur l'icône ![Plus d'options (trois points)](images/icons/ellipsis.png){style="display: inline; height: 2em; width: 2em;"} à droite du nom du lieu et cliquez sur « Couper et exporter les couches ».
+2.	Cliquez sur l'icône ![Plus d'options (trois points)](images/icons/ellipsis.png){.inline-icon} à droite du nom du lieu et cliquez sur « Couper et exporter les couches ».
 
 	![Panneau du lieu Colombie avec le menu des points de suspension ouvert et l'option « Couper et exporter les couches »](images/viewing-03.png)
 
@@ -93,7 +93,7 @@ Pour rechercher les jeux de données disponibles :
 
 3.	Cliquer sur le bouton bascule à droite du nom du jeu de données pour charger ce jeu de données dans la vue cartographique.
 
-4.	Cliquer à nouveau sur le bouton bascule ou cliquez sur l'icône ![Fermer](images/icons/cross.png){style="display: inline; height: 2em; width: 2em;"} dans la légende de la couche pour supprimer ce jeu de données.
+4.	Cliquer à nouveau sur le bouton bascule ou cliquez sur l'icône ![Fermer](images/icons/cross.png){.inline-icon} dans la légende de la couche pour supprimer ce jeu de données.
 
 !!! note
 	Si vous avez l'espace de travail *UNBL* et votre propre espace de travail activés, votre recherche devra être spécifique pour trouver les jeux de données que vous avez téléchargés dans votre propre espace de travail qui ne font pas partie de la plateforme publique. La façon la plus simple de le faire est de créer une étiquette reconnaissable pour votre couche ajoutée – voir l'étape 2d dans [« Quels paramètres et métadonnées dois-je remplir lors de la création d'une couche ? »](6_add_data.fr.md#quels-parametres-et-metadonnees-dois-je-remplir-lors-de-la-creation-dune-couche)

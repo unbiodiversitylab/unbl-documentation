@@ -11,6 +11,9 @@ Alterações recentes neste guia do utilizador. Em caso de dúvidas, escreva par
 ## Dezembro de 2026
 
 - As **informações dos conjuntos de dados** abrem-se agora dentro da legenda: passos e capturas de ecrã atualizados, e como voltar a recolhê-las. Uma nova secção explica como clicar numa forma de um conjunto de dados vetorial para ver informações sobre essa área. Consulte [Como posso encontrar mais informações sobre cada conjunto de dados?](unbl-public-platform/11_find_layer_info.md)
+- **Séries temporais**: a maioria dos conjuntos de dados de séries temporais tem agora uma linha do tempo com um botão Reproduzir na legenda, em vez de um menu suspenso de anos. Consulte [Que opções tenho para visualizar conjuntos de dados de séries temporais?](unbl-public-platform/13_time_series_data.md)
+- **Ordenar e agrupar a lista de conjuntos de dados**: ordene os conjuntos de dados de A a Z ou de Z a A, veja primeiro os adicionados mais recentemente ou agrupe-os por categoria para os explorar por tema. Consulte [Como encontro conjuntos de dados adicionais para o meu país?](unbl-public-platform/9_find_layers.md#sort-and-group-the-dataset-list)
+- Mapa base **escuro** no menu 'CONTROLES DE MAPA'. Consulte [Como adiciono/removo etiquetas de locais, estradas e a vista de satélite?](unbl-public-platform/6_manage_labels_and_basemaps.md)
 
 ## Novembro de 2026
 

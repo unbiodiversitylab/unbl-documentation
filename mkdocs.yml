@@ -383,11 +383,9 @@ plugins:
       zoomable: true
       draggable: true
       skip_classes:
-        - custom-skip-class-name
         - inline-icon
       auto_caption: false
       caption_position: bottom
-  # Inline icons ({.inline-icon}) aren't figures: no lightbox, no "Figure N" caption
   - caption:
       figure:
         ignore_classes:
