@@ -2,6 +2,10 @@
 
 Recent changes to this user guide. For questions, contact <support@unbiodiversitylab.org>.
 
+## December 2026
+
+- **Time series**: time series datasets now have a timeline with a Play button in their legend, instead of a dropdown of years. See [What options do I have to visualize time series datasets?](unbl-public-platform/13_time_series_data.md)
+
 ## November 2026
 
 - **ELSA data layer change log**: the new [Annex 3](elsa/14_annex3.md) records changes to ELSA's global default data layers, so that results produced at different times can be compared and cited correctly.

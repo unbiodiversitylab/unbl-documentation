@@ -1,6 +1,6 @@
 # Que opções tenho para visualizar conjuntos de dados de séries temporais?
 
-O UN Biodiversity Lab dá-lhe acesso a conjuntos de dados que mostram alterações ao longo do tempo. Alguns conjuntos de dados de séries temporais são visualizados ao longo de vários anos com animação, outros podem ser visualizados por ano específico através do menu suspenso, e alguns são uma combinação de ambos, com a possibilidade de visualizar animações de anos específicos que podem ser escolhidos no menu suspenso.
+O UN Biodiversity Lab dá-lhe acesso a conjuntos de dados que mostram alterações ao longo do tempo. Os conjuntos de dados de séries temporais têm uma linha do tempo na sua legenda, que permite mostrar um ano de cada vez ou reproduzir os anos como uma animação.
 
 <details class="unbl-video">
   <summary>▶️ Prefere vídeo? Clique aqui!</summary>
@@ -16,18 +16,15 @@ O UN Biodiversity Lab dá-lhe acesso a conjuntos de dados que mostram alteraçõ
   </div>
 </details>
 
-1.  Selecione a etiqueta "Séries temporais" no separador de filtros para filtrar os conjuntos de dados que estão disponíveis como séries temporais.
+1. No separador 'CONJUNTOS DE DADOS', abra 'FILTROS' e selecione a etiqueta 'Time series' em 'Etiquetas do conjunto de dados' para listar os conjuntos de dados disponíveis como séries temporais.
 
-2.	Selecione o conjunto de dados de interesse.
-3.	Personalize de acordo com as opções disponíveis:
+    ![Filtros abertos no separador CONJUNTOS DE DADOS, com a etiqueta Time series selecionada em Etiquetas do conjunto de dados](images/time-series-data-01.png){style="width:380px !important"}
 
-	a)	*Apenas animação*: Clique no ícone de reprodução à esquerda para ver a animação das alterações ao longo deste período de tempo. Selecione um momento específico (ano, mês ou data) que pretende mostrar no mapa clicando diretamente na barra da linha do tempo. Para visualizar um intervalo de tempo personalizado, selecione um momento específico diretamente na barra da linha do tempo e, em seguida, clique no ícone de reprodução para ver as alterações ao longo deste período de tempo.
+2. Ative o conjunto de dados de interesse. A sua legenda mostra uma linha do tempo abaixo do nome do conjunto de dados.
 
-	![Legenda de Tree Cover Loss com o botão de reprodução e a barra da linha do tempo destacados](images/time-series-data-01.png)
+3. Utilize a linha do tempo para escolher o que o mapa mostra:
 
-	**OU**
+    - Para mostrar um único ano (ou mês ou data), clique nele na linha do tempo ou arraste o controlo deslizante até ele.
+    - Para animar as alterações ao longo do tempo, clique no botão 'Reproduzir' à esquerda da linha do tempo. O mapa percorre os anos um a um. Clique em 'Pausar' para parar no ano apresentado. Se a linha do tempo estiver no último ano, 'Reproduzir' recomeça a partir do primeiro.
 
-	b)	*Menu suspenso*: Selecione um ano específico que pretende mostrar no mapa, escolhendo-o entre as camadas disponíveis no menu suspenso da legenda. Com esta opção, só é possível visualizar uma camada de um único período de tempo.
-
-	![Menu suspenso da legenda com os anos do Biodiversity Intactness Index, destacado sobre o mapa](images/time-series-data-02.png)
-
+    ![Legenda do Índice de Habitat de Biodiversidade com a linha do tempo de 2000 a 2024 destacada, mostrando o botão Reproduzir e o controlo deslizante em 2024](images/time-series-data-02.png)

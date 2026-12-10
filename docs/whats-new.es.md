@@ -8,6 +8,10 @@ translation_status: machine
 Cambios recientes en esta guía del usuario. Si tiene preguntas, escríbanos a <support@unbiodiversitylab.org>.
 
 
+## Diciembre de 2026
+
+- **Series temporales**: los conjuntos de datos de series temporales tienen ahora una línea de tiempo con un botón Reproducir en su leyenda, en lugar de un menú desplegable de años. Consulte [¿Qué opciones tengo para visualizar conjuntos de datos de series temporales?](unbl-public-platform/13_time_series_data.md)
+
 ## Noviembre de 2026
 
 - **Registro de cambios de las capas de datos de ELSA**: el nuevo [Anexo 3](elsa/14_annex3.md) registra los cambios en las capas de datos globales predeterminadas de ELSA, para que los resultados obtenidos en distintos momentos puedan compararse y citarse correctamente.

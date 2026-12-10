@@ -10,6 +10,10 @@ Modifications récentes de ce guide de l'utilisateur. Pour toute question, écri
 !!! note
     Certaines de ces mises à jour ne sont pour l'instant disponibles qu'en anglais ; leur traduction est en cours.
 
+## Décembre 2026
+
+- **Séries chronologiques** : les ensembles de données chronologiques disposent désormais d'une chronologie avec un bouton Lire dans leur légende, au lieu d'un menu déroulant des années. Voir [Quelles sont les options disponibles pour visualiser les ensembles de données chronologiques ?](unbl-public-platform/13_time_series_data.md)
+
 ## Novembre 2026
 
 - **Journal des modifications des couches de données ELSA** : la nouvelle [Annexe 3](elsa/14_annex3.md) recense les modifications des couches de données mondiales par défaut d'ELSA, afin que les résultats produits à différentes dates puissent être comparés et cités correctement.
