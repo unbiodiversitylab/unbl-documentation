@@ -10,6 +10,7 @@ Cambios recientes en esta guía del usuario. Si tiene preguntas, escríbanos a <
 
 ## Diciembre de 2026
 
+- **Acceso desde ArcGIS Pro** (espacios de trabajo): los miembros de un espacio de trabajo ahora pueden conectar ArcGIS Pro al catálogo STAC de UNBL y añadir rásteres de UNBL a sus mapas. Consulte [Acceder a los datos de UNBL en ArcGIS Pro (STAC)](unbl-workspaces/10_stac_arcgis_pro.md).
 - La **información de los conjuntos de datos** se abre ahora dentro de la leyenda: pasos y capturas de pantalla actualizados, y cómo volver a contraerla. Una nueva sección explica cómo hacer clic en una forma de un conjunto de datos vectorial para ver información sobre esa zona. Consulte [¿Cómo puedo encontrar más información sobre cada conjunto de datos?](unbl-public-platform/11_find_layer_info.md)
 - **Series temporales**: la mayoría de los conjuntos de datos de series temporales tienen ahora una línea de tiempo con un botón Reproducir en su leyenda, en lugar de un menú desplegable de años. Consulte [¿Qué opciones tengo para visualizar conjuntos de datos de series temporales?](unbl-public-platform/13_time_series_data.md)
 - **Ordenar y agrupar la lista de conjuntos de datos**: ordene los conjuntos de datos de la A a la Z o de la Z a la A, vea primero los añadidos más recientemente o agrúpelos por categoría para explorarlos por tema. Consulte [¿Cómo puedo encontrar conjuntos de datos adicionales para mi país?](unbl-public-platform/9_find_layers.md#sort-and-group-the-dataset-list)
@@ -17,7 +18,6 @@ Cambios recientes en esta guía del usuario. Si tiene preguntas, escríbanos a <
 
 ## Noviembre de 2026
 
-- **Acceso desde ArcGIS Pro** (espacios de trabajo): los miembros de un espacio de trabajo ahora pueden conectar ArcGIS Pro al catálogo STAC de UNBL y añadir rásteres de UNBL a sus mapas. Consulte [Acceder a los datos de UNBL en ArcGIS Pro (STAC)](unbl-workspaces/10_stac_arcgis_pro.md).
 - **Registro de cambios de las capas de datos de ELSA**: el nuevo [Anexo 3](elsa/14_annex3.md) registra los cambios en las capas de datos globales predeterminadas de ELSA, para que los resultados obtenidos en distintos momentos puedan compararse y citarse correctamente.
 - **Registro de ELSA**: ahora puede descargar el registro de una ejecución de análisis (mensajes de la herramienta ELSA y del solucionador Gurobi) para ayudar a resolver problemas. Consulte [Visualización y descarga de mapas de acción](elsa/08_downloading_results.md).
 - **Capas de grupo** (espacios de trabajo): la opción 'Primario' ahora es automática, y las capas de un grupo muestran la descripción del grupo y heredan sus fuentes, cita y otros datos. Consulte [Agregar sus propios datos geoespaciales](unbl-workspaces/6_add_data.md).

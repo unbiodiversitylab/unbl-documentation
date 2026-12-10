@@ -12,6 +12,7 @@ Modifications récentes de ce guide de l'utilisateur. Pour toute question, écri
 
 ## Décembre 2026
 
+- **Accès depuis ArcGIS Pro** (espaces de travail) : les membres d'un espace de travail peuvent désormais connecter ArcGIS Pro au catalogue STAC d'UNBL et ajouter des rasters UNBL à leurs cartes. Consultez [Accéder aux données UNBL dans ArcGIS Pro (STAC)](unbl-workspaces/10_stac_arcgis_pro.md).
 - Les **informations sur les ensembles de données** s'ouvrent désormais dans la légende : étapes et captures d'écran mises à jour, et comment les replier. Une nouvelle section explique comment cliquer sur une forme d'un ensemble de données vectorielles pour afficher des informations sur cette zone. Voir [Comment trouver plus d'informations sur chaque ensemble de données ?](unbl-public-platform/11_find_layer_info.md)
 - **Séries chronologiques** : la plupart des ensembles de données chronologiques disposent désormais d'une chronologie avec un bouton Lire dans leur légende, au lieu d'un menu déroulant des années. Voir [Quelles sont les options disponibles pour visualiser les ensembles de données chronologiques ?](unbl-public-platform/13_time_series_data.md)
 - **Trier et regrouper la liste des ensembles de données** : triez les ensembles de données de A à Z ou de Z à A, affichez d'abord les plus récemment ajoutés, ou regroupez-les par catégorie pour les parcourir par thème. Voir [Comment trouver des ensembles de données supplémentaires pour mon pays ?](unbl-public-platform/9_find_layers.md#sort-and-group-the-dataset-list)
@@ -19,7 +20,6 @@ Modifications récentes de ce guide de l'utilisateur. Pour toute question, écri
 
 ## Novembre 2026
 
-- **Accès depuis ArcGIS Pro** (espaces de travail) : les membres d'un espace de travail peuvent désormais connecter ArcGIS Pro au catalogue STAC d'UNBL et ajouter des rasters UNBL à leurs cartes. Consultez [Accéder aux données UNBL dans ArcGIS Pro (STAC)](unbl-workspaces/10_stac_arcgis_pro.md).
 - **Journal des modifications des couches de données ELSA** : la nouvelle [Annexe 3](elsa/14_annex3.md) recense les modifications des couches de données mondiales par défaut d'ELSA, afin que les résultats produits à différentes dates puissent être comparés et cités correctement.
 - **Journal ELSA** : vous pouvez désormais télécharger le journal d'une analyse (messages de l'outil ELSA et du solveur Gurobi) pour faciliter la résolution de problèmes. Voir [Affichage et téléchargement des cartes d'action](elsa/08_downloading_results.md).
 - **Couches de groupe** (espaces de travail) : le paramètre « Primary » est désormais automatique, et les couches d'un groupe affichent la description du groupe et héritent de ses sources, citation et autres informations. Voir [Ajout de vos propres données géospatiales](unbl-workspaces/6_add_data.md).

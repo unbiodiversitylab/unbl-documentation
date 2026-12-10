@@ -4,6 +4,7 @@ Recent changes to this user guide. For questions, contact <support@unbiodiversit
 
 ## December 2026
 
+- **ArcGIS Pro access** (workspaces): workspace members can now connect ArcGIS Pro to the UNBL STAC catalogue and add UNBL rasters to their maps. See [Accessing UNBL Data in ArcGIS Pro (STAC)](unbl-workspaces/10_stac_arcgis_pro.md).
 - **Dataset information** now opens inside the legend: updated steps and screenshots, and how to collapse it again. A new section explains how to click a shape of a vector dataset to see information about that area. See [How do I find more information about each dataset?](unbl-public-platform/11_find_layer_info.md)
 - **Time series**: most time series datasets now have a timeline with a Play button in their legend, instead of a dropdown of years. See [What options do I have to visualize time series datasets?](unbl-public-platform/13_time_series_data.md)
 - **Sort and group the dataset list**: sort datasets A–Z or Z–A, see the most recently added first, or group them by category to browse by theme. See [How do I find additional datasets for my country?](unbl-public-platform/9_find_layers.md#sort-and-group-the-dataset-list)
@@ -11,7 +12,6 @@ Recent changes to this user guide. For questions, contact <support@unbiodiversit
 
 ## November 2026
 
-- **ArcGIS Pro access** (workspaces): workspace members can now connect ArcGIS Pro to the UNBL STAC catalogue and add UNBL rasters to their maps. See [Accessing UNBL Data in ArcGIS Pro (STAC)](unbl-workspaces/10_stac_arcgis_pro.md).
 - **ELSA data layer change log**: the new [Annex 3](elsa/14_annex3.md) records changes to ELSA's global default data layers, so that results produced at different times can be compared and cited correctly.
 - **ELSA log**: you can now download the log of an analysis run (messages from the ELSA tool and the Gurobi solver) to help with troubleshooting. See [Viewing and downloading ELSA Action maps](elsa/08_downloading_results.md).
 - **Group layers** (workspaces): the 'Primary' setting is now automatic, and layers inside a group now show their group's description and inherit its sources, citation and other details. See [How do I create group layers?](unbl-workspaces/6_add_data.md#how-do-i-create-group-layers)
