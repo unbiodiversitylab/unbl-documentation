@@ -1,5 +1,5 @@
 ---
-source_rev: 992a680de550446ca9274506b2da560063a20990
+source_rev: 389ad85af90df00309fb536591de90aeca3baea0
 translation_status: machine
 ---
 # Какие динамические показатели доступны для моей страны/области, представляющею интерес?
