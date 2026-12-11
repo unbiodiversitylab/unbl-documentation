@@ -1,3 +1,8 @@
+---
+source_rev: ceb86007fb719d66a618e5100a31b5903c97bb94
+translation_status: machine
+---
+
 # Añadir tus Propias Métricas Personalizadas a tu Espacio de Trabajo
 
 **Esta traducción ha sido generada por una IA y puede contener errores.**
