@@ -1,3 +1,8 @@
+---
+source_rev: 4256ee148360a9deaf40a5fe3ca3050a584f87dd
+translation_status: machine
+---
+
 # ¿Cómo puedo encontrar mi país?
 
 El UN Biodiversity Lab puede ayudarle a navegar hasta una zona específica de interés y acceder a conjuntos de datos y métricas dinámicas de dicha zona. En nuestra plataforma pública, las zonas de interés incluyen países, jurisdicciones y áreas transfronterizas seleccionadas. 

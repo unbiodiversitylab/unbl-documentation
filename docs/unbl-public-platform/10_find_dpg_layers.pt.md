@@ -1,3 +1,8 @@
+---
+source_rev: 4256ee148360a9deaf40a5fe3ca3050a584f87dd
+translation_status: machine
+---
+
 # Como encontro os conjuntos de dados abertos de Bem Público Digital (DPG)?
 
 O UN Biodiversity Lab é certificado como uma plataforma de Bem Público Digital (DPG) pela Digital Public Goods Alliance. Proporciona formas inovadoras de os decisores políticos interagirem com dados espaciais de alta qualidade. Pode visualizar os conjuntos de dados espaciais reconhecidos como dados abertos DPG em escala global ou dentro de uma área de interesse.

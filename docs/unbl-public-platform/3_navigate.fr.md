@@ -1,5 +1,6 @@
 ---
-source_rev: 32703d85315c4077915c939567d70b846cce3b64
+source_rev: 4256ee148360a9deaf40a5fe3ca3050a584f87dd
+translation_status: machine
 ---
 
 # Comment naviguer entre le site web du UN Biodiversity Lab et l'application cartographique ?

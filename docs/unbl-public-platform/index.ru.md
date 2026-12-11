@@ -1,3 +1,8 @@
+---
+source_rev: 4256ee148360a9deaf40a5fe3ca3050a584f87dd
+translation_status: machine
+---
+
 # UN Biodiversity Lab (UNBL) Руководство пользователя по публичной платформе 
 
 ![Главная страница UN Biodiversity Lab с изображением земного шара и кнопкой «Запустить карту»](images/index-01.png)

@@ -1,5 +1,5 @@
 ---
-source_rev: 32703d85315c4077915c939567d70b846cce3b64
+source_rev: 520790f8af332e5022c2b01d1383be258765a94a
 translation_status: machine
 ---
 # Как мне вырезать и экспортировать наборы данных?

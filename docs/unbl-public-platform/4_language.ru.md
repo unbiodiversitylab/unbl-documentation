@@ -1,5 +1,5 @@
 ---
-source_rev: 84de361b4bb37116d7f5388c69d43eb4d5bb4e9d
+source_rev: 4256ee148360a9deaf40a5fe3ca3050a584f87dd
 translation_status: machine
 ---
 # Как мне изменить язык?

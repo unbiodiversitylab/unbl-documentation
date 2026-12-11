@@ -1,3 +1,8 @@
+---
+source_rev: 4256ee148360a9deaf40a5fe3ca3050a584f87dd
+translation_status: machine
+---
+
 # Как мне переходить между веб-сайтом UN Biodiversity Lab и картографическим приложением?
 
 Переход между двумя страницами очень прост.

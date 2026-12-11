@@ -1,3 +1,8 @@
+---
+source_rev: 4256ee148360a9deaf40a5fe3ca3050a584f87dd
+translation_status: machine
+---
+
 # UN Biodiversity Lab (UNBL) - Guía del usuario de la plataforma pública
 
 ![Página de inicio del UN Biodiversity Lab con imagen del globo terrestre y botón «Iniciar mapa»](images/index-01.png)

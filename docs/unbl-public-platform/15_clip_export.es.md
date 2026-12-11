@@ -1,5 +1,5 @@
 ---
-source_rev: 84de361b4bb37116d7f5388c69d43eb4d5bb4e9d
+source_rev: 520790f8af332e5022c2b01d1383be258765a94a
 translation_status: machine
 ---
 # ¿Cómo puedo recortar y exportar conjuntos de datos?

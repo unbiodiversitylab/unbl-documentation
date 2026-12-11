@@ -1,3 +1,8 @@
+---
+source_rev: 4256ee148360a9deaf40a5fe3ca3050a584f87dd
+translation_status: machine
+---
+
 # Como me registo ou inicio sessão?
 
 Antes de começar a explorar os mapas, registe-se no UN Biodiversity Lab.

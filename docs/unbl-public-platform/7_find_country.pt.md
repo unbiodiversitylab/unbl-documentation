@@ -1,3 +1,8 @@
+---
+source_rev: 4256ee148360a9deaf40a5fe3ca3050a584f87dd
+translation_status: machine
+---
+
 # Como encontro o meu país?
 
 O UN Biodiversity Lab pode ajudá-lo a navegar até uma área específica de interesse e aceder a conjuntos de dados e métricas dinâmicas para esta área. Na nossa plataforma pública, as áreas de interesse incluem países, jurisdições e áreas transfronteiriças selecionadas. 

@@ -1,3 +1,8 @@
+---
+source_rev: 4256ee148360a9deaf40a5fe3ca3050a584f87dd
+translation_status: machine
+---
+
 # Как мне зарегистрироваться или войти в систему?
 
 Прежде чем начать изучать карты, зарегистрируйте аккаунт на UN Biodiversity Lab.

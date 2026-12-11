@@ -1,3 +1,8 @@
+---
+source_rev: 4256ee148360a9deaf40a5fe3ca3050a584f87dd
+translation_status: machine
+---
+
 # Как мне загрузить необрезанные глобальные наборы данных?
 
 <details class="unbl-video">
