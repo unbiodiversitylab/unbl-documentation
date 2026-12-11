@@ -43,7 +43,7 @@ translation_status: machine
 4. Para recolher as informações, clique novamente no ícone ![Informações (expandidas)](images/icons/info-icon-expanded.png){.inline-icon}.
 
 !!! tip
-    Também pode consultar as informações de um conjunto de dados antes de o carregar. No separador **CONJUNTOS DE DADOS**, clique no ícone ![Informações](images/icons/info-icon.png){.inline-icon} junto ao botão de ativação do conjunto de dados ![Interruptor desligado](images/icons/toggle-off-icon.png){.inline-icon}. As informações abrem-se num painel ao lado da barra lateral; clique no botão de fechar (X) para o fechar.
+    Também pode consultar as informações de um conjunto de dados antes de o carregar. No separador **CONJUNTOS DE DADOS**, clique no ícone ![Informações](images/icons/info-icon.png){.inline-icon} junto ao botão de alternância do conjunto de dados ![Interruptor desligado](images/icons/toggle-off-icon.png){.inline-icon}. As informações abrem-se num painel ao lado da barra lateral; clique no botão de fechar (X) para o fechar.
 
 ## Informações sobre uma área de um conjunto de dados vetorial
 

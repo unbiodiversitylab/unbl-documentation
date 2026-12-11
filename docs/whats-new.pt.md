@@ -14,7 +14,7 @@ Alterações recentes neste guia do utilizador. Em caso de dúvidas, escreva par
 - As **informações dos conjuntos de dados** abrem-se agora dentro da legenda: passos e capturas de ecrã atualizados, e como voltar a recolhê-las. Uma nova secção explica como clicar numa forma de um conjunto de dados vetorial para ver informações sobre essa área. Consulte [Como posso encontrar mais informações sobre cada conjunto de dados?](unbl-public-platform/11_find_layer_info.md)
 - **Séries temporais**: a maioria dos conjuntos de dados de séries temporais tem agora uma linha do tempo com um botão Reproduzir na legenda, em vez de um menu suspenso de anos. Consulte [Que opções tenho para visualizar conjuntos de dados de séries temporais?](unbl-public-platform/13_time_series_data.md)
 - **Ordenar e agrupar a lista de conjuntos de dados**: ordene os conjuntos de dados de A a Z ou de Z a A, veja primeiro os adicionados mais recentemente ou agrupe-os por categoria para os explorar por tema. Consulte [Como encontro conjuntos de dados adicionais para o meu país?](unbl-public-platform/9_find_layers.md#sort-and-group-the-dataset-list)
-- Mapa base **escuro** no menu **CONTROLES DE MAPA**. Consulte [Como adiciono/removo etiquetas de locais, estradas e a vista de satélite?](unbl-public-platform/6_manage_labels_and_basemaps.md)
+- Mapa base **escuro** no menu **CONTROLES DE MAPA**. Consulte [Como mostro ou oculto etiquetas de locais e estradas, ou mudo para a vista de Globo 3D ou de satélite?](unbl-public-platform/6_manage_labels_and_basemaps.md)
 
 ## Novembro de 2026
 
@@ -22,7 +22,7 @@ Alterações recentes neste guia do utilizador. Em caso de dúvidas, escreva par
 - **Registo do ELSA**: pode agora descarregar o registo de uma execução de análise (mensagens da ferramenta ELSA e do solucionador Gurobi) para ajudar a resolver problemas. Consulte [Visualizar e descarregar mapas de ação ELSA](elsa/08_downloading_results.md).
 - **Camadas de grupo** (espaços de trabalho): a opção **Primary** passa a ser automática, e as camadas de um grupo mostram a descrição do grupo e herdam as respetivas fontes, citação e outros dados. Consulte [Adicionar os seus próprios dados geoespaciais](unbl-workspaces/6_add_data.md).
 - **Desenhar no mapa**: desenhe o limite de um local diretamente no mapa, em vez de carregar um ficheiro. Consulte [Adicionar lugares ao seu espaço de trabalho](unbl-workspaces/5_add_places.md).
-- Vista de **globo 3D** nos controlos do mapa. Consulte [Como adiciono/removo etiquetas de locais, estradas e a vista de satélite?](unbl-public-platform/6_manage_labels_and_basemaps.md)
+- Vista de **globo 3D** nos controlos do mapa. Consulte [Como mostro ou oculto etiquetas de locais e estradas, ou mudo para a vista de Globo 3D ou de satélite?](unbl-public-platform/6_manage_labels_and_basemaps.md)
 - As **métricas personalizadas** dos espaços de trabalho passam a ser calculadas quando clica em **Calculate metric**. Consulte [Adicionar as suas próprias métricas personalizadas](unbl-workspaces/7_custom_metrics.md).
 - **Vídeos tutoriais** na maioria das páginas do [guia da Plataforma Pública UNBL](unbl-public-platform/index.md). Abra a caixa de vídeo no topo da página.
 - **Novas métricas** descritas em [Que métricas dinâmicas estão disponíveis para o meu país?](unbl-public-platform/8_dynamic_metrics1.md): Protected Connected Index, Coastal Eutrophication e uma métrica marinha. Os resumos das métricas podem agora também ser descarregados em formato `.tsv`.

@@ -20,7 +20,7 @@ The UN Biodiversity Lab is certified as a Digital Public Good (DPG) platform by 
 
 2.	Click on **FILTERS** ![Filters](images/icons/filter-icon.png){.inline-icon} to expand the filters.
 
-3.	In filters, click to expand the dataset tags. Then, select **DPG Open Data**.
+3.	In filters, click to expand the **Dataset tags** dropdown. Then, select **DPG Open Data**.
 
 	![Dataset tags list open, with the dropdown arrow and the DPG Open Data tag highlighted](images/find-dpg-layers-01.png)
 	

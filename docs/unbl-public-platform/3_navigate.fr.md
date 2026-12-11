@@ -24,10 +24,10 @@ La navigation entre les deux pages est simple.
 1. Pour revenir au site web du UN Biodiversity Lab à partir de l'application cartographique, cliquez sur **VUE CARTE** dans la barre d'outils de gauche, et cliquez sur **Accueil** en haut du menu.
 
 	!!! note
-		Si vous êtes inscrit(e) sur le UNBL et possédez un espace de travail, veuillez cliquer sur **ESPACES DE TRAVAIL** dans la barre d'outils de gauche, puis sur **ACCUEIL**.
+		Si vous êtes connecté(e) et membre d'un espace de travail, le bouton affiche **ESPACES DE TRAVAIL** au lieu de **VUE CARTE**. Cliquez sur **ESPACES DE TRAVAIL**, puis sur **Accueil**.
 
 	![Menu VUE CARTE ouvert sur la carte avec Accueil mis en évidence](images/navigate-01.png)
 
-2. Pour accéder à l'application cartographique depuis le site web du UN Biodiversity Lab, cliquez sur **Launch map** (Lancer la carte).
+2. Pour accéder à l'application cartographique depuis le site web du UN Biodiversity Lab, cliquez sur **Lancer la carte**.
 
-	![Page d'accueil du site web du UNBL avec le bouton « Launch map » mis en évidence](images/navigate-02.png)
+	![Page d'accueil du site web du UNBL avec le bouton « Lancer la carte » mis en évidence](images/navigate-02.png)

@@ -25,7 +25,7 @@ El UN Biodiversity Lab está certificado como plataforma de bienes públicos dig
 
 2. Haga clic en **FILTROS** ![Filtros](images/icons/filter-icon.png){.inline-icon} para expandir los filtros.
 
-3. En los filtros, haga clic para ampliar las etiquetas del conjunto de datos. A continuación, seleccione **DPG Open Data**.
+3. En los filtros, haga clic para expandir el menú desplegable **Etiquetas del conjunto de datos**. A continuación, seleccione **DPG Open Data**.
 
 	![Lista de etiquetas abierta, con la flecha del desplegable y la etiqueta «DPG Open Data» resaltadas](images/find-dpg-layers-01.png)
 	

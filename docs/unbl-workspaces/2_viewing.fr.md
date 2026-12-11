@@ -38,7 +38,7 @@ Pour rechercher un lieu, vous pouvez soit :
 2.	Cliquer sur l'onglet **LIEUX**, cliquer pour développer la boîte de filtres, et sélectionner votre filtre d'intérêt. Vous pouvez ensuite sélectionner le lieu souhaité dans la liste des résultats de recherche.
 
 !!! note
-	Les lieux sont filtrés par type *pays* par défaut lors de l'ouverture de la vue cartographique du UNBL. Si votre lieu est d'une catégorie différente, comme une *aire protégée* ou *aire transfrontalière* et non de type *pays*, vous devez cliquer sur le bouton **EFFACER** pour effacer tous les filtres, ou développer le menu déroulant **FILTRES** et décocher la case pays et sélectionner votre filtre d'intérêt pour trouver votre lieu.
+	Les lieux sont filtrés par type *Pays* par défaut lors de l'ouverture de la vue cartographique du UNBL. Si votre lieu est d'une catégorie différente, comme une *Aire protégée* ou *Zone transfrontalière* et non de type *Pays*, vous devez cliquer sur le bouton **RÉINITIALISER** pour effacer tous les filtres, ou développer le menu déroulant **FILTRES** et décocher la case pays et sélectionner votre filtre d'intérêt pour trouver votre lieu.
 
 ![Onglet « LIEUX » avec la zone de recherche et les « FILTRES » par type de lieu en surbrillance, Pays coché](images/viewing-02.png)
 
@@ -50,13 +50,13 @@ Pour découper un jeu de données selon votre zone d'intérêt et le télécharg
 
 1.	Cliquez sur l'onglet **LIEUX** et sélectionnez votre lieu d'intérêt.
 
-2.	Cliquez sur l'icône ![Plus d'options (trois points)](images/icons/ellipsis.png){.inline-icon} à droite du nom du lieu et cliquez sur **Couper et exporter les couches**.
+2.	Cliquez sur l'icône ![Plus d'options (trois points)](images/icons/ellipsis.png){.inline-icon} à droite du nom du lieu et cliquez sur **Découper et exporter des couches**.
 
 	![Panneau du lieu Colombie avec le menu des points de suspension ouvert et l'option « Couper et exporter les couches »](images/viewing-03.png)
 
 3.	Tapez le nom ou sélectionnez le jeu de données que vous souhaitez télécharger. Si les données contiennent des couches couvrant plusieurs années/catégories, sélectionnez l'année/catégorie que vous souhaitez télécharger. Vous avez la possibilité de télécharger des couches découpées au format raster GeoTIFF ou au format de fichier image PNG.
 
-4.	Cliquez sur **TELECHARGER**.
+4.	Cliquez sur **TÉLÉCHARGER**.
 
 	a.	La couche sélectionnée sera découpée selon la boîte englobante de la zone d'intérêt.
 
@@ -77,7 +77,7 @@ Votre espace de travail UNBL vous offre la possibilité de visualiser toutes les
 
 Pour rechercher les jeux de données disponibles :
 
-1.	Cliquez sur l'onglet **JEUX DE DONNEES**. Les couches de données des espaces de travail que vous avez sélectionnés rempliront cet onglet automatiquement.
+1.	Cliquez sur l'onglet **DONNÉES**. Les couches de données des espaces de travail que vous avez sélectionnés rempliront cet onglet automatiquement.
 
 2.	Pour rechercher un jeu de données, vous pouvez soit :
 
@@ -89,7 +89,7 @@ Pour rechercher les jeux de données disponibles :
 
 	**OU**
 
-	c.	Cliquer pour développer le menu déroulant **Etiquettes du jeu de données** et sélectionner votre étiquette d'intérêt. Vous pouvez ensuite sélectionner le résultat souhaité dans la liste des résultats de recherche.
+	c.	Cliquer pour développer le menu déroulant **Étiquettes du jeu de données** et sélectionner votre étiquette d'intérêt. Vous pouvez ensuite sélectionner le résultat souhaité dans la liste des résultats de recherche.
 
 3.	Activer le bouton bascule ![Interrupteur activé](images/icons/toggle-on.png){.inline-icon} à droite du nom du jeu de données pour charger ce jeu de données dans la vue cartographique.
 

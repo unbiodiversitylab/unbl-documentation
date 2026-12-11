@@ -63,13 +63,13 @@ Encima de la lista de conjuntos de datos, junto al número de conjuntos de datos
 
 2.	Haga clic en la flecha situada a la izquierda de **Ordenar por** para invertir el orden: de la A a la Z o de la Z a la A para **Nombre**, de más recientes a más antiguos o al revés para **Fecha de adición**. Sitúe el puntero sobre la flecha para ver qué orden se está usando.
 
-3.	Para explorar los conjuntos de datos por tema, abra el menú **Agrupar por** y elija **Categoría**. La lista se divide en un encabezado por categoría, como Agricultura, Biodiversidad o Agua, con el número de conjuntos de datos de cada una.
+3.	Para explorar los conjuntos de datos por tema, abra el menú **Agrupar por** y elija **Categoría**. La lista se divide en un encabezado por categoría, como **Agricultura**, **Biodiversidad** o **Agua**, con el número de conjuntos de datos de cada una.
 
 4.	Haga clic en el encabezado de una categoría para ver sus conjuntos de datos y vuelva a hacer clic para cerrarlo. Los conjuntos de datos de cada categoría siguen el orden que eligió en **Ordenar por**.
 
 5.	Para volver a una sola lista, elija **Ninguno** en el menú **Agrupar por**. También puede elegir **Tipo** para agrupar los conjuntos de datos en datos ráster y vectoriales.
 
-Agrupar por categoría resulta útil cuando no conoce el nombre del conjunto de datos que necesita. Abra el tema en el que está trabajando, por ejemplo Áreas Protegidas y Conservadas o Agua, y revise todo lo que el UN Biodiversity Lab tiene sobre él. Los números junto a los encabezados indican cuántos datos hay disponibles para cada tema. El texto de búsqueda, las etiquetas y los filtros se siguen aplicando dentro de cada categoría, de modo que puede acotar aún más un tema. Para ver las últimas incorporaciones a un tema, ordene por **Fecha de adición** mientras agrupa por **Categoría**.
+Agrupar por categoría resulta útil cuando no conoce el nombre del conjunto de datos que necesita. Abra el tema en el que está trabajando, por ejemplo **Áreas Protegidas y Conservadas** o **Agua**, y revise todo lo que el UN Biodiversity Lab tiene sobre él. Los números junto a los encabezados indican cuántos datos hay disponibles para cada tema. El texto de búsqueda, las etiquetas y los filtros se siguen aplicando dentro de cada categoría, de modo que puede acotar aún más un tema. Para ver las últimas incorporaciones a un tema, ordene por **Fecha de adición** mientras agrupa por **Categoría**.
 
 !!! note
     Un conjunto de datos puede pertenecer a más de una categoría, por lo que puede aparecer bajo varios encabezados. Por eso, la suma de los números junto a los encabezados puede ser mayor que el número total de conjuntos de datos.

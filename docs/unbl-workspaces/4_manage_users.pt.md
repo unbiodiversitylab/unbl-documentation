@@ -22,7 +22,7 @@ Para adicionar utilizadores ao seu espaço de trabalho:
 
 2.	Navegue até à página **Users** do menu suspenso no lado esquerdo da interface de administração.
 
-3.	Introduza o endereço de email do utilizador na barra **User email** e atribua-lhe uma ou mais funções de utilizador no menu suspenso adjacente. Múltiplos endereços de email podem ser adicionados ao mesmo tempo; no entanto, todos serão atribuídos à mesma função de utilizador selecionada. Clique em **ADD USERS**. Os nomes são gerados automaticamente a partir do endereço de email do utilizador.
+3.	Introduza o endereço de email do utilizador no campo **Adicionar usuários para …** (seguido da chave do seu espaço de trabalho) e atribua-lhe uma função de utilizador no menu suspenso adjacente. Múltiplos endereços de email podem ser adicionados ao mesmo tempo; no entanto, todos serão atribuídos à mesma função de utilizador selecionada. Clique em **ADD USERS**. Os nomes são gerados automaticamente a partir do endereço de email do utilizador.
 
 	!!! note
 		O utilizador já deve estar registado na plataforma UNBL para ser adicionado ao seu espaço de trabalho. Se o endereço de email do utilizador não estiver ligado a uma conta registada no UNBL, receberá uma mensagem de erro.

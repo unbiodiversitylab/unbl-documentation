@@ -40,6 +40,13 @@ Add an entry under **Unreleased** in the same PR as your change. Group entries a
   metrics, and ELSA's editing, heatmap and download pages). The switched-off icon marks
   a dataset that isn't loaded yet (dataset information) and switching Use layer
   categories off (custom metrics).
+- Translated pages name controls as the app shows them: the account page (Spanish,
+  French, Portuguese, Russian) and the workspace viewing, admin, user management and add
+  places pages (Spanish, French, Russian), including role names and place types. The
+  user management and add places pages match the current admin app in all five
+  languages (the Add users to … field with one role, VIEW AND EDIT SHAPE, the DRAW ON
+  MAP tab and the Dashboard menu). The navigation note says when the button reads
+  WORKSPACES, and the Spanish account screenshots are back in order.
 - Customize dataset views: new legend screenshot in all five languages (now with a
   Portuguese one), with alt text naming the layers shown; information, opacity, show and
   hide icons retaken from the current legend (the show icon is no longer squashed).

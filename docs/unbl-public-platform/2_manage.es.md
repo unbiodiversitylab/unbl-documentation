@@ -28,7 +28,7 @@ Una vez que se haya registrado en el UN Biodiversity Lab, podrá gestionar su cu
 
 2. Haga clic en el botón **EDITAR** para editar su nombre de usuario, correo electrónico, país e institución.
 
-3. Para restablecer su contraseña, haga clic en el botón **ENVIAR CORREO DE RESTABLECIMIENTO** y siga las instrucciones del correo electrónico.
+3. Para restablecer su contraseña, haga clic en el botón **ENVIAR CORREO ELECTRÓNICO DE RESTABLECIMIENTO** y siga las instrucciones del correo electrónico.
 
 4. Para salir de cualquiera de los espacios de trabajo del UNBL a los que pertenece, haga clic en **EDITAR** y, a continuación, en **SALIR DEL ESPACIO DE TRABAJO**. Guarde los cambios.
 
@@ -36,6 +36,6 @@ Una vez que se haya registrado en el UN Biodiversity Lab, podrá gestionar su cu
 
 5. Si esta cuenta ya no se utiliza, puede hacer clic en **ELIMINAR SU CUENTA** en la parte inferior de esta página. Después de eliminar la cuenta, deberá registrarse de nuevo para obtener los permisos de un usuario registrado en la plataforma UN Biodiversity Lab.
 
-6. Después de guardar los cambios, haga clic en **VOLVER A LA VISTA DEL MAPA**.
+6. Después de guardar los cambios, haga clic en **VOLVER A LA VISTA DE MAPA**.
 
 	![Página de la cuenta con «EDITAR», «ENVIAR CORREO DE RESTABLECIMIENTO», «ELIMINAR SU CUENTA» y «VOLVER A LA VISTA DEL MAPA» resaltados](images/manage-03.png)

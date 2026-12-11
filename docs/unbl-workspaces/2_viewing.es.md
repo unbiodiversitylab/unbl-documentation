@@ -37,7 +37,7 @@ Para buscar un lugar, puede:
 2.	Hacer clic en la pestaña **LUGARES**, hacer clic para expandir el cuadro de filtros, y seleccionar su filtro de interés. Luego puede seleccionar el lugar deseado de la lista de resultados de búsqueda.
 
 !!! note
-	Los lugares se filtran por tipo *País* por defecto al abrir la vista del mapa UNBL. Si su lugar es de una categoría diferente, como *Protected Area* o *Área transfronteriza* y no de tipo *País*, entonces necesita hacer clic en el botón **CLEAR** para borrar todos los filtros, o expandir el menú desplegable **FILTROS** y desmarcar la casilla de país y seleccionar su filtro de interés para encontrar su lugar.
+	Los lugares se filtran por tipo *País* por defecto al abrir la vista del mapa UNBL. Si su lugar es de una categoría diferente, como *Área Protegida* o *Área Transfronteriza* y no de tipo *País*, entonces necesita hacer clic en el botón **BORRAR** para quitar todos los filtros, o expandir el menú desplegable **FILTROS** y desmarcar la casilla de país y seleccionar su filtro de interés para encontrar su lugar.
 
 ![Pestaña 'LUGARES' con el cuadro de búsqueda y los 'FILTROS' por tipo de lugar resaltados, País marcado](images/viewing-02.png)
 
@@ -49,13 +49,13 @@ Para recortar un conjunto de datos a su área de interés y descargar:
 
 1.	Haga clic en la pestaña **LUGARES** y seleccione su lugar de interés.
 
-2.	Haga clic en el icono ![Más opciones (tres puntos)](images/icons/ellipsis.png){.inline-icon} a la derecha del nombre del lugar y haga clic en **Clip and Export Layers**.
+2.	Haga clic en el icono ![Más opciones (tres puntos)](images/icons/ellipsis.png){.inline-icon} a la derecha del nombre del lugar y haga clic en **Recortar y exportar capas**.
 
 	![Panel del lugar Colombia con el menú de puntos suspensivos abierto y la opción 'Clip and Export Layers'](images/viewing-03.png)
 
 3.	Escriba el nombre o seleccione el conjunto de datos que desea descargar. Si los datos contienen capas que cubren múltiples años/categorías, seleccione el año/categoría que desea descargar. Tiene la opción de descargar capas recortadas en formato ráster GeoTIFF o formato de archivo de imagen PNG.
 
-4.	Haga clic en **DESCARGA**.
+4.	Haga clic en **DESCARGAR**.
 
 	a.	La capa seleccionada se recortará al cuadro delimitador del área de interés.
 
@@ -88,7 +88,7 @@ Para buscar conjuntos de datos disponibles:
 
 	**O**
 
-	c.	Hacer clic para expandir el menú desplegable **Dataset tags** y seleccionar su etiqueta de interés. Luego puede seleccionar el resultado deseado en la lista de resultados de búsqueda.
+	c.	Hacer clic para expandir el menú desplegable **Etiquetas del conjunto de datos** y seleccionar su etiqueta de interés. Luego puede seleccionar el resultado deseado en la lista de resultados de búsqueda.
 
 3.	Active el botón de alternancia ![Interruptor activado](images/icons/toggle-on.png){.inline-icon} a la derecha del nombre del conjunto de datos para cargar este conjunto de datos en la vista del mapa.
 

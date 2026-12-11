@@ -30,14 +30,14 @@ Para adicionar um novo lugar:
 
 	d.	**Place shape**: Carregue um ficheiro de polígono (ou multipolígono) para definir o seu lugar. Os formatos suportados são GeoJSON (.geojson, .geojsonl), ficheiros Google Earth (.kml, .kmz) ou ESRI Shapefiles (.zip contendo ficheiros .shp, .dbf, .shx, .prj). Se usar um GeoJSON, o tamanho do ficheiro não deve ser maior que 6MB. O sistema permite carregamentos até 6MB, mas recomendamos fortemente usar ficheiros não maiores que 2MB para renderização ótima e cálculos de métricas. Se usar ficheiros Google Earth ou ESRI Shapefiles, assegure-se de que o sistema de referência de coordenadas é WGS-84, também conhecido como EPSG: 4326.
 
-	Em vez de carregar um ficheiro, pode desenhar o lugar diretamente no mapa. Selecione o separador **Draw on Map**, clique no botão de edição e, em seguida, clique no mapa para adicionar os vértices do seu polígono. Pode:
+	Em vez de carregar um ficheiro, pode desenhar o lugar diretamente no mapa. Selecione o separador **DESENHAR NO MAPA**, clique no botão de edição e, em seguida, clique no mapa para adicionar os vértices do seu polígono. Pode:
 
 	- desenhar vários polígonos, ou polígonos com buracos;
 	- mover um vértice arrastando-o, ou adicionar um vértice clicando perto de um já existente;
 	- eliminar um polígono e anular as suas alterações recentes;
 	- mudar o nome de uma forma clicando duas vezes no nome, escrevendo o novo nome e premindo Enter.
 
-	Durante o desenho, pode utilizar os controlos do mapa para mudar para o mapa base de satélite e para mostrar etiquetas, estradas ou o globo 3D, o que facilita traçar linhas de costa, rios e outros elementos. Também pode utilizar o separador **Draw on Map** na página de edição de um lugar para alterar a forma de um lugar existente.
+	Durante o desenho, pode utilizar os controlos do mapa para mudar para o mapa base de satélite e para mostrar etiquetas, estradas ou o globo 3D, o que facilita traçar linhas de costa, rios e outros elementos. Também pode utilizar o separador **DESENHAR NO MAPA** na página de edição de um lugar para alterar a forma de um lugar existente.
 
 	e.	Se toda a informação introduzida for válida, o botão **SAVE AND VIEW DETAILS** acenderá em azul. Clique neste botão para carregar o seu lugar para o UNBL.
 
@@ -57,7 +57,7 @@ Também pode fazer edições a lugares existentes e ver o seu lugar num mapa bas
 
 	![Lista 'Places' da interface de administração com o ícone de lápis para editar um lugar destacado](images/add-places-04.png)
 
-3.	Clique no botão **VIEW AND UPLOAD SHAPE** perto do canto superior direito da janela do mapa base para ver alguma informação geoespacial básica sobre o seu lugar – incluindo coordenadas da caixa delimitadora (extensão), área do lugar em hectares e as coordenadas do ponto de origem – e carregar quaisquer novas versões do lugar que possa ter no futuro.
+3.	Clique no botão **VISUALIZAR E EDITAR FORMA** perto do canto superior direito da janela do mapa base para ver alguma informação geoespacial básica sobre o seu lugar – incluindo coordenadas da caixa delimitadora (extensão), área do lugar em hectares e as coordenadas do ponto de origem – e carregar quaisquer novas versões do lugar que possa ter no futuro.
 
 	![Página de edição do lugar com o botão 'VIEW AND UPLOAD SHAPE' acima do mapa destacado](images/add-places-05.png)
 
@@ -84,7 +84,7 @@ As métricas dinâmicas padrão do UNBL tornam-se automaticamente disponíveis p
 	!!! note
 		Os lugares são filtrados por tipo *Country* por defeito ao abrir a vista do mapa UNBL. Se o seu lugar for de uma categoria diferente, como Protected Area ou Cross-Boundary Area e não tipo *Country*, então precisa de clicar no botão **CLEAR** para limpar todos os filtros, ou expandir o menu suspenso **FILTERS** e desmarcar a caixa de país e selecionar o seu filtro de interesse para encontrar o seu lugar.
 
-2.	Ao selecionar um lugar, as métricas dinâmicas serão automaticamente exibidas no painel esquerdo. Escolha entre uma lista das dez métricas dinâmicas padrão, a métrica marinha ou dois indicadores principais clicando no botão **Metrics**, **Marine metrics** ou **Headline indicators**.
+2.	Ao selecionar um lugar, as métricas dinâmicas serão automaticamente exibidas no painel esquerdo. Escolha entre uma lista das dez métricas dinâmicas padrão, a métrica marinha ou dois indicadores principais selecionando **Métricas**, **Métricas marinhas** ou **Indicadores de Referência** no menu **Painel**.
 
 	!!! note
 		As métricas de indicadores principais e a métrica Protected Area apenas estão disponíveis para lugares de tipo *Country* com um código de país ISO3/M49 especificado. Os lugares que não sejam do tipo *Country* não terão, portanto, a opção de escolher indicadores principais.

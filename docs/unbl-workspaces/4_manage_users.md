@@ -22,7 +22,7 @@ To add users to your workspace:
 
 2.	Navigate to the **Users** page from the dropdown menu on the left-hand side of the admin interface.
 
-3.	Enter the user’s email address in the **User email** bar and assign them to one or more user roles in the adjacent user role dropdown menu. Multiple email addresses can be added at the same time; however, they will all be assigned the same selected user role. Click **ADD USERS**. Names are automatically generated from the user’s email address. 
+3.	Enter the user’s email address in the **Add users to …** field (followed by your workspace’s key) and assign them to a user role in the adjacent user role dropdown menu. Multiple email addresses can be added at the same time; however, they will all be assigned the same selected user role. Click **ADD USERS**. Names are automatically generated from the user’s email address. 
 
 	!!! note
 		The user must already be registered on the UNBL platform to be added to your workspace. If the user’s email address is not tied to a registered account on UNBL, you will get an error message.

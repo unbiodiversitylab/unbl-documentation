@@ -21,11 +21,11 @@ Pour ajouter et gérer les utilisateurs, les lieux et les jeux de données dans 
 
 ## Quels composants sont disponibles dans l'interface d'administration ?
 
-Vous pouvez naviguer dans l'interface d'administration en utilisant le menu déroulant dans la section supérieure du panneau de gauche. Selon votre rôle dans l'espace de travail, vous pouvez gérer les *utilisateurs*, *lieux*, *couches*, *métriques*, *Widgets* et *tableaux de bord*.
+Vous pouvez naviguer dans l'interface d'administration en utilisant le menu déroulant dans la section supérieure du panneau de gauche. Selon votre rôle dans l'espace de travail, vous pouvez gérer les *Utilisateurs*, *Lieux*, *Couches*, *Métriques*, *Widgets* et *Tableaux de bord*.
 
 Pour accéder aux différents composants :
 
-1.	Cliquez sur le bouton **Home** pour développer le menu déroulant.
+1.	Cliquez sur le bouton **Accueil** pour développer le menu déroulant.
 
 2.	Sélectionnez le composant que vous souhaitez visualiser. Plus d'informations sur chaque composant sont fournies dans les sections ultérieures de ce guide de l'utilisateur.
 

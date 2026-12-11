@@ -63,13 +63,13 @@ Por cima da lista de conjuntos de dados, ao lado do número de conjuntos de dado
 
 2.	Clique na seta à esquerda de **Ordenar por** para inverter a ordem: de A a Z ou de Z a A para **Nome**, dos mais recentes para os mais antigos ou o inverso para **Data de adição**. Coloque o ponteiro sobre a seta para ver que ordem está a ser utilizada.
 
-3.	Para explorar os conjuntos de dados por tema, abra o menu **Agrupar por** e escolha **Categoria**. A lista é dividida num título por categoria, como Agricultura, Biodiversidade ou Água, com o número de conjuntos de dados de cada uma.
+3.	Para explorar os conjuntos de dados por tema, abra o menu **Agrupar por** e escolha **Categoria**. A lista é dividida num título por categoria, como **Agricultura**, **Biodiversidade** ou **Água**, com o número de conjuntos de dados de cada uma.
 
 4.	Clique no título de uma categoria para ver os respetivos conjuntos de dados e clique novamente para o fechar. Os conjuntos de dados de cada categoria seguem a ordem escolhida em **Ordenar por**.
 
 5.	Para voltar a uma única lista, escolha **Nenhum** no menu **Agrupar por**. Também pode escolher **Tipo** para agrupar os conjuntos de dados em dados raster e vetoriais.
 
-Agrupar por categoria é útil quando não sabe o nome do conjunto de dados de que precisa. Abra o tema em que está a trabalhar, por exemplo Áreas Protegidas e Conservadas ou Água, e percorra tudo o que o UN Biodiversity Lab disponibiliza sobre ele. Os números ao lado dos títulos mostram quantos dados estão disponíveis para cada tema. O texto de pesquisa, as etiquetas e os filtros continuam a aplicar-se dentro de cada categoria, pelo que pode restringir ainda mais um tema. Para ver as adições mais recentes a um tema, ordene por **Data de adição** enquanto agrupa por **Categoria**.
+Agrupar por categoria é útil quando não sabe o nome do conjunto de dados de que precisa. Abra o tema em que está a trabalhar, por exemplo **Áreas Protegidas e Conservadas** ou **Água**, e percorra tudo o que o UN Biodiversity Lab disponibiliza sobre ele. Os números ao lado dos títulos mostram quantos dados estão disponíveis para cada tema. O texto de pesquisa, as etiquetas e os filtros continuam a aplicar-se dentro de cada categoria, pelo que pode restringir ainda mais um tema. Para ver as adições mais recentes a um tema, ordene por **Data de adição** enquanto agrupa por **Categoria**.
 
 !!! note
     Um conjunto de dados pode pertencer a mais do que uma categoria, pelo que pode aparecer em vários títulos. Por isso, a soma dos números ao lado dos títulos pode ser superior ao número total de conjuntos de dados.

@@ -4,13 +4,13 @@
 
 Los roles y permisos se utilizan para definir lo que los usuarios individuales pueden hacer dentro de un espacio de trabajo. Cada espacio de trabajo puede incluir usuarios con los siguientes roles y permisos:
 
-●	*Owners* - el creador del espacio de trabajo. Actualmente solo el equipo UNBL del PNUD y UNEP-WCMC puede crear espacios de trabajo UNBL y asignar un propietario. Los propietarios tienen la capacidad de agregar todos los tipos de usuarios, gestionar los recursos del espacio de trabajo (lugares y conjuntos de datos) a través de la interfaz de administración, y ver todos los recursos del espacio de trabajo en la vista del mapa.
+●	*Propietarios* - el creador del espacio de trabajo. Actualmente solo el equipo UNBL del PNUD y UNEP-WCMC puede crear espacios de trabajo UNBL y asignar un propietario. Los propietarios tienen la capacidad de agregar todos los tipos de usuarios, gestionar los recursos del espacio de trabajo (lugares y conjuntos de datos) a través de la interfaz de administración, y ver todos los recursos del espacio de trabajo en la vista del mapa.
 
-●	*Admins* - pueden agregar y gestionar usuarios, asignar roles a usuarios como editores y visualizadores, gestionar los recursos del espacio de trabajo a través de la interfaz de administración, y ver todos los recursos del espacio de trabajo en la vista del mapa.
+●	*Administradores* - pueden agregar y gestionar usuarios, asignar roles a usuarios como editores y visores, gestionar los recursos del espacio de trabajo a través de la interfaz de administración, y ver todos los recursos del espacio de trabajo en la vista del mapa.
 
-●	*Editors* - pueden gestionar los recursos del espacio de trabajo a través de la interfaz de administración y ver todos los activos del espacio de trabajo en la vista del mapa pero no pueden agregar y gestionar usuarios. Un nivel moderado de experiencia SIG existente puede ser útil para editores, administradores y propietarios que deseen cargar, configurar y editar lugares y conjuntos de datos.
+●	*Editores* - pueden gestionar los recursos del espacio de trabajo a través de la interfaz de administración y ver todos los activos del espacio de trabajo en la vista del mapa pero no pueden agregar y gestionar usuarios. Un nivel moderado de experiencia SIG existente puede ser útil para editores, administradores y propietarios que deseen cargar, configurar y editar lugares y conjuntos de datos.
 
-●	*Viewers* - pueden ver todos los recursos del espacio de trabajo en la vista del mapa. Los visualizadores no tienen acceso a la interfaz de administración.
+●	*Visores* - pueden ver todos los recursos del espacio de trabajo en la vista del mapa. Los visores no tienen acceso a la interfaz de administración.
 
 ## ¿Cómo agrego nuevos usuarios?
 
@@ -22,7 +22,7 @@ Para agregar usuarios a su espacio de trabajo:
 
 2.	Navegue a la página **Usuarios** desde el menú desplegable en el lado izquierdo de la interfaz de administración.
 
-3.	Ingrese la dirección de correo electrónico del usuario en la barra **User email** y asígnele uno o más roles de usuario en el menú desplegable adyacente. Se pueden agregar múltiples direcciones de correo electrónico al mismo tiempo; sin embargo, todas se asignarán al mismo rol de usuario seleccionado. Haga clic en **AGREGAR USUARIOS**. Los nombres se generan automáticamente a partir de la dirección de correo electrónico del usuario.
+3.	Ingrese la dirección de correo electrónico del usuario en el campo **Agregar usuarios a …** (seguido de la clave de su espacio de trabajo) y asígnele un rol de usuario en el menú desplegable adyacente. Se pueden agregar múltiples direcciones de correo electrónico al mismo tiempo; sin embargo, todas se asignarán al mismo rol de usuario seleccionado. Haga clic en **AGREGAR USUARIOS**. Los nombres se generan automáticamente a partir de la dirección de correo electrónico del usuario.
 
 	!!! note
 		El usuario ya debe estar registrado en la plataforma UNBL para ser agregado a su espacio de trabajo. Si la dirección de correo electrónico del usuario no está vinculada a una cuenta registrada en UNBL, recibirá un mensaje de error.

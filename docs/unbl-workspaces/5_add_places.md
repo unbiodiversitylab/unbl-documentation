@@ -25,14 +25,14 @@ To add a new place:
 	
 	d.	**Place shape**: Upload a polygon (or multipolygon) file to define your place  . Supported formats are GeoJSON (.geojson, .geojsonl), Google Earth files (.kml, .kmz), or ESRI Shapefiles (.zip containing .shp, .dbf, .shx, .prj files). If using a GeoJSON, the file size must not be larger than 6MB. The system allows for uploads up to 6MB, but we strongly recommend using files no more than 2MB for optimal rendering and metrics calculations. If using Google Earth files or ESRI Shapefiles, ensure the coordinate reference system is WGS-84, also known as EPSG: 4326.
 
-	Instead of uploading a file, you can draw the place directly on the map. Select the **Draw on Map** tab, click the edit button, then click on the map to add the corners of your polygon. You can:
+	Instead of uploading a file, you can draw the place directly on the map. Select the **DRAW ON MAP** tab, click the edit button, then click on the map to add the corners of your polygon. You can:
 
 	- draw several polygons, or polygons with holes;
 	- move a corner by dragging it, or add a corner by clicking near an existing one;
 	- delete a polygon, and undo your recent changes;
 	- rename a shape by double-clicking its name, typing the new name and pressing Enter.
 
-	While drawing, you can use the map controls to switch to the satellite base map and to show labels, roads or the 3D globe, which makes it easier to trace coastlines, rivers and other features. You can also use the **Draw on Map** tab on a place's edit page to change the shape of an existing place.
+	While drawing, you can use the map controls to switch to the satellite base map and to show labels, roads or the 3D globe, which makes it easier to trace coastlines, rivers and other features. You can also use the **DRAW ON MAP** tab on a place's edit page to change the shape of an existing place.
 	
 	e.	If all the information entered is valid, the **SAVE AND VIEW DETAILS** button will light up in blue. Click this button to upload your place to UNBL.
 	
@@ -52,7 +52,7 @@ You can also make edits to existing places and view your place on  a basemap to 
 
 	![Admin 'Places' list with the edit pencil icon of a place entry highlighted](images/add-places-04.png)
 	
-3.	Click on the **VIEW AND UPLOAD SHAPE** button near the top-right corner of the basemap window to see some basic geospatial information about your place – including bounding box (extent) coordinates, area of the place in hectares, and the origin point coordinates - and upload any new versions of the place you may have in the future. 
+3.	Click on the **VIEW AND EDIT SHAPE** button near the top-right corner of the basemap window to see some basic geospatial information about your place – including bounding box (extent) coordinates, area of the place in hectares, and the origin point coordinates - and upload any new versions of the place you may have in the future. 
 
 	![Place edit page with the 'VIEW AND UPLOAD SHAPE' button above the map highlighted](images/add-places-05.png)
 	
@@ -79,7 +79,7 @@ UNBL's standard dynamic metrics become automatically available for your place as
 	!!! note
 		Places are filtered by *Country* type by default upon opening the UNBL map view.  If your place is of a different category, such as a Protected Area or Cross-Boundary Area and not *Country* type, then you need to click on the **CLEAR** button to clear all filters, or expand the **FILTERS** dropdown menu and uncheck the country box and select your filter of interest to find your place.
 
-2.	Upon selecting a place, dynamic metrics will automatically be displayed for it in the left panel. Choose between a list of the ten standard dynamic metrics, marine metric, or two headline indicators by clicking on either the **Metrics**, **Marine metrics**, or **Headline indicators** button. 
+2.	Upon selecting a place, dynamic metrics will automatically be displayed for it in the left panel. Choose between a list of the ten standard dynamic metrics, marine metric, or two headline indicators by selecting **Metrics**, **Marine metrics** or **Headline Indicators** from the **Dashboard** menu. 
 
 	!!! note
 		Headline indicator metrics and the Protected Area metric are only available for *Country* type places with a specified ISO3/M49 country code. Places that are not *Country* types will therefore not have an option to choose headline indicators. 

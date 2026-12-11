@@ -129,7 +129,7 @@ Si vous souhaitez afficher les caractéristiques de planification avant de défi
 - Quitter la fenêtre contextuelle en cliquant sur **ENREGISTRER POUR PLUS TARD** dans le coin inférieur droit (vous pourrez revenir à votre analyse préliminaire enregistrée après avoir affiché les caractéristiques de planification souhaitées), puis cliquer sur l'option **INPUT LAYERS** (COUCHES D'ENTRÉE) à côté de l'option **ANALYSIS RUNS** (EXÉCUTIONS D'ANALYSE) dans l'onglet d'outils de gauche. Activez le bouton ![Interrupteur activé](images/icons/toggle-on-icon.png){.inline-icon} pour afficher des couches spécifiques.
 
 <figure markdown>
-![Onglet « INPUT LAYERS », bouton de réduction et bouton d'activation View on Map encadrés sur une carte de Cuba](images/editing-analysis-06.png)
+![Onglet « INPUT LAYERS », bouton de réduction et bouton bascule View on Map encadrés sur une carte de Cuba](images/editing-analysis-06.png)
 <figcaption>Figure 11. Affichage des zones d'action et des caractéristiques de planification sur le UNBL</figcaption>
 </figure>
 
@@ -138,8 +138,8 @@ Chaque couche individuelle de caractéristiques de planification d'entrée inclu
 En résumé :
 
 - Activez le bouton ![Interrupteur activé](images/icons/toggle-on-icon.png){.inline-icon} de chaque zone d'action/zone verrouillée/couche de caractéristique de planification d'entrée que vous souhaitez afficher.
-- Cliquez à nouveau sur le bouton d'activation pour retirer la couche sélectionnée de l'affichage.
-- Vous avez la possibilité d'afficher des informations supplémentaires (description de la couche, couches d'entrée d'origine, source) pour les couches actuellement activées en cliquant sur l'icône ronde **i** dans la légende de chaque couche ou à côté du bouton d'activation de chaque couche.
+- Cliquez à nouveau sur le bouton bascule pour retirer la couche sélectionnée de l'affichage.
+- Vous avez la possibilité d'afficher des informations supplémentaires (description de la couche, couches d'entrée d'origine, source) pour les couches actuellement activées en cliquant sur l'icône ronde **i** dans la légende de chaque couche ou à côté du bouton bascule de chaque couche.
 
 <figure markdown>
 ![Fenêtre de description de Urban Greening Zone ouverte depuis l'icône i de la liste ou de la légende](images/editing-analysis-07.png)

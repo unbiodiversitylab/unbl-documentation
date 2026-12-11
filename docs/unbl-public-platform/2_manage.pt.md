@@ -30,12 +30,12 @@ Depois de se registar no UN Biodiversity Lab, o utilizador poderá gerir a sua c
 
 3. Para redefinir a sua palavra-passe, clique em **ENVIAR E-MAIL DE REDEFINIÇÃO** e siga as instruções no e-mail.
 
-4. Para sair de qualquer um dos espaços de trabalho do UNBL a que pertence, clique em **EDITAR** e, em seguida, em **SAIR DO ESPAÇO DE TRABALHO**. Guarde as alterações.
+4. Para sair de qualquer um dos espaços de trabalho do UNBL a que pertence, clique em **EDITAR** e, em seguida, em **SAIR DA ÁREA DE TRABALHO**. Guarde as alterações.
 
 	![Secção de espaços de trabalho em modo de edição com os botões 'SAIR DO ESPAÇO DE TRABALHO' e 'GUARDAR' destacados](images/manage-02.png)
 
-5. Se esta conta já não estiver em uso, pode clicar em **ELIMINAR A SUA CONTA** na parte inferior desta página. Após eliminar a conta, terá de se inscrever novamente para obter privilégios de utilizador registado no UN Biodiversity Lab.
+5. Se esta conta já não estiver em uso, pode clicar em **EXCLUIR SUA CONTA** na parte inferior desta página. Após eliminar a conta, terá de se inscrever novamente para obter privilégios de utilizador registado no UN Biodiversity Lab.
 
-6. Após guardar as alterações, clique em **VOLTAR À VISTA DO MAPA**.
+6. Após guardar as alterações, clique em **VOLTAR PARA A VISUALIZAÇÃO DO MAPA**.
 
 	![Página da conta com 'EDITAR', 'ENVIAR E-MAIL DE REDEFINIÇÃO', 'ELIMINAR A SUA CONTA' e 'VOLTAR À VISTA DO MAPA' destacados](images/manage-03.png)

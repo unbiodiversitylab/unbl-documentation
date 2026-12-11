@@ -24,7 +24,7 @@ Navegar entre las dos páginas es muy sencillo.
 1. Para volver al sitio web del UN Biodiversity Lab desde la aplicación de mapas, haga clic en **VISTA DEL MAPA** en la barra de herramientas de la izquierda y seleccione **Inicio** en la parte superior del menú.
 
 	!!! note
-		Si está registrado en el UNBL y tiene un espacio de trabajo, haga clic en **ESPACIOS DE TRABAJO** en la barra de herramientas de la izquierda y, a continuación, en **INICIO**.
+		Si ha iniciado sesión y es miembro de un espacio de trabajo, el botón muestra **ESPACIOS DE TRABAJO** en lugar de **VISTA DEL MAPA**. Haga clic en **ESPACIOS DE TRABAJO** y, a continuación, en **Inicio**.
 
 	![Menú «VISTA DEL MAPA» abierto sobre el mapa con «Inicio» resaltado](images/navigate-01.png)
 	

@@ -31,7 +31,7 @@ Le UN Biodiversity Lab est certifié comme plateforme Digital Public Good (DPG) 
 
 4. Pour affiner la liste, vous pouvez aussi sélectionner une catégorie de jeu de données, par exemple **Agriculture**. Réduisez la liste **FILTRES** et affichez la liste des données ouvertes DPG sur UNBL. Pour supprimer tous les filtres, cliquez sur **RÉINITIALISER** à côté de **FILTRES**.
 
-5. Activez le bouton à bascule ![Interrupteur activé](images/icons/toggle-on-icon.png){.inline-icon} à droite du nom de l'ensemble de données pour charger l'ensemble de données qui vous intéresse sur la carte.
+5. Activez le bouton bascule ![Interrupteur activé](images/icons/toggle-on-icon.png){.inline-icon} à droite du nom de l'ensemble de données pour charger l'ensemble de données qui vous intéresse sur la carte.
 
 6. Cliquez à nouveau sur le bouton bascule, ou cliquez sur l'icône **X** dans la légende pour supprimer cet ensemble de données.
 

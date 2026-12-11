@@ -11,11 +11,11 @@ Les rôles et permissions sont utilisés pour définir ce que les utilisateurs i
 
 ●	*Propriétaires* - le créateur de l'espace de travail. Actuellement, seule l'équipe UNBL du PNUD et du PNUE-WCMC peut créer des espaces de travail UNBL et attribuer un propriétaire. Les propriétaires ont la capacité d'ajouter tous types d'utilisateurs, de gérer les ressources de l'espace de travail (lieux et jeux de données) via l'interface d'administration, et de visualiser toutes les ressources de l'espace de travail dans la vue cartographique.
 
-●	*Administrateurs* - peuvent ajouter et gérer les utilisateurs, attribuer des rôles aux utilisateurs en tant qu'éditeurs et visualiseurs, gérer les ressources de l'espace de travail via l'interface d'administration, et visualiser toutes les ressources de l'espace de travail dans la vue cartographique.
+●	*Administrateurs* - peuvent ajouter et gérer les utilisateurs, attribuer des rôles aux utilisateurs en tant qu'éditeurs et lecteurs, gérer les ressources de l'espace de travail via l'interface d'administration, et visualiser toutes les ressources de l'espace de travail dans la vue cartographique.
 
-●	*Editeurs* - peuvent gérer les ressources de l'espace de travail via l'interface d'administration et visualiser toutes les ressources de l'espace de travail dans la vue cartographique, mais ne peuvent pas ajouter et gérer les utilisateurs. Un niveau modéré d'expérience SIG existante peut être utile pour les éditeurs, administrateurs et propriétaires qui souhaitent télécharger, configurer et modifier des lieux et des jeux de données.
+●	*Éditeurs* - peuvent gérer les ressources de l'espace de travail via l'interface d'administration et visualiser toutes les ressources de l'espace de travail dans la vue cartographique, mais ne peuvent pas ajouter et gérer les utilisateurs. Un niveau modéré d'expérience SIG existante peut être utile pour les éditeurs, administrateurs et propriétaires qui souhaitent télécharger, configurer et modifier des lieux et des jeux de données.
 
-●	*Lecteurs* - peuvent visualiser toutes les ressources de l'espace de travail dans la vue cartographique. Les visualiseurs n'ont pas accès à l'interface d'administration.
+●	*Lecteurs* - peuvent visualiser toutes les ressources de l'espace de travail dans la vue cartographique. Les lecteurs n'ont pas accès à l'interface d'administration.
 
 ## Comment ajouter de nouveaux utilisateurs ?
 
@@ -27,7 +27,7 @@ Pour ajouter des utilisateurs à votre espace de travail :
 
 2.	Naviguez vers la page **Utilisateurs** depuis le menu déroulant sur le côté gauche de l'interface d'administration.
 
-3.	Entrez l'adresse e-mail de l'utilisateur dans la barre **Email de l'utilisateur** et attribuez-lui un ou plusieurs rôles d'utilisateur dans le menu déroulant adjacent. Plusieurs adresses e-mail peuvent être ajoutées en même temps ; cependant, elles seront toutes attribuées au même rôle d'utilisateur sélectionné. Cliquez sur **AJOUTER UN UTILISATEUR**. Les noms sont automatiquement générés à partir de l'adresse e-mail de l'utilisateur.
+3.	Entrez l'adresse e-mail de l'utilisateur dans le champ **Ajouter des utilisateurs à …** (suivi de la clé de votre espace de travail) et attribuez-lui un rôle d'utilisateur dans le menu déroulant adjacent. Plusieurs adresses e-mail peuvent être ajoutées en même temps ; cependant, elles seront toutes attribuées au même rôle d'utilisateur sélectionné. Cliquez sur **AJOUTER DES UTILISATEURS**. Les noms sont automatiquement générés à partir de l'adresse e-mail de l'utilisateur.
 
 	!!! note
 		L'utilisateur doit déjà être enregistré sur la plateforme UNBL pour être ajouté à votre espace de travail. Si l'adresse e-mail de l'utilisateur n'est pas liée à un compte enregistré sur UNBL, vous recevrez un message d'erreur.
