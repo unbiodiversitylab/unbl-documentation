@@ -1,5 +1,5 @@
 ---
-source_rev: 84de361b4bb37116d7f5388c69d43eb4d5bb4e9d
+source_rev: 992a680de550446ca9274506b2da560063a20990
 translation_status: machine
 ---
 # Visualización de mapas de calor  

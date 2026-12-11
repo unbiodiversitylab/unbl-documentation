@@ -1,5 +1,5 @@
 ---
-source_rev: 97b978c288b8768df861b32836c7f5ac05d8f274
+source_rev: 992a680de550446ca9274506b2da560063a20990
 translation_status: machine
 ---
 # Visualización y descarga de mapas de acción  

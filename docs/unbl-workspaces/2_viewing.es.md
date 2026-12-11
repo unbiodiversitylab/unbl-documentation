@@ -1,5 +1,5 @@
 ---
-source_rev: 050e116044ed36e49bf248d0e634a6c453b367db
+source_rev: 992a680de550446ca9274506b2da560063a20990
 translation_status: machine
 ---
 # Visualizar su espacio de trabajo UNBL
