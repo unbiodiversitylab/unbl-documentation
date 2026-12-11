@@ -1,5 +1,5 @@
 ---
-source_rev: 84de361b4bb37116d7f5388c69d43eb4d5bb4e9d
+source_rev: 4a9ffaad7d0237143c06c8dad6852738a9575175
 translation_status: machine
 ---
 # Editar uma execução de análise ELSA
@@ -94,6 +94,9 @@ Passos:
 <figcaption>Figura 9. Ajuste do fator de penalização de fronteira</figcaption>
 </figure>
 
+!!! tip
+    Para ver o efeito do fator de penalização de fronteira antes de executar uma análise, experimente-o no [exercício prático de planeamento](planning_exercise.md#exercise).
+
 ## Editar os pesos das características de planeamento
 
 Para editar os pesos das características de planeamento, clique no botão 'SET FEATURE WEIGHTS' junto ao canto superior direito da janela pop-up da execução de análise.
@@ -113,6 +116,9 @@ Para uma lista completa dos dados de entrada, bem como dos objetivos do KMGBF qu
 ![Separador SET FEATURE WEIGHTS com a lista de características de planeamento, tema, meta política e peso](images/editing-analysis-05.png){#fig-edit-weights}
 <figcaption>Figura 10. Editar pesos</figcaption>
 </figure>
+
+!!! tip
+    Para ver como os pesos alteram as áreas selecionadas, experimente-os no [exercício prático de planeamento](planning_exercise.md#exercise).
 
 ## Visualizar camadas de entrada
 
