@@ -25,7 +25,7 @@ Avant de commencer à explorer les cartes, inscrivez-vous au UN Biodiversity Lab
 
 	![Page d'accueil du site web du UNBL avec « Lancer la carte » mis en évidence dans le menu supérieur](images/register-01.png)
 
-2. Une fois la page chargée, cliquez sur l'icône du compte dans le coin supérieur droit et choisissez « Se connecter ». Sur la page chargée, choisissez ensuite « S'inscrire ». Entrez votre adresse e-mail, définissez votre mot de passe, votre nom, votre pays, votre institution/organisation, et le type d'organisation pour vous inscrire.
+2. Une fois la page chargée, cliquez sur l'icône du compte ![Compte](images/icons/account-icon.png){.inline-icon} dans le coin supérieur droit et choisissez « Se connecter ». Sur la page chargée, choisissez ensuite « S'inscrire ». Entrez votre adresse e-mail, définissez votre mot de passe, votre nom, votre pays, votre institution/organisation, et le type d'organisation pour vous inscrire.
 
 	![Application cartographique avec l'icône du compte mise en évidence dans le coin supérieur droit](images/register-02.png)
 

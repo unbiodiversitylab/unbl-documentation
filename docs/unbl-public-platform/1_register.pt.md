@@ -21,7 +21,7 @@ Antes de começar a explorar os mapas, registe-se no UN Biodiversity Lab.
 
 	![Página inicial do sítio Web do UNBL com 'Iniciar mapa' destacado no menu superior](images/register-01.png)
 
-2. Depois de a página carregar, selecione o ícone da conta no canto superior direito e escolha 'entrar'. Na página carregada, escolha 'inscrever-se'. Introduza o seu e-mail, defina a sua palavra-passe, nome, país, instituição/organização e tipo de organização para se inscrever.
+2. Depois de a página carregar, selecione o ícone da conta ![Conta](images/icons/account-icon.png){.inline-icon} no canto superior direito e escolha 'entrar'. Na página carregada, escolha 'inscrever-se'. Introduza o seu e-mail, defina a sua palavra-passe, nome, país, instituição/organização e tipo de organização para se inscrever.
 
 	![Aplicação de mapa com o ícone da conta destacado no canto superior direito](images/register-02.png)
 

@@ -22,7 +22,7 @@ O UN Biodiversity Lab é certificado como uma plataforma de Bem Público Digital
 
 3.	Nos filtros, clique para expandir as etiquetas de conjuntos de dados. Em seguida, selecione "DPG Open Data".
 
-	![Menu pendente de etiquetas aberto com a etiqueta 'DPG Open Data' destacada](images/find-dpg-layers-01.png)
+	![Lista de etiquetas aberta, com a seta do menu pendente e a etiqueta 'DPG Open Data' destacadas](images/find-dpg-layers-01.png)
 
 4.	Recolha a lista de 'FILTROS' e visualize a lista de Dados Abertos DPG no UNBL.
 
@@ -30,7 +30,7 @@ O UN Biodiversity Lab é certificado como uma plataforma de Bem Público Digital
 
 6.	Clique no botão de alternância novamente ou clique no ícone **X** na legenda do conjunto de dados para remover este conjunto de dados.
 
-	![Camada Crop Suitability sobre a Colômbia com o filtro 'DPG Open Data' e o ícone X da legenda destacados](images/find-dpg-layers-02.png)
+	![Conjunto de dados 'Aumento do Carbono Orgânico do Solo (SOC)' sobre a Colômbia, com '(2) LIMPAR', a etiqueta 'DPG Open Data', a categoria 'Agricultura' e o ícone X da legenda destacados](images/find-dpg-layers-02.png)
 
 
 

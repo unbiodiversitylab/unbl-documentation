@@ -23,10 +23,10 @@ Le UN Biodiversity Lab peut vous aider à naviguer vers une zone d'intérêt sp�
 
 Pour rechercher une zone d'intérêt, vous pouvez soit :
 
-1. Cliquer sur l'onglet ENDROITS, saisir le nom du pays ou de la juridiction qui vous intéresse dans le champ de recherche, puis sélectionner le lieu souhaité dans la liste des résultats.
+1. Cliquer sur l'onglet LIEUX, saisir le nom du pays ou de la juridiction qui vous intéresse dans le champ de recherche, puis sélectionner le lieu souhaité dans la liste des résultats.
 
 	**OU**
 
-2. Cliquer sur l'onglet ENDROITS, cliquer pour développer la boîte de filtres et sélectionner le filtre qui vous intéresse. Vous pouvez ensuite sélectionner le lieu souhaité dans la liste des résultats de recherche.
+2. Cliquer sur l'onglet LIEUX, cliquer pour développer la boîte de filtres et sélectionner le filtre qui vous intéresse. Vous pouvez ensuite sélectionner le lieu souhaité dans la liste des résultats de recherche.
 
-![Onglet ENDROITS avec le champ de recherche, les filtres et les options de type de lieu mis en évidence](images/find-country-01.png)
+![Onglet LIEUX ouvert, avec l'onglet, le champ de recherche, FILTRES et les options de Type de lieu mis en évidence](images/find-country-01.png)

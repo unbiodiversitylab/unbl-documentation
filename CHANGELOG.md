@@ -19,6 +19,14 @@ Add an entry under **Unreleased** in the same PR as your change. Group entries a
   as a separate language (#43).
 
 ### Content
+- Public platform screenshots retaken from the current map app on nine pages (11
+  screenshots, all five languages): navigation, language, map view, registration,
+  find a country, dynamic metrics, find datasets (figure 2), DPG open data and
+  download global datasets. Steps and alt text updated to match (Dashboard menu order,
+  dataset information in the legend, translated controls named as the app shows them),
+  and a new account icon in the text where the steps mention it. The base map page's
+  title now mentions switching to 3D Globe, and a new figure 2 shows the dark base map
+  with roads switched on at zoom level 7 (all five languages).
 - Customize dataset views: new legend screenshot in all five languages (now with a
   Portuguese one), with alt text naming the layers shown; information, opacity, show and
   hide icons retaken from the current legend (the show icon is no longer squashed).

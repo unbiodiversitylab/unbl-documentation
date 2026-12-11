@@ -16,12 +16,12 @@ Navegar entre as duas páginas é simples:
   </div>
 </details>
 
-1. Para regressar ao sítio Web do UN Biodiversity Lab a partir da aplicação de mapas, clique em 'VISUALIZAÇÃO DO MAPA' na barra de ferramentas do lado esquerdo e escolha 'INÍCIO' no canto superior direito do painel.
+1. Para regressar ao sítio Web do UN Biodiversity Lab a partir da aplicação de mapas, clique em 'VISÃO DO MAPA' na barra de ferramentas do lado esquerdo e escolha 'Início' no topo do menu.
 
 	!!! note
 		Se estiver registado no UNBL e possuir um espaço de trabalho, clique em 'ESPAÇOS DE TRABALHO' na barra de ferramentas do lado esquerdo e, em seguida, em 'INÍCIO'.
 
-	![Menu 'VISUALIZAÇÃO DO MAPA' aberto sobre o mapa com 'INÍCIO' destacado](images/navigate-01.png)
+	![Menu 'VISÃO DO MAPA' aberto sobre o mapa com 'Início' destacado](images/navigate-01.png)
 
 2. Para navegar até à aplicação de mapas a partir do sítio Web do UN Biodiversity Lab, clique em 'Iniciar mapa'.
 

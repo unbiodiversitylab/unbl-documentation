@@ -21,7 +21,7 @@ Before you begin exploring the maps, register for the UN Biodiversity Lab.
 
 	![UNBL website home page with 'Launch map' highlighted in the top menu](images/register-01.png)
 
-2. Once this has loaded, select the account icon in the top right-hand corner and choose 'sign in'. In the loaded page then choose 'sign up'. Enter your email, set your password, name, country, institution/organization, and organization type to sign up.
+2. Once this has loaded, select the account icon ![Account](images/icons/account-icon.png){.inline-icon} in the top right-hand corner and choose 'sign in'. In the loaded page then choose 'sign up'. Enter your email, set your password, name, country, institution/organization, and organization type to sign up.
 
 	![Map app with the account icon highlighted in the top right corner](images/register-02.png)
 

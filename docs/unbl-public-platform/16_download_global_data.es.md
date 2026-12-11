@@ -16,10 +16,10 @@
 
 1. Seleccione el conjunto de datos que le interese.
 
-2. Haga clic en el icono de información del conjunto de datos.
+2. Haga clic en el icono de información ![Información](images/icons/info-icon.png){.inline-icon} en la leyenda del conjunto de datos en el mapa. La información del conjunto de datos se abre en la leyenda.
 
-3. Haga clic en el enlace «Download the Data» (Descargar los datos) debajo de «MÁS INFORMACIÓN» para descargar los datos de su fuente original (si no se proporciona ningún enlace, es probable que los datos no estén disponibles públicamente para su descarga o que los proveedores de datos hayan retirado los permisos para incluir el enlace de descarga en los metadatos del conjunto de datos en UN Biodiversity Lab).
+3. Desplácese hasta «MÁS INFORMACIÓN» y haga clic en el enlace «Descargar los datos» para descargar los datos de su fuente original (si no se proporciona ningún enlace, es probable que los datos no estén disponibles públicamente para su descarga o que los proveedores de datos hayan retirado los permisos para incluir el enlace de descarga en los metadatos del conjunto de datos en UN Biodiversity Lab).
 
 4. Si tiene algún problema para acceder a los datos, póngase en contacto con <support@unbiodiversitylab.org> para obtener más ayuda.
 
-![Ventana de información del conjunto de datos con el icono de información y el enlace de descarga de datos resaltados](images/download-global-data-01.png)
+![Información del conjunto de datos abierta en la leyenda de «Aumento del carbono orgánico en el suelo (SOC)», con el icono de información y el enlace «Descargar los datos» debajo de «MÁS INFORMACIÓN» resaltados](images/download-global-data-01.png)

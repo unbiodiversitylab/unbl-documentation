@@ -20,6 +20,6 @@ Le UN Biodiversity Lab est actuellement disponible en **anglais**, **français**
   </div>
 </details>
 
-Pour changer de langue, cliquez sur l'icône du compte dans le coin droit de la carte, puis cliquez à nouveau pour sélectionner la langue de votre choix dans le menu déroulant. Vous pouvez changer de langue sur le site web du UN Biodiversity Lab ou dans l'application cartographique.
+Pour changer de langue, cliquez sur l'icône du compte ![Compte](images/icons/account-icon.png){.inline-icon} dans le coin supérieur droit de la carte, puis cliquez sur Langue et sélectionnez la langue de votre choix dans la liste. Vous pouvez changer de langue sur le site web du UN Biodiversity Lab ou dans l'application cartographique.
 
-![Menu du compte ouvert sur la carte avec le menu déroulant de la langue mis en évidence](images/language-01.png)
+![Menu du compte ouvert sur la carte, affichant Se connecter, Options des cookies et Langue, avec Langue mis en évidence](images/language-01.png)

@@ -61,14 +61,14 @@ Para visualizar estas métricas no UN Biodiversity Lab:
 
 1.	Selecione um país específico ou área de interesse no separador 'LOCAIS'.
 
-2.	Reveja as métricas no painel esquerdo. Escolha entre uma lista das dez métricas dinâmicas terrestres, da métrica marinha ou dos dois indicadores principais, clicando e selecionando a opção pretendida («METRICS», «MARINE METRICS» ou «HEADLINE INDICATORS») no painel de controlo apresentado.
+2.	Reveja as métricas no painel esquerdo. Escolha entre uma lista das dez métricas dinâmicas terrestres, dos dois indicadores principais ou das métricas marinhas, selecionando «Métricas», «Indicadores de Referência» ou «Métricas marinhas» no menu «Painel».
 
 3.	Clique no botão de alternância ao lado de qualquer métrica específica se quiser visualizar este conjunto de dados no mapa. Clique no botão de alternância novamente ou no ícone de remover conjunto de dados na legenda para limpar o ecrã.
 
-	![Métricas da Colômbia com o menu do painel, o botão de alternância de uma métrica e o ícone de remover da legenda destacados](images/dynamic-metrics1-01.png)
+	![Métricas da Colômbia com o menu 'Painel' aberto ('Métricas', 'Indicadores de Referência', 'Métricas marinhas'), o botão de alternância de 'Mudança na cobertura terrestre' e o ícone de remover da legenda destacados](images/dynamic-metrics1-01.png)
 
 4.  Clique no ícone ![Informações](images/icons/info-icon.png){.inline-icon} para visualizar informações do conjunto de dados. As páginas de informações fornecem uma breve descrição dos dados, artigo relacionado para leitura, dados brutos para descarregar (se disponíveis gratuitamente) e especificações de licença.
 
 5.	Para descarregar dados resumidos da métrica em formato .csv, .tsv ou .json, clique no ícone de seta ![Descarregar](images/icons/download-icon.png){.inline-icon}. Também pode descarregar os dados dos links de origem nas páginas de informações dos conjuntos de dados.
 
-	![Métrica de cobertura global do solo com o ícone de informações e o menu de transferência CSV, TSV e JSON destacados](images/dynamic-metrics1-02.png)
+	![Métrica 'Cobertura terrestre global' com os ícones de informações e de transferência destacados e o menu 'Baixar como' aberto, com CSV, TSV e JSON](images/dynamic-metrics1-02.png){ width="400" }

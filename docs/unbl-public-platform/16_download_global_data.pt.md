@@ -16,10 +16,10 @@
 
 1.	Selecione o conjunto de dados de interesse.
 
-2.	Clique no ícone de informações do conjunto de dados.
+2.	Clique no ícone de informações ![Informações](images/icons/info-icon.png){.inline-icon} na legenda do conjunto de dados no mapa. As informações do conjunto de dados abrem-se na legenda.
 
-3.	Clique na ligação 'Download the Data' (Descarregar os dados) em 'SAIBA MAIS' para descarregar os dados da sua fonte original (se não for fornecida nenhuma ligação, isso significa provavelmente que os dados não estão disponíveis publicamente para transferência ou que os fornecedores de dados renunciaram às permissões para incluir a ligação de transferência nos metadados do conjunto de dados no UN Biodiversity Lab).
+3.	Desloque-se até 'SAIBA MAIS' e clique na ligação 'Baixe os Dados' para descarregar os dados da sua fonte original (se não for fornecida nenhuma ligação, isso significa provavelmente que os dados não estão disponíveis publicamente para transferência ou que os fornecedores de dados renunciaram às permissões para incluir a ligação de transferência nos metadados do conjunto de dados no UN Biodiversity Lab).
 
 4.	 Se encontrar algum problema ao aceder aos dados, contacte <support@unbiodiversitylab.org> para obter apoio adicional.
 
-![Janela de informações do conjunto de dados com o ícone de informações e a ligação de transferência dos dados destacados](images/download-global-data-01.png)
+![Informações do conjunto de dados abertas na legenda de 'Aumento do Carbono Orgânico do Solo (SOC)', com o ícone de informações e a ligação 'Baixe os Dados' em 'SAIBA MAIS' destacados](images/download-global-data-01.png)

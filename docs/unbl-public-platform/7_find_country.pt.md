@@ -24,4 +24,4 @@ Para pesquisar uma área de interesse, pode:
 
 2. Clicar no separador 'LOCAIS', clicar para expandir a caixa de filtros e selecionar o filtro pretendido. Em seguida, pode selecionar o local pretendido na lista de resultados da pesquisa.
 
-![Separador 'LOCAIS' com a caixa de pesquisa, os filtros e as opções de tipo de local destacados](images/find-country-01.png)
+![Separador 'LOCAIS' aberto, com o separador, a caixa de pesquisa, 'FILTROS' e as opções de 'Tipo do local' destacados](images/find-country-01.png)
