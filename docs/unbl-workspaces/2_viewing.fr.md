@@ -11,12 +11,12 @@ Si vous êtes un utilisateur enregistré ayant obtenu l'accès à un ou plusieur
 
 1.	Connectez-vous à votre compte et lancez l'application de données UNBL.
 
-2.	Cliquez sur le bouton « ESPACES DE TRAVAIL » dans le coin supérieur gauche. Cela affichera les espaces de travail auxquels vous appartenez.
+2.	Cliquez sur le bouton **ESPACES DE TRAVAIL** dans le coin supérieur gauche. Cela affichera les espaces de travail auxquels vous appartenez.
 
 3.	Vous pouvez visualiser les ressources (lieux et jeux de données) de chaque espace de travail indépendamment, ou simultanément si vous êtes membre de plusieurs espaces de travail. Appuyez sur le bouton bascule pour les espaces de travail que vous souhaitez inclure dans votre vue cartographique.
 
 	!!! note
-		Vous pouvez activer/désactiver tous les espaces de travail à la fois en utilisant le bouton bascule « Vue carte » situé tout en haut.
+		Vous pouvez activer/désactiver tous les espaces de travail à la fois en utilisant le bouton bascule **Vue carte** situé tout en haut.
 
 4.	Désactivez les espaces de travail que vous ne souhaitez pas visualiser. Vous pouvez également désactiver l'espace de travail *UNBL* en haut de la liste, ce qui vous permettra de voir uniquement les ressources exclusives à votre/vos espace(s) de travail sécurisé(s) UNBL et de filtrer toutes les ressources de la plateforme publique UNBL. Veuillez noter que la désactivation de l'espace de travail *UNBL* supprimera l'accès à toutes les couches globales publiques et aux métriques dynamiques standard pour toutes les zones, y compris les zones de votre espace de travail sécurisé.
 
@@ -24,21 +24,21 @@ Si vous êtes un utilisateur enregistré ayant obtenu l'accès à un ou plusieur
 
 ## Comment visualiser les lieux dans mon espace de travail UNBL ?
 
-Une fois que votre/vos espace(s) de travail préféré(s) est/sont sélectionné(s), vous pouvez utiliser l'onglet « LIEUX » pour rechercher et sélectionner un lieu, ainsi que pour visualiser ses métriques dynamiques associées. Les lieux sont également appelés *zones d'intérêt* ou *emplacements*. Seuls les lieux ajoutés dans vos espaces de travail activés seront disponibles. Si vous avez votre espace de travail ainsi que l'espace de travail UNBL sélectionnés, alors tous les lieux de la plateforme publique seront disponibles aux côtés des lieux personnalisés que vous avez ajoutés à votre propre espace de travail.
+Une fois que votre/vos espace(s) de travail préféré(s) est/sont sélectionné(s), vous pouvez utiliser l'onglet **LIEUX** pour rechercher et sélectionner un lieu, ainsi que pour visualiser ses métriques dynamiques associées. Les lieux sont également appelés *zones d'intérêt* ou *emplacements*. Seuls les lieux ajoutés dans vos espaces de travail activés seront disponibles. Si vous avez votre espace de travail ainsi que l'espace de travail UNBL sélectionnés, alors tous les lieux de la plateforme publique seront disponibles aux côtés des lieux personnalisés que vous avez ajoutés à votre propre espace de travail.
 
 !!! note
 	Vous devez d'abord ajouter des lieux à votre espace de travail sécurisé pour pouvoir les visualiser sur UNBL. Voir [« Comment ajouter des lieux ? »](5_add_places.fr.md#comment-ajouter-des-lieux)
 
 Pour rechercher un lieu, vous pouvez soit :
 
-1.	Cliquer sur l'onglet « LIEUX », taper le nom du pays ou de la juridiction que vous souhaitez visualiser dans la barre de recherche, et sélectionner le résultat souhaité dans la liste des résultats de recherche.
+1.	Cliquer sur l'onglet **LIEUX**, taper le nom du pays ou de la juridiction que vous souhaitez visualiser dans la barre de recherche, et sélectionner le résultat souhaité dans la liste des résultats de recherche.
 
 	**OU**
 
-2.	Cliquer sur l'onglet « LIEUX », cliquer pour développer la boîte de filtres, et sélectionner votre filtre d'intérêt. Vous pouvez ensuite sélectionner le lieu souhaité dans la liste des résultats de recherche.
+2.	Cliquer sur l'onglet **LIEUX**, cliquer pour développer la boîte de filtres, et sélectionner votre filtre d'intérêt. Vous pouvez ensuite sélectionner le lieu souhaité dans la liste des résultats de recherche.
 
 !!! note
-	Les lieux sont filtrés par type *pays* par défaut lors de l'ouverture de la vue cartographique du UNBL. Si votre lieu est d'une catégorie différente, comme une *aire protégée* ou *aire transfrontalière* et non de type *pays*, vous devez cliquer sur le bouton « EFFACER » pour effacer tous les filtres, ou développer le menu déroulant « FILTRES » et décocher la case pays et sélectionner votre filtre d'intérêt pour trouver votre lieu.
+	Les lieux sont filtrés par type *pays* par défaut lors de l'ouverture de la vue cartographique du UNBL. Si votre lieu est d'une catégorie différente, comme une *aire protégée* ou *aire transfrontalière* et non de type *pays*, vous devez cliquer sur le bouton **EFFACER** pour effacer tous les filtres, ou développer le menu déroulant **FILTRES** et décocher la case pays et sélectionner votre filtre d'intérêt pour trouver votre lieu.
 
 ![Onglet « LIEUX » avec la zone de recherche et les « FILTRES » par type de lieu en surbrillance, Pays coché](images/viewing-02.png)
 
@@ -48,15 +48,15 @@ Vous pouvez découper des jeux de données sélectionnés de la plateforme publi
 
 Pour découper un jeu de données selon votre zone d'intérêt et le télécharger :
 
-1.	Cliquez sur l'onglet « LIEUX » et sélectionnez votre lieu d'intérêt.
+1.	Cliquez sur l'onglet **LIEUX** et sélectionnez votre lieu d'intérêt.
 
-2.	Cliquez sur l'icône ![Plus d'options (trois points)](images/icons/ellipsis.png){.inline-icon} à droite du nom du lieu et cliquez sur « Couper et exporter les couches ».
+2.	Cliquez sur l'icône ![Plus d'options (trois points)](images/icons/ellipsis.png){.inline-icon} à droite du nom du lieu et cliquez sur **Couper et exporter les couches**.
 
 	![Panneau du lieu Colombie avec le menu des points de suspension ouvert et l'option « Couper et exporter les couches »](images/viewing-03.png)
 
 3.	Tapez le nom ou sélectionnez le jeu de données que vous souhaitez télécharger. Si les données contiennent des couches couvrant plusieurs années/catégories, sélectionnez l'année/catégorie que vous souhaitez télécharger. Vous avez la possibilité de télécharger des couches découpées au format raster GeoTIFF ou au format de fichier image PNG.
 
-4.	Cliquez sur « TELECHARGER ».
+4.	Cliquez sur **TELECHARGER**.
 
 	a.	La couche sélectionnée sera découpée selon la boîte englobante de la zone d'intérêt.
 
@@ -77,7 +77,7 @@ Votre espace de travail UNBL vous offre la possibilité de visualiser toutes les
 
 Pour rechercher les jeux de données disponibles :
 
-1.	Cliquez sur l'onglet « JEUX DE DONNEES ». Les couches de données des espaces de travail que vous avez sélectionnés rempliront cet onglet automatiquement.
+1.	Cliquez sur l'onglet **JEUX DE DONNEES**. Les couches de données des espaces de travail que vous avez sélectionnés rempliront cet onglet automatiquement.
 
 2.	Pour rechercher un jeu de données, vous pouvez soit :
 
@@ -85,11 +85,11 @@ Pour rechercher les jeux de données disponibles :
 
 	**OU**
 
-	b.	Cliquer sur « FILTRES » ![Filtres](images/icons/filter.png){.inline-icon} pour développer la boîte de filtres et sélectionner votre filtre d'intérêt. Vous pouvez ensuite sélectionner le résultat souhaité dans la liste des résultats de recherche.
+	b.	Cliquer sur **FILTRES** ![Filtres](images/icons/filter.png){.inline-icon} pour développer la boîte de filtres et sélectionner votre filtre d'intérêt. Vous pouvez ensuite sélectionner le résultat souhaité dans la liste des résultats de recherche.
 
 	**OU**
 
-	c.	Cliquer pour développer le menu déroulant « Etiquettes du jeu de données » et sélectionner votre étiquette d'intérêt. Vous pouvez ensuite sélectionner le résultat souhaité dans la liste des résultats de recherche.
+	c.	Cliquer pour développer le menu déroulant **Etiquettes du jeu de données** et sélectionner votre étiquette d'intérêt. Vous pouvez ensuite sélectionner le résultat souhaité dans la liste des résultats de recherche.
 
 3.	Cliquer sur le bouton bascule à droite du nom du jeu de données pour charger ce jeu de données dans la vue cartographique.
 

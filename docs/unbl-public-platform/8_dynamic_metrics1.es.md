@@ -59,9 +59,9 @@ Para ver estas métricas en el UN Biodiversity Lab:
   </div>
 </details>
 
-1. Seleccione un país o área de interés específicos en la pestaña «LUGARES».
+1. Seleccione un país o área de interés específicos en la pestaña **LUGARES**.
 
-2. Revise las métricas en el panel izquierdo. Elija entre la lista de las diez métricas dinámicas terrestres, los dos indicadores principales o las métricas marinas seleccionando «Métricas», «Indicadores de Cabecera» o «Métricas marinas» en el menú «Tablero».
+2. Revise las métricas en el panel izquierdo. Elija entre la lista de las diez métricas dinámicas terrestres, los dos indicadores principales o las métricas marinas seleccionando **Métricas**, **Indicadores de Cabecera** o **Métricas marinas** en el menú **Tablero**.
 
 3. Haga clic en el botón de activación junto a cualquier métrica específica si desea ver este conjunto de datos en el mapa. Haga clic de nuevo en el botón de activación o en el icono de eliminar conjunto de datos de la leyenda para borrar la pantalla.
 

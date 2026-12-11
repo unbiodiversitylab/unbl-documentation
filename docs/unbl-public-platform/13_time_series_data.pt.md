@@ -21,7 +21,7 @@ O UN Biodiversity Lab dá-lhe acesso a conjuntos de dados que mostram alteraçõ
   </div>
 </details>
 
-1. No separador 'CONJUNTOS DE DADOS', abra 'FILTROS' ![Filtros](images/icons/filter-icon.png){.inline-icon} e selecione a etiqueta 'Time series' em 'Etiquetas do conjunto de dados' para listar os conjuntos de dados disponíveis como séries temporais.
+1. No separador **CONJUNTOS DE DADOS**, abra **FILTROS** ![Filtros](images/icons/filter-icon.png){.inline-icon} e selecione a etiqueta **Time series** em **Etiquetas do conjunto de dados** para listar os conjuntos de dados disponíveis como séries temporais.
 
     ![Filtros abertos no separador CONJUNTOS DE DADOS, com a etiqueta Time series selecionada em Etiquetas do conjunto de dados](images/time-series-data-01.png){style="width:380px !important"}
 

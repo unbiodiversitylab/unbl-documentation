@@ -16,7 +16,7 @@ UN Biodiversity Lab provides you with access to datasets that show change over t
   </div>
 </details>
 
-1. In the 'DATASETS' tab, open 'FILTERS' ![Filters](images/icons/filter-icon.png){.inline-icon} and select the 'Time series' tag under 'Dataset tags' to list the datasets that are available as time series.
+1. In the **DATASETS** tab, open **FILTERS** ![Filters](images/icons/filter-icon.png){.inline-icon} and select the **Time series** tag under **Dataset tags** to list the datasets that are available as time series.
 
     ![Filters open in the DATASETS tab, with the Time series tag selected under Dataset tags](images/time-series-data-01.png){style="width:380px !important"}
 

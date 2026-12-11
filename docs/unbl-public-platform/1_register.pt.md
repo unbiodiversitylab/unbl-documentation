@@ -22,11 +22,11 @@ Antes de começar a explorar os mapas, registe-se no UN Biodiversity Lab.
   </div>
 </details>
 
-1. Clique no botão 'Iniciar mapa' do sítio Web do [UN Biodiversity Lab](https://unbiodiversitylab.org/).
+1. Clique no botão **Iniciar mapa** do sítio Web do [UN Biodiversity Lab](https://unbiodiversitylab.org/).
 
 	![Página inicial do sítio Web do UNBL com 'Iniciar mapa' destacado no menu superior](images/register-01.png)
 
-2. Depois de a página carregar, selecione o ícone da conta ![Conta](images/icons/account-icon.png){.inline-icon} no canto superior direito e escolha 'entrar'. Na página carregada, escolha 'inscrever-se'. Introduza o seu e-mail, defina a sua palavra-passe, nome, país, instituição/organização e tipo de organização para se inscrever.
+2. Depois de a página carregar, selecione o ícone da conta ![Conta](images/icons/account-icon.png){.inline-icon} no canto superior direito e escolha **entrar**. Na página carregada, escolha **inscrever-se**. Introduza o seu e-mail, defina a sua palavra-passe, nome, país, instituição/organização e tipo de organização para se inscrever.
 
 	![Aplicação de mapa com o ícone da conta destacado no canto superior direito](images/register-02.png)
 
@@ -40,7 +40,7 @@ Antes de começar a explorar os mapas, registe-se no UN Biodiversity Lab.
 
 	![Formulário de início de sessão com os campos de e-mail e palavra-passe e o botão 'entrar'](images/register-05.png)
 
-5. Pode terminar sessão a qualquer momento clicando no seu ícone de utilizador e selecionando 'Sair'.
+5. Pode terminar sessão a qualquer momento clicando no seu ícone de utilizador e selecionando **Sair**.
 
 	![Aplicação de mapa com o ícone de utilizador destacado no canto superior direito](images/register-06.png)
 	![Menu da conta com 'Sair' destacado abaixo do nome de utilizador](images/register-07.png)

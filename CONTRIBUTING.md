@@ -72,7 +72,12 @@ native speaker reviews them.
 ## Authors
 
 - Write for busy, often non-native English readers: short sentences, one action per
-  numbered step, UI labels exactly as on screen ('CREATE NEW METRIC').
+  numbered step.
+- **UI labels in bold**, exactly as on screen and without quote marks: click
+  **CREATE NEW METRIC**, open the **Sort by** menu. This covers anything the reader
+  clicks, selects or looks for on screen: tabs, buttons, menus and their options, fields,
+  toggles and panel headings. Keep quote marks for text you quote, such as a message the
+  app shows, and use `code` for values to type. Alt text is plain text, so no bold there.
 - Page structure: one `#` title (it must match the title in the site menu), then `##`
   sections. Use `!!! note` / `!!! tip` / `!!! warning` boxes sparingly.
 - **Screenshots** go in `docs/<section>/images/`, named after the page and position:

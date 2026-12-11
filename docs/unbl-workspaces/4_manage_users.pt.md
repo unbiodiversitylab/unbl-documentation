@@ -20,9 +20,9 @@ Para adicionar utilizadores ao seu espaço de trabalho:
 
 1.	Peça ao utilizador desejado que se registe para uma conta no UNBL (veja ['Como me registo ou inicio sessão?'](../unbl-public-platform/1_register.pt.md) para detalhes).
 
-2.	Navegue até à página 'Users' do menu suspenso no lado esquerdo da interface de administração.
+2.	Navegue até à página **Users** do menu suspenso no lado esquerdo da interface de administração.
 
-3.	Introduza o endereço de email do utilizador na barra 'User email' e atribua-lhe uma ou mais funções de utilizador no menu suspenso adjacente. Múltiplos endereços de email podem ser adicionados ao mesmo tempo; no entanto, todos serão atribuídos à mesma função de utilizador selecionada. Clique em 'ADD USERS'. Os nomes são gerados automaticamente a partir do endereço de email do utilizador.
+3.	Introduza o endereço de email do utilizador na barra **User email** e atribua-lhe uma ou mais funções de utilizador no menu suspenso adjacente. Múltiplos endereços de email podem ser adicionados ao mesmo tempo; no entanto, todos serão atribuídos à mesma função de utilizador selecionada. Clique em **ADD USERS**. Os nomes são gerados automaticamente a partir do endereço de email do utilizador.
 
 	!!! note
 		O utilizador já deve estar registado na plataforma UNBL para ser adicionado ao seu espaço de trabalho. Se o endereço de email do utilizador não estiver ligado a uma conta registada no UNBL, receberá uma mensagem de erro.
@@ -35,10 +35,10 @@ Os proprietários e administradores do espaço de trabalho são os únicos utili
 
 Para eliminar ou editar utilizadores existentes:
 
-1.	Navegue até à página 'Users' do menu suspenso no lado esquerdo da interface de administração. Quando entrar na página 'Users', todos os utilizadores dentro do seu espaço de trabalho estarão listados.
+1.	Navegue até à página **Users** do menu suspenso no lado esquerdo da interface de administração. Quando entrar na página **Users**, todos os utilizadores dentro do seu espaço de trabalho estarão listados.
 
 2.	Para alterar a função e permissões de um utilizador no seu espaço de trabalho, clique na seta ao lado da função do utilizador. Aparecerá um menu suspenso. Pode então escolher uma função diferente para atribuir ao utilizador.
 
-3.	Para eliminar o utilizador, clique em 'Remove user' no menu suspenso.
+3.	Para eliminar o utilizador, clique em **Remove user** no menu suspenso.
 
 ![Menu suspenso de funções aberto a partir da seta de um utilizador, com Admin, Editor, Viewer e 'Remove user'](images/manage-users-02.png)

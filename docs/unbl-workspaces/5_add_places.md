@@ -6,39 +6,39 @@ Adding a new place to your workspace provides you with the ability to utilize al
 
 To add a new place:
 
-1.	Navigate to the ‘Places’ page from the dropdown menu on the left-hand side of the admin interface.
+1.	Navigate to the **Places** page from the dropdown menu on the left-hand side of the admin interface.
  
-2.	Click the ‘CREATE NEW PLACE’ button. 
+2.	Click the **CREATE NEW PLACE** button. 
 
 	![Admin 'Places' page with the 'Places' menu and 'CREATE NEW PLACE' button highlighted](images/add-places-01.png)
 	
-3.	In the ‘New place’ page that appears, fill in the following information: 
+3.	In the **New place** page that appears, fill in the following information: 
 
-	a.	*Title*: Insert place name. We recommend keeping these short and clear. Currently, no special characters are allowed. 
+	a.	**Title**: Insert place name. We recommend keeping these short and clear. Currently, no special characters are allowed. 
 	
-	b.	*Place type*: Select the appropriate class from the dropdown menu. This will be helpful for filtering your searches later. You can choose from *Biome or Ecosystem, Community and Indigenous Area, Country, Cross-Boundary Area, Marine, Other Jurisdiction, Protected Area, Species Range,* or *Study Area*.
+	b.	**Place type**: Select the appropriate class from the dropdown menu. This will be helpful for filtering your searches later. You can choose from **Biome or Ecosystem**, **Community and Indigenous Area**, **Country**, **Cross-Boundary Area**, **Marine**, **Other Jurisdiction**, **Protected Area**, **Species Range**, or **Study Area**.
 	
 	!!! note
-		Choosing the *Country* type will prompt you to optionally enter an ISO3/M49 country code for your country. This will allow dynamic metrics and headline indicators that are only available for country-level places to be displayed for your area of interest.
+		Choosing the **Country** type will prompt you to optionally enter an ISO3/M49 country code for your country. This will allow dynamic metrics and headline indicators that are only available for country-level places to be displayed for your area of interest.
 	
-	c.	*Slug*: Insert a unique identifier for the place that contains only lowercase letters, numbers, and hyphens. No spaces can be used. This will uniquely identify your place from all others within the UNBL system. We recommend using the ‘GENERATE A SLUG NAME’ button to help you generate an appropriate slug. 
+	c.	**Slug**: Insert a unique identifier for the place that contains only lowercase letters, numbers, and hyphens. No spaces can be used. This will uniquely identify your place from all others within the UNBL system. We recommend using the **GENERATE A SLUG NAME** button to help you generate an appropriate slug. 
 	
-	d.	*Place shape*: Upload a polygon (or multipolygon) file to define your place  . Supported formats are GeoJSON (.geojson, .geojsonl), Google Earth files (.kml, .kmz), or ESRI Shapefiles (.zip containing .shp, .dbf, .shx, .prj files). If using a GeoJSON, the file size must not be larger than 6MB. The system allows for uploads up to 6MB, but we strongly recommend using files no more than 2MB for optimal rendering and metrics calculations. If using Google Earth files or ESRI Shapefiles, ensure the coordinate reference system is WGS-84, also known as EPSG: 4326.
+	d.	**Place shape**: Upload a polygon (or multipolygon) file to define your place  . Supported formats are GeoJSON (.geojson, .geojsonl), Google Earth files (.kml, .kmz), or ESRI Shapefiles (.zip containing .shp, .dbf, .shx, .prj files). If using a GeoJSON, the file size must not be larger than 6MB. The system allows for uploads up to 6MB, but we strongly recommend using files no more than 2MB for optimal rendering and metrics calculations. If using Google Earth files or ESRI Shapefiles, ensure the coordinate reference system is WGS-84, also known as EPSG: 4326.
 
-	Instead of uploading a file, you can draw the place directly on the map. Select the *Draw on Map* tab, click the edit button, then click on the map to add the corners of your polygon. You can:
+	Instead of uploading a file, you can draw the place directly on the map. Select the **Draw on Map** tab, click the edit button, then click on the map to add the corners of your polygon. You can:
 
 	- draw several polygons, or polygons with holes;
 	- move a corner by dragging it, or add a corner by clicking near an existing one;
 	- delete a polygon, and undo your recent changes;
 	- rename a shape by double-clicking its name, typing the new name and pressing Enter.
 
-	While drawing, you can use the map controls to switch to the satellite base map and to show labels, roads or the 3D globe, which makes it easier to trace coastlines, rivers and other features. You can also use the *Draw on Map* tab on a place's edit page to change the shape of an existing place.
+	While drawing, you can use the map controls to switch to the satellite base map and to show labels, roads or the 3D globe, which makes it easier to trace coastlines, rivers and other features. You can also use the **Draw on Map** tab on a place's edit page to change the shape of an existing place.
 	
-	e.	If all the information entered is valid, the ‘SAVE AND VIEW DETAILS’ button will light up in blue. Click this button to upload your place to UNBL.
+	e.	If all the information entered is valid, the **SAVE AND VIEW DETAILS** button will light up in blue. Click this button to upload your place to UNBL.
 	
 	!['New place' form with Title, Slug, Place type, shape upload and 'SAVE AND VIEW DETAILS'](images/add-places-02.png)
 	
-4.	Once you save your new place, you will be brought to the place’s edit page. For your place to be discoverable and viewable in the map view, you must publish the place by clicking the ‘Published’ toggle button. Unpublished places remain in the admin interface until you are ready to publish them to the UNBL map view.
+4.	Once you save your new place, you will be brought to the place’s edit page. For your place to be discoverable and viewable in the map view, you must publish the place by clicking the **Published** toggle button. Unpublished places remain in the admin interface until you are ready to publish them to the UNBL map view.
 
 	![Place edit page for a national park with the 'Published' toggle highlighted](images/add-places-03.png)
 
@@ -46,17 +46,17 @@ To add a new place:
 
 You can also make edits to existing places and view your place on  a basemap to visually inspect that the file is correctly oriented in the map view. To do this:
 
-1.	Navigate to the ‘Places’ page from the dropdown menu on the left-hand side of the admin interface. 
+1.	Navigate to the **Places** page from the dropdown menu on the left-hand side of the admin interface. 
 
 2.	Select the place you are interested in from the place list by clicking on the ![Edit (pencil)](images/icons/edit.png){.inline-icon} icon on the left-most side of the place entry.
 
 	![Admin 'Places' list with the edit pencil icon of a place entry highlighted](images/add-places-04.png)
 	
-3.	Click on the ‘VIEW AND UPLOAD SHAPE’ button near the top-right corner of the basemap window to see some basic geospatial information about your place – including bounding box (extent) coordinates, area of the place in hectares, and the origin point coordinates - and upload any new versions of the place you may have in the future. 
+3.	Click on the **VIEW AND UPLOAD SHAPE** button near the top-right corner of the basemap window to see some basic geospatial information about your place – including bounding box (extent) coordinates, area of the place in hectares, and the origin point coordinates - and upload any new versions of the place you may have in the future. 
 
 	![Place edit page with the 'VIEW AND UPLOAD SHAPE' button above the map highlighted](images/add-places-05.png)
 	
-4.	Use the ‘Choose File’ button to upload new files for your updated place. Click on ‘UPDATE SHAPE’ to save your changes. You can also download your current version of this place to your local computer as a GeoJSON by clicking on the ‘Download GeoJSON’ button (below the map view).
+4.	Use the **Choose File** button to upload new files for your updated place. Click on **UPDATE SHAPE** to save your changes. You can also download your current version of this place to your local computer as a GeoJSON by clicking on the **Download GeoJSON** button (below the map view).
 
 	![Shape panel with 'Download GeoJSON', 'Choose File' and 'UPDATE SHAPE' highlighted beside area details](images/add-places-06.png)
 
@@ -64,22 +64,22 @@ You can also make edits to existing places and view your place on  a basemap to 
 
 UNBL's standard dynamic metrics become automatically available for your place as soon as you upload it onto UNBL. To display dynamic metrics for places within your UNBL workspace:
 
-1.	a) Click on the 'VIEW ON MAP' button at the bottom of the place edit page. 
+1.	a) Click on the **VIEW ON MAP** button at the bottom of the place edit page. 
 
 	![Bottom of the place edit page, below Place Metrics, with 'VIEW ON MAP' highlighted](images/add-places-07.png)
 	
 	**OR**
 	
-	b) Navigate to the UNBL map view by clicking on your workspace name in the workspace admin interface in the top-left corner, and then click on ‘Map View’. 
+	b) Navigate to the UNBL map view by clicking on your workspace name in the workspace admin interface in the top-left corner, and then click on **Map View**. 
 
 	![Workspace name menu opened in the admin interface, with an arrow pointing to 'Map View'](images/add-places-08.png)
 	
-	In the ‘PLACES’ tab, search for and select a place uploaded to your UNBL workspace.    
+	In the **PLACES** tab, search for and select a place uploaded to your UNBL workspace.    
 
 	!!! note
-		Places are filtered by *Country* type by default upon opening the UNBL map view.  If your place is of a different category, such as a Protected Area or Cross-Boundary Area and not *Country* type, then you need to click on the ‘CLEAR’ button to clear all filters, or expand the ‘FILTERS’ dropdown menu and uncheck the country box and select your filter of interest to find your place.
+		Places are filtered by *Country* type by default upon opening the UNBL map view.  If your place is of a different category, such as a Protected Area or Cross-Boundary Area and not *Country* type, then you need to click on the **CLEAR** button to clear all filters, or expand the **FILTERS** dropdown menu and uncheck the country box and select your filter of interest to find your place.
 
-2.	Upon selecting a place, dynamic metrics will automatically be displayed for it in the left panel. Choose between a list of the ten standard dynamic metrics, marine metric, or two headline indicators by clicking on either the ‘Metrics’, 'Marine metrics', or ‘Headline indicators’ button. 
+2.	Upon selecting a place, dynamic metrics will automatically be displayed for it in the left panel. Choose between a list of the ten standard dynamic metrics, marine metric, or two headline indicators by clicking on either the **Metrics**, **Marine metrics**, or **Headline indicators** button. 
 
 	!!! note
 		Headline indicator metrics and the Protected Area metric are only available for *Country* type places with a specified ISO3/M49 country code. Places that are not *Country* types will therefore not have an option to choose headline indicators. 

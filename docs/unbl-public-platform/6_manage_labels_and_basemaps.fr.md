@@ -19,9 +19,9 @@ translation_status: machine
   </div>
 </details>
 
-Plusieurs options vous permettent de personnaliser la carte de base. Elles sont disponibles sous le bouton « COMMANDES DE LA CARTE » en bas à droite et comprennent :
+Plusieurs options vous permettent de personnaliser la carte de base. Elles sont disponibles sous le bouton **COMMANDES DE LA CARTE** en bas à droite et comprennent :
 
-1. *Globe 3D :* activez *Globe 3D*, en haut du menu « COMMANDES DE LA CARTE », pour afficher la carte sous forme de globe en trois dimensions au lieu d'une carte plane. Désactivez-le pour revenir à la carte plane. Votre choix est conservé dans le lien de la carte : les personnes avec qui vous partagez le lien voient donc la même vue.
+1. *Globe 3D :* activez **Globe 3D**, en haut du menu **COMMANDES DE LA CARTE**, pour afficher la carte sous forme de globe en trois dimensions au lieu d'une carte plane. Désactivez-le pour revenir à la carte plane. Votre choix est conservé dans le lien de la carte : les personnes avec qui vous partagez le lien voient donc la même vue.
 
 2. *Arrière-plan de la carte :* vous pouvez choisir un arrière-plan en niveaux de gris, sombre ou satellite pour la carte. Cliquez sur l'arrière-plan de votre choix pour l'activer. Les ensembles de données aux couleurs claires s'affichent généralement mieux sur des arrière-plans plus sombres, car le contraste est plus élevé.
 

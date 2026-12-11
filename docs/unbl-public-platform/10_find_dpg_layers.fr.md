@@ -21,15 +21,15 @@ Le UN Biodiversity Lab est certifié comme plateforme Digital Public Good (DPG) 
   </div>
 </details>
 
-1. Cliquez sur l'onglet DONNÉES.
+1. Cliquez sur l'onglet **DONNÉES**.
 
-2. Cliquez sur « FILTRES » ![Filtres](images/icons/filter-icon.png){.inline-icon} pour développer les filtres.
+2. Cliquez sur **FILTRES** ![Filtres](images/icons/filter-icon.png){.inline-icon} pour développer les filtres.
 
-3. Dans les filtres, cliquez pour développer le menu déroulant « Étiquettes du jeu de données ». Sélectionnez ensuite « DPG Open Data ».
+3. Dans les filtres, cliquez pour développer le menu déroulant **Étiquettes du jeu de données**. Sélectionnez ensuite **DPG Open Data**.
 
 	![Liste des étiquettes ouverte, avec la flèche du menu déroulant et l'étiquette « DPG Open Data » mises en évidence](images/find-dpg-layers-01.png)
 
-4. Pour affiner la liste, vous pouvez aussi sélectionner une catégorie de jeu de données, par exemple « Agriculture ». Réduisez la liste « FILTRES » et affichez la liste des données ouvertes DPG sur UNBL. Pour supprimer tous les filtres, cliquez sur « RÉINITIALISER » à côté de « FILTRES ».
+4. Pour affiner la liste, vous pouvez aussi sélectionner une catégorie de jeu de données, par exemple **Agriculture**. Réduisez la liste **FILTRES** et affichez la liste des données ouvertes DPG sur UNBL. Pour supprimer tous les filtres, cliquez sur **RÉINITIALISER** à côté de **FILTRES**.
 
 5. Cliquez sur le bouton à bascule à droite du nom de l'ensemble de données pour charger l'ensemble de données qui vous intéresse sur la carte.
 

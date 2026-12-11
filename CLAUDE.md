@@ -78,6 +78,9 @@ Write each language in one consistent variant, matching the existing pages:
 ## Markdown conventions
 
 - Headings: one `#` H1 per page, which matches the nav title. Don't skip levels.
+- UI labels in **bold**, exactly as on screen, without quote marks (**DATASETS** tab,
+  **Sort by** menu), in every language. Quotes only for quoted text such as app
+  messages; alt text stays plain. See CONTRIBUTING.md.
 - Admonitions: `!!! note`, `!!! tip`, `!!! warning`, `!!! important`, with a space after
   `!!!` and a 4-space indented body.
 - Figures with captions (ELSA style):

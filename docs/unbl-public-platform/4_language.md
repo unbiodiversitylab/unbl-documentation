@@ -16,7 +16,7 @@ The UN Biodiversity Lab is currently available in **English**, **French**, **Spa
   </div>
 </details>
 
-To change the language, click on the account icon ![Account](images/icons/account-icon.png){.inline-icon} in the top right corner of the map, then click on 'Language' and select the language you prefer from the list. You can change your language on either the UN Biodiversity Lab website or map app.
+To change the language, click on the account icon ![Account](images/icons/account-icon.png){.inline-icon} in the top right corner of the map, then click on **Language** and select the language you prefer from the list. You can change your language on either the UN Biodiversity Lab website or map app.
 
 ![Account menu open on the map, showing Sign in, Cookie options and Language, with Language highlighted](images/language-01.png)
 

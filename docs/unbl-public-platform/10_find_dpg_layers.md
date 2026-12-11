@@ -16,15 +16,15 @@ The UN Biodiversity Lab is certified as a Digital Public Good (DPG) platform by 
   </div>
 </details>
 
-1.	Click on the 'DATASETS' tab.
+1.	Click on the **DATASETS** tab.
 
-2.	Click on 'FILTERS' ![Filters](images/icons/filter-icon.png){.inline-icon} to expand the filters.
+2.	Click on **FILTERS** ![Filters](images/icons/filter-icon.png){.inline-icon} to expand the filters.
 
-3.	In filters, click to expand the dataset tags. Then, select “DPG Open Data”.
+3.	In filters, click to expand the dataset tags. Then, select **DPG Open Data**.
 
 	![Dataset tags list open, with the dropdown arrow and the DPG Open Data tag highlighted](images/find-dpg-layers-01.png)
 	
-4.	To narrow the list, you can also select a dataset category, such as 'Agriculture'. Collapse the 'FILTERS' list and view the list of DPG Open Data on UNBL. To remove all filters, click 'CLEAR' next to 'FILTERS'.
+4.	To narrow the list, you can also select a dataset category, such as **Agriculture**. Collapse the **FILTERS** list and view the list of DPG Open Data on UNBL. To remove all filters, click **CLEAR** next to **FILTERS**.
 
 5.	Click the toggle button to the right of the dataset name to load dataset of interest to the map. 
 

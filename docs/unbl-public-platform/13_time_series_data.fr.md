@@ -23,7 +23,7 @@ Le UN Biodiversity Lab vous donne accès à des ensembles de données qui montre
 
 Pour visualiser les ensembles de données chronologiques :
 
-1. Dans l'onglet « DONNÉES », ouvrez « FILTRES » ![Filtres](images/icons/filter-icon.png){.inline-icon} et sélectionnez l'étiquette « Time series » sous « Étiquettes du jeu de données » pour afficher les ensembles de données disponibles sous forme de séries chronologiques.
+1. Dans l'onglet **DONNÉES**, ouvrez **FILTRES** ![Filtres](images/icons/filter-icon.png){.inline-icon} et sélectionnez l'étiquette **Time series** sous **Étiquettes du jeu de données** pour afficher les ensembles de données disponibles sous forme de séries chronologiques.
 
     ![Filtres ouverts dans l'onglet DONNÉES, avec l'étiquette Time series sélectionnée sous Étiquettes du jeu de données](images/time-series-data-01.png){style="width:380px !important"}
 

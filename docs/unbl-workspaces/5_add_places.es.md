@@ -10,39 +10,39 @@ Agregar un nuevo lugar a su espacio de trabajo le proporciona la capacidad de ut
 
 Para agregar un nuevo lugar:
 
-1.	Navegue a la página 'Lugares' desde el menú desplegable en el lado izquierdo de la interfaz de administración.
+1.	Navegue a la página **Lugares** desde el menú desplegable en el lado izquierdo de la interfaz de administración.
 
-2.	Haga clic en el botón 'CREAR NUEVO LUGAR'.
+2.	Haga clic en el botón **CREAR NUEVO LUGAR**.
 
 	![Página 'Lugares' de la interfaz de administración con el menú 'Lugares' y el botón 'CREAR NUEVO LUGAR' resaltados](images/add-places-01.png)
 
-3.	En la página 'Nuevo lugar' que aparece, complete la siguiente información:
+3.	En la página **Nuevo lugar** que aparece, complete la siguiente información:
 
-	a.	*Título*: Inserte el nombre del lugar. Recomendamos mantenerlos cortos y claros. Actualmente, no se permiten caracteres especiales.
+	a.	**Título**: Inserte el nombre del lugar. Recomendamos mantenerlos cortos y claros. Actualmente, no se permiten caracteres especiales.
 
-	b.	*Tipo de lugar*: Seleccione la clase apropiada del menú desplegable. Esto será útil para filtrar sus búsquedas más tarde. Puede elegir entre *Biome or Ecosystem, Community and Indigenous Area, Country, Cross-Boundary Area, Marine, Other Jurisdiction, Protected Area, Species Range* o *Study Area*.
+	b.	**Tipo de lugar**: Seleccione la clase apropiada del menú desplegable. Esto será útil para filtrar sus búsquedas más tarde. Puede elegir entre **Biome or Ecosystem**, **Community and Indigenous Area**, **Country**, **Cross-Boundary Area**, **Marine**, **Other Jurisdiction**, **Protected Area**, **Species Range** o **Study Area**.
 
 	!!! note
-		Al elegir el tipo *Country*, se le pedirá que introduzca, de forma opcional, un código de país ISO3/M49 para su país. Esto permitirá mostrar para su área de interés las métricas dinámicas y los indicadores principales que solo están disponibles para lugares a nivel de país.
+		Al elegir el tipo **Country**, se le pedirá que introduzca, de forma opcional, un código de país ISO3/M49 para su país. Esto permitirá mostrar para su área de interés las métricas dinámicas y los indicadores principales que solo están disponibles para lugares a nivel de país.
 
-	c.	*Slug*: Inserte un identificador único para el lugar que contenga solo letras minúsculas, números y guiones. No se pueden usar espacios. Esto identificará de manera única su lugar de todos los demás dentro del sistema UNBL. Recomendamos usar el botón 'GENERA UN NOMBRE DEL SLUG' para ayudarle a generar un slug apropiado.
+	c.	**Slug**: Inserte un identificador único para el lugar que contenga solo letras minúsculas, números y guiones. No se pueden usar espacios. Esto identificará de manera única su lugar de todos los demás dentro del sistema UNBL. Recomendamos usar el botón **GENERA UN NOMBRE DEL SLUG** para ayudarle a generar un slug apropiado.
 
-	d.	*Archivo de forma*: Cargue un archivo de polígono (o multipolígono) para definir su lugar. Los formatos soportados son GeoJSON (.geojson, .geojsonl), archivos de Google Earth (.kml, .kmz) o Shapefiles de ESRI (.zip que contenga archivos .shp, .dbf, .shx, .prj). Si usa un GeoJSON, el tamaño del archivo no debe ser mayor de 6MB. El sistema permite cargas de hasta 6MB, pero recomendamos encarecidamente usar archivos de no más de 2MB para un renderizado óptimo y cálculos de métricas. Si usa archivos de Google Earth o Shapefiles de ESRI, asegúrese de que el sistema de referencia de coordenadas sea WGS-84, también conocido como EPSG: 4326.
+	d.	**Archivo de forma**: Cargue un archivo de polígono (o multipolígono) para definir su lugar. Los formatos soportados son GeoJSON (.geojson, .geojsonl), archivos de Google Earth (.kml, .kmz) o Shapefiles de ESRI (.zip que contenga archivos .shp, .dbf, .shx, .prj). Si usa un GeoJSON, el tamaño del archivo no debe ser mayor de 6MB. El sistema permite cargas de hasta 6MB, pero recomendamos encarecidamente usar archivos de no más de 2MB para un renderizado óptimo y cálculos de métricas. Si usa archivos de Google Earth o Shapefiles de ESRI, asegúrese de que el sistema de referencia de coordenadas sea WGS-84, también conocido como EPSG: 4326.
 
-	En lugar de cargar un archivo, puede dibujar el lugar directamente en el mapa. Seleccione la pestaña *Dibujar en el mapa* (*Draw on Map*), haga clic en el botón de edición y, a continuación, haga clic en el mapa para agregar los vértices de su polígono. Puede:
+	En lugar de cargar un archivo, puede dibujar el lugar directamente en el mapa. Seleccione la pestaña **Dibujar en el mapa** (*Draw on Map*), haga clic en el botón de edición y, a continuación, haga clic en el mapa para agregar los vértices de su polígono. Puede:
 
 	- dibujar varios polígonos, o polígonos con huecos;
 	- mover un vértice arrastrándolo, o agregar un vértice haciendo clic cerca de uno existente;
 	- eliminar un polígono y deshacer sus cambios recientes;
 	- cambiar el nombre de una forma haciendo doble clic en su nombre, escribiendo el nuevo nombre y presionando Intro.
 
-	Mientras dibuja, puede usar los controles del mapa para cambiar al mapa base satelital y mostrar etiquetas, carreteras o el globo 3D, lo que facilita trazar costas, ríos y otros elementos. También puede usar la pestaña *Dibujar en el mapa* en la página de edición de un lugar para cambiar la forma de un lugar existente.
+	Mientras dibuja, puede usar los controles del mapa para cambiar al mapa base satelital y mostrar etiquetas, carreteras o el globo 3D, lo que facilita trazar costas, ríos y otros elementos. También puede usar la pestaña **Dibujar en el mapa** en la página de edición de un lugar para cambiar la forma de un lugar existente.
 
-	e.	Si toda la información ingresada es válida, el botón 'GUARDAR Y VER DETALLES' se iluminará en azul. Haga clic en este botón para cargar su lugar a UNBL.
+	e.	Si toda la información ingresada es válida, el botón **GUARDAR Y VER DETALLES** se iluminará en azul. Haga clic en este botón para cargar su lugar a UNBL.
 
 	![Formulario 'Nuevo lugar' con Título, Slug, Tipo de lugar, carga del archivo de forma y 'GUARDAR Y VER DETALLES'](images/add-places-02.png)
 
-4.	Una vez que guarde su nuevo lugar, será llevado a la página de edición del lugar. Para que su lugar sea descubrible y visible en la vista del mapa, debe publicar el lugar haciendo clic en el botón de activación 'Publicado'. Los lugares no publicados permanecen en la interfaz de administración hasta que esté listo para publicarlos en la vista del mapa UNBL.
+4.	Una vez que guarde su nuevo lugar, será llevado a la página de edición del lugar. Para que su lugar sea descubrible y visible en la vista del mapa, debe publicar el lugar haciendo clic en el botón de activación **Publicado**. Los lugares no publicados permanecen en la interfaz de administración hasta que esté listo para publicarlos en la vista del mapa UNBL.
 
 	![Página de edición de un parque nacional con el botón de activación 'Publicado' resaltado](images/add-places-03.png)
 
@@ -50,17 +50,17 @@ Para agregar un nuevo lugar:
 
 También puede hacer ediciones a lugares existentes y ver su lugar en un mapa base para inspeccionar visualmente que el archivo está correctamente orientado en la vista del mapa. Para hacer esto:
 
-1.	Navegue a la página 'Lugares' desde el menú desplegable en el lado izquierdo de la interfaz de administración.
+1.	Navegue a la página **Lugares** desde el menú desplegable en el lado izquierdo de la interfaz de administración.
 
 2.	Seleccione el lugar que le interesa de la lista de lugares haciendo clic en el icono ![Editar (lápiz)](images/icons/edit.png){.inline-icon} en el lado más a la izquierda de la entrada del lugar.
 
 	![Lista de 'Lugares' de la interfaz de administración con el icono de lápiz para editar un lugar resaltado](images/add-places-04.png)
 
-3.	Haga clic en el botón 'VER Y CARGAR FORMA' cerca de la esquina superior derecha de la ventana del mapa base para ver información geoespacial básica sobre su lugar – incluyendo coordenadas del cuadro delimitador (extensión), área del lugar en hectáreas y las coordenadas del punto de origen – y cargar cualquier nueva versión del lugar que pueda tener en el futuro.
+3.	Haga clic en el botón **VER Y CARGAR FORMA** cerca de la esquina superior derecha de la ventana del mapa base para ver información geoespacial básica sobre su lugar – incluyendo coordenadas del cuadro delimitador (extensión), área del lugar en hectáreas y las coordenadas del punto de origen – y cargar cualquier nueva versión del lugar que pueda tener en el futuro.
 
 	![Página de edición del lugar con el botón 'VER Y CARGAR FORMA' sobre el mapa resaltado](images/add-places-05.png)
 
-4.	Use el botón 'Elegir archivo' para cargar nuevos archivos para su lugar actualizado. Haga clic en 'ACTUALIZAR FORMA' para guardar sus cambios. También puede descargar su versión actual de este lugar a su computadora local como un GeoJSON haciendo clic en el botón 'Download GeoJSON' (debajo de la vista del mapa).
+4.	Use el botón **Elegir archivo** para cargar nuevos archivos para su lugar actualizado. Haga clic en **ACTUALIZAR FORMA** para guardar sus cambios. También puede descargar su versión actual de este lugar a su computadora local como un GeoJSON haciendo clic en el botón **Download GeoJSON** (debajo de la vista del mapa).
 
 	![Panel de forma con 'Download GeoJSON', 'Elegir archivo' y 'ACTUALIZAR FORMA' resaltados junto a los datos de área](images/add-places-06.png)
 
@@ -68,22 +68,22 @@ También puede hacer ediciones a lugares existentes y ver su lugar en un mapa ba
 
 Las métricas dinámicas estándar de UNBL se vuelven automáticamente disponibles para su lugar tan pronto como lo carga en UNBL. Para mostrar métricas dinámicas para lugares dentro de su espacio de trabajo UNBL:
 
-1.	a) Haga clic en el botón 'VER EN EL MAPA' en la parte inferior de la página de edición del lugar.
+1.	a) Haga clic en el botón **VER EN EL MAPA** en la parte inferior de la página de edición del lugar.
 
 	![Parte inferior de la página de edición del lugar, debajo de las métricas del lugar, con 'VER EN EL MAPA' resaltado](images/add-places-07.png)
 
 	**O**
 
-	b) Navegue a la vista del mapa UNBL haciendo clic en el nombre de su espacio de trabajo en la interfaz de administración del espacio de trabajo en la esquina superior izquierda, y luego haga clic en 'Map View'.
+	b) Navegue a la vista del mapa UNBL haciendo clic en el nombre de su espacio de trabajo en la interfaz de administración del espacio de trabajo en la esquina superior izquierda, y luego haga clic en **Map View**.
 
 	![Menú del nombre del espacio de trabajo abierto en la interfaz de administración, con una flecha hacia 'Vista del mapa'](images/add-places-08.png)
 
-	En la pestaña 'LUGARES', busque y seleccione un lugar cargado en su espacio de trabajo UNBL.
+	En la pestaña **LUGARES**, busque y seleccione un lugar cargado en su espacio de trabajo UNBL.
 
 	!!! note
-		Los lugares se filtran por tipo *País* por defecto al abrir la vista del mapa UNBL. Si su lugar es de una categoría diferente, como Protected Area o Área transfronteriza y no de tipo *País*, entonces necesita hacer clic en el botón 'BORRAR' para quitar todos los filtros, o expandir el menú desplegable 'FILTERS' y desmarcar la casilla de país y seleccionar su filtro de interés para encontrar su lugar.
+		Los lugares se filtran por tipo *País* por defecto al abrir la vista del mapa UNBL. Si su lugar es de una categoría diferente, como Protected Area o Área transfronteriza y no de tipo *País*, entonces necesita hacer clic en el botón **BORRAR** para quitar todos los filtros, o expandir el menú desplegable **FILTERS** y desmarcar la casilla de país y seleccionar su filtro de interés para encontrar su lugar.
 
-2.	Al seleccionar un lugar, las métricas dinámicas se mostrarán automáticamente en el panel izquierdo. Elija entre una lista de las diez métricas dinámicas estándar, la métrica marina o dos indicadores principales haciendo clic en el botón 'Metrics' (Métricas), 'Marine metrics' (Métricas marinas) o 'Headline indicators' (Indicadores principales).
+2.	Al seleccionar un lugar, las métricas dinámicas se mostrarán automáticamente en el panel izquierdo. Elija entre una lista de las diez métricas dinámicas estándar, la métrica marina o dos indicadores principales haciendo clic en el botón **Metrics** (Métricas), **Marine metrics** (Métricas marinas) o **Headline indicators** (Indicadores principales).
 
 	!!! note
 		Las métricas de indicadores principales y la métrica de Protected Area solo están disponibles para lugares de tipo *País* con un código de país ISO3/M49 especificado. Por lo tanto, los lugares que no son de tipo *País* no tendrán la opción de elegir indicadores principales.

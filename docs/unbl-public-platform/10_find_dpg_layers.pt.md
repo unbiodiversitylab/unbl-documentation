@@ -21,15 +21,15 @@ O UN Biodiversity Lab é certificado como uma plataforma de Bem Público Digital
   </div>
 </details>
 
-1.	Clique no separador 'CONJUNTOS DE DADOS'.
+1.	Clique no separador **CONJUNTOS DE DADOS**.
 
-2.	Clique em 'FILTROS' ![Filtros](images/icons/filter-icon.png){.inline-icon} para expandir os filtros.
+2.	Clique em **FILTROS** ![Filtros](images/icons/filter-icon.png){.inline-icon} para expandir os filtros.
 
-3.	Nos filtros, clique para expandir as etiquetas de conjuntos de dados. Em seguida, selecione "DPG Open Data".
+3.	Nos filtros, clique para expandir as etiquetas de conjuntos de dados. Em seguida, selecione **DPG Open Data**.
 
 	![Lista de etiquetas aberta, com a seta do menu pendente e a etiqueta 'DPG Open Data' destacadas](images/find-dpg-layers-01.png)
 
-4.	Para restringir a lista, também pode selecionar uma categoria do conjunto de dados, como 'Agricultura'. Recolha a lista de 'FILTROS' e visualize a lista de Dados Abertos DPG no UNBL. Para remover todos os filtros, clique em 'LIMPAR' junto a 'FILTROS'.
+4.	Para restringir a lista, também pode selecionar uma categoria do conjunto de dados, como **Agricultura**. Recolha a lista de **FILTROS** e visualize a lista de Dados Abertos DPG no UNBL. Para remover todos os filtros, clique em **LIMPAR** junto a **FILTROS**.
 
 5.	Clique no botão de alternância à direita do nome do conjunto de dados para carregar o conjunto de dados de interesse no mapa.
 

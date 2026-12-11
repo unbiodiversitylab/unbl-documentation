@@ -11,12 +11,12 @@ Se é um utilizador registado a quem foi concedido acesso a um ou múltiplos esp
 
 1.	Inicie sessão na sua conta e lance a aplicação de dados UNBL.
 
-2.	Clique no botão 'WORKSPACES' no canto superior esquerdo. Isto mostrará os espaços de trabalho aos quais pertence.
+2.	Clique no botão **WORKSPACES** no canto superior esquerdo. Isto mostrará os espaços de trabalho aos quais pertence.
 
 3.	Pode ver os recursos (lugares e conjuntos de dados) de cada espaço de trabalho independentemente, ou ao mesmo tempo se for membro de mais de um espaço de trabalho. Prima o botão de alternância para os espaços de trabalho que deseja incluir na sua vista do mapa.
 
 	!!! note
-		Pode alternar/desalternar todos os espaços de trabalho de uma vez usando o botão de alternância 'Map View' no topo.
+		Pode alternar/desalternar todos os espaços de trabalho de uma vez usando o botão de alternância **Map View** no topo.
 
 4.	Desalterne os espaços de trabalho que não deseja ver. Também pode desalternar o espaço de trabalho *UNBL* no topo da lista, o que lhe permitirá ver apenas os recursos exclusivos do(s) seu(s) espaço(s) de trabalho seguro(s) UNBL e filtrar todos os recursos na plataforma pública UNBL. Por favor note que desalternar o espaço de trabalho *UNBL* removerá o acesso a todas as camadas globais públicas e métricas dinâmicas padrão para todas as áreas, incluindo áreas no seu espaço de trabalho seguro.
 
@@ -24,21 +24,21 @@ Se é um utilizador registado a quem foi concedido acesso a um ou múltiplos esp
 
 ## Como visualizo lugares no meu espaço de trabalho UNBL?
 
-Uma vez selecionado(s) o(s) seu(s) espaço(s) de trabalho preferido(s), pode usar o separador 'PLACES' para pesquisar e selecionar um lugar, bem como para ver as suas métricas dinâmicas associadas. Os lugares também são conhecidos como *áreas de interesse* ou *localizações*. Apenas os lugares adicionados nos seus espaços de trabalho alternados estarão disponíveis. Se tiver o seu espaço de trabalho assim como o espaço de trabalho UNBL selecionados, então todos os lugares na plataforma pública estarão disponíveis juntamente com os lugares personalizados que adicionou ao seu próprio espaço de trabalho.
+Uma vez selecionado(s) o(s) seu(s) espaço(s) de trabalho preferido(s), pode usar o separador **PLACES** para pesquisar e selecionar um lugar, bem como para ver as suas métricas dinâmicas associadas. Os lugares também são conhecidos como *áreas de interesse* ou *localizações*. Apenas os lugares adicionados nos seus espaços de trabalho alternados estarão disponíveis. Se tiver o seu espaço de trabalho assim como o espaço de trabalho UNBL selecionados, então todos os lugares na plataforma pública estarão disponíveis juntamente com os lugares personalizados que adicionou ao seu próprio espaço de trabalho.
 
 !!! note
 	Primeiro precisa de adicionar lugares ao seu espaço de trabalho seguro para poder vê-los no UNBL. Veja ['Como adiciono lugares?'](5_add_places.pt.md#como-adiciono-lugares)
 
 Para pesquisar um lugar, pode:
 
-1.	Clicar no separador 'PLACES', escrever o nome do país ou jurisdição que deseja ver na caixa de pesquisa, e selecionar o resultado desejado na lista de resultados de pesquisa.
+1.	Clicar no separador **PLACES**, escrever o nome do país ou jurisdição que deseja ver na caixa de pesquisa, e selecionar o resultado desejado na lista de resultados de pesquisa.
 
 	**OU**
 
-2.	Clicar no separador 'PLACES', clicar para expandir a caixa de filtros, e selecionar o seu filtro de interesse. Pode então selecionar o lugar desejado da lista de resultados de pesquisa.
+2.	Clicar no separador **PLACES**, clicar para expandir a caixa de filtros, e selecionar o seu filtro de interesse. Pode então selecionar o lugar desejado da lista de resultados de pesquisa.
 
 !!! note
-	Os lugares são filtrados por tipo *Country* por defeito ao abrir a vista do mapa UNBL. Se o seu lugar for de uma categoria diferente, como *Protected Area* ou *Cross-Boundary Area* e não tipo *Country*, então precisa de clicar no botão 'CLEAR' para limpar todos os filtros, ou expandir o menu suspenso 'FILTERS' e desmarcar a caixa de país e selecionar o seu filtro de interesse para encontrar o seu lugar.
+	Os lugares são filtrados por tipo *Country* por defeito ao abrir a vista do mapa UNBL. Se o seu lugar for de uma categoria diferente, como *Protected Area* ou *Cross-Boundary Area* e não tipo *Country*, então precisa de clicar no botão **CLEAR** para limpar todos os filtros, ou expandir o menu suspenso **FILTERS** e desmarcar a caixa de país e selecionar o seu filtro de interesse para encontrar o seu lugar.
 
 ![Separador 'PLACES' com a caixa de pesquisa e os 'FILTERS' por tipo de lugar destacados, Country marcado](images/viewing-02.png)
 
@@ -48,15 +48,15 @@ Pode recortar conjuntos de dados selecionados da plataforma pública UNBL para u
 
 Para recortar um conjunto de dados para a sua área de interesse e descarregar:
 
-1.	Clique no separador 'PLACES' e selecione o seu lugar de interesse.
+1.	Clique no separador **PLACES** e selecione o seu lugar de interesse.
 
-2.	Clique no ícone ![Mais opções (três pontos)](images/icons/ellipsis.png){.inline-icon} à direita do nome do lugar e clique em 'Clip and Export Layers'.
+2.	Clique no ícone ![Mais opções (três pontos)](images/icons/ellipsis.png){.inline-icon} à direita do nome do lugar e clique em **Clip and Export Layers**.
 
 	![Painel do lugar Colômbia com o menu de reticências aberto e a opção 'Clip and Export Layers'](images/viewing-03.png)
 
 3.	Escreva o nome ou selecione o conjunto de dados que deseja descarregar. Se os dados contêm camadas cobrindo múltiplos anos/categorias, selecione o ano/categoria que deseja descarregar. Tem a opção de descarregar camadas recortadas em formato raster GeoTIFF ou formato de ficheiro de imagem PNG.
 
-4.	Clique em 'DOWNLOAD'.
+4.	Clique em **DOWNLOAD**.
 
 	a.	A camada selecionada será recortada para a caixa delimitadora da área de interesse.
 
@@ -77,7 +77,7 @@ O seu espaço de trabalho UNBL oferece-lhe a capacidade de visualizar quaisquer 
 
 Para pesquisar conjuntos de dados disponíveis:
 
-1.	Clique no separador 'DATASETS'. As camadas de dados dos espaços de trabalho que selecionou preencherão este separador automaticamente.
+1.	Clique no separador **DATASETS**. As camadas de dados dos espaços de trabalho que selecionou preencherão este separador automaticamente.
 
 2.	Para pesquisar um conjunto de dados, pode:
 
@@ -85,11 +85,11 @@ Para pesquisar conjuntos de dados disponíveis:
 
 	**OU**
 
-	b.	Clicar em 'FILTERS' ![Filtros](images/icons/filter.png){.inline-icon} para expandir a caixa de filtros e selecionar o seu filtro de interesse. Pode então selecionar o resultado desejado na lista de resultados de pesquisa.
+	b.	Clicar em **FILTERS** ![Filtros](images/icons/filter.png){.inline-icon} para expandir a caixa de filtros e selecionar o seu filtro de interesse. Pode então selecionar o resultado desejado na lista de resultados de pesquisa.
 
 	**OU**
 
-	c.	Clicar para expandir o menu suspenso 'Dataset tags' e selecionar a sua etiqueta de interesse. Pode então selecionar o resultado desejado na lista de resultados de pesquisa.
+	c.	Clicar para expandir o menu suspenso **Dataset tags** e selecionar a sua etiqueta de interesse. Pode então selecionar o resultado desejado na lista de resultados de pesquisa.
 
 3.	Clique no botão de alternância à direita do nome do conjunto de dados para carregar este conjunto de dados na vista do mapa.
 

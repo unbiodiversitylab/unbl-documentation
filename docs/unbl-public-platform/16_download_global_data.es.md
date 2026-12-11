@@ -23,7 +23,7 @@ translation_status: machine
 
 2. Haga clic en el icono de información ![Información](images/icons/info-icon.png){.inline-icon} en la leyenda del conjunto de datos en el mapa. La información del conjunto de datos se abre en la leyenda.
 
-3. Desplácese hasta «MÁS INFORMACIÓN» y haga clic en el enlace «Descargar los datos» para descargar los datos de su fuente original (si no se proporciona ningún enlace, es probable que los datos no estén disponibles públicamente para su descarga o que los proveedores de datos hayan retirado los permisos para incluir el enlace de descarga en los metadatos del conjunto de datos en UN Biodiversity Lab).
+3. Desplácese hasta **MÁS INFORMACIÓN** y haga clic en el enlace **Descargar los datos** para descargar los datos de su fuente original (si no se proporciona ningún enlace, es probable que los datos no estén disponibles públicamente para su descarga o que los proveedores de datos hayan retirado los permisos para incluir el enlace de descarga en los metadatos del conjunto de datos en UN Biodiversity Lab).
 
 4. Si tiene algún problema para acceder a los datos, póngase en contacto con <support@unbiodiversitylab.org> para obtener más ayuda.
 

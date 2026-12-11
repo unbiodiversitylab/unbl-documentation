@@ -22,15 +22,15 @@ Registered users on UN Biodiversity Lab are able to:
 
 To do this:
 
-1.	Click on the 'PLACES' tab and select your places of interest.
+1.	Click on the **PLACES** tab and select your places of interest.
 
-2.	Click on the ![More options (three dots)](images/icons/ellipsis-icon.png){.inline-icon} icon to the right of the country’s name and click on 'Download GeoJSON' to download the boundary file for your area of interest, or click on 'Clip and Export Layers' if you want to clip and download a specific dataset. If picking the latter option, follow the additional steps 3 - 6 outlined below.
+2.	Click on the ![More options (three dots)](images/icons/ellipsis-icon.png){.inline-icon} icon to the right of the country’s name and click on **Download GeoJSON** to download the boundary file for your area of interest, or click on **Clip and Export Layers** if you want to clip and download a specific dataset. If picking the latter option, follow the additional steps 3 - 6 outlined below.
 
 	![Colombia's place page with the three-dots menu open and highlighted, showing 'Clip and Export Layers' and 'Download GeoJSON'](images/clip-export-01.png)
 
-3.  Type the name of the dataset you want to download, or select it from the 'Select layer for download' list. If the dataset contains several layers, for example one for each year, select the one you want to download from the second list, 'Select child layer of' followed by the dataset's name. Some datasets can't be downloaded because of provider or licence restrictions. You have the option of downloading clipped layers in a GeoTIFF raster format or a PNG image file format.
+3.  Type the name of the dataset you want to download, or select it from the **Select layer for download** list. If the dataset contains several layers, for example one for each year, select the one you want to download from the second list, **Select child layer of** followed by the dataset's name. Some datasets can't be downloaded because of provider or licence restrictions. You have the option of downloading clipped layers in a GeoTIFF raster format or a PNG image file format.
 
-4. Click download.
+4. Click **DOWNLOAD**.
 
 	- The selected data source will be clipped to the bounding box around the country.
 	

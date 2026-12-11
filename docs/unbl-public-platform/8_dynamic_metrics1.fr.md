@@ -60,11 +60,11 @@ Pour consulter ces indicateurs sur le UN Biodiversity Lab :
   </div>
 </details>
 
-1. Sélectionnez un pays ou une zone d'intérêt spécifique dans l'onglet LIEUX.
+1. Sélectionnez un pays ou une zone d'intérêt spécifique dans l'onglet **LIEUX**.
 
-2. Consultez les indicateurs dans le panneau de gauche. Choisissez entre la liste des dix métriques dynamiques terrestres, les deux indicateurs principaux ou les métriques marines en sélectionnant Métriques, Indicateurs Phares ou Métriques marines dans le menu Tableau de bord.
+2. Consultez les indicateurs dans le panneau de gauche. Choisissez entre la liste des dix métriques dynamiques terrestres, les deux indicateurs principaux ou les métriques marines en sélectionnant **Métriques**, **Indicateurs Phares** ou **Métriques marines** dans le menu **Tableau de bord**.
 
-3. Cliquez sur le bouton à côté d'une mesure spécifique si vous souhaitez afficher cet ensemble de données sur la carte. Cliquez à nouveau sur le bouton ou sur l'icône « Supprimer l'ensemble de données » dans la légende pour effacer l'écran.
+3. Cliquez sur le bouton à côté d'une mesure spécifique si vous souhaitez afficher cet ensemble de données sur la carte. Cliquez à nouveau sur le bouton ou sur l'icône de suppression de l'ensemble de données dans la légende pour effacer l'écran.
 
 	![Indicateurs de la Colombie avec le menu Tableau de bord ouvert (Métriques, Indicateurs Phares, Métriques marines), le bouton de Changement de la couverture terrestre et l'icône de suppression de la légende mis en évidence](images/dynamic-metrics1-01.png)
 

@@ -23,7 +23,7 @@ translation_status: machine
 
 2. Cliquez sur l'icône d'informations ![Informations](images/icons/info-icon.png){.inline-icon} dans la légende de l'ensemble de données sur la carte. Les informations sur l'ensemble de données s'ouvrent dans la légende.
 
-3. Faites défiler jusqu'à EN SAVOIR PLUS et cliquez sur le lien « Télécharger les données » pour télécharger les données depuis leur source d'origine (si aucun lien n'est fourni, cela signifie probablement que les données ne sont pas accessibles au public ou que les fournisseurs de données ont renoncé à inclure le lien de téléchargement dans les métadonnées de l'ensemble de données sur le UN Biodiversity Lab).
+3. Faites défiler jusqu'à **EN SAVOIR PLUS** et cliquez sur le lien **Télécharger les données** pour télécharger les données depuis leur source d'origine (si aucun lien n'est fourni, cela signifie probablement que les données ne sont pas accessibles au public ou que les fournisseurs de données ont renoncé à inclure le lien de téléchargement dans les métadonnées de l'ensemble de données sur le UN Biodiversity Lab).
 
 4. Si vous rencontrez des difficultés pour accéder aux données, veuillez contacter <support@unbiodiversitylab.org> pour obtenir de l'aide.
 

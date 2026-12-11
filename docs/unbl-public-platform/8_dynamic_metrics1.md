@@ -55,9 +55,9 @@ To view these metrics on UN Biodiversity Lab:
   </div>
 </details>
 
-1.	Select a specific country or area of interest in the 'PLACES' tab.
+1.	Select a specific country or area of interest in the **PLACES** tab.
 
-2.	Review the metrics in the left panel. Choose between a list of the ten terrestrial dynamic metrics, two headline indicators or marine metrics by selecting 'Metrics', 'Headline Indicators' or 'Marine metrics' from the 'Dashboard' menu.
+2.	Review the metrics in the left panel. Choose between a list of the ten terrestrial dynamic metrics, two headline indicators or marine metrics by selecting **Metrics**, **Headline Indicators** or **Marine metrics** from the **Dashboard** menu.
 
 3.	Click on the toggle button next to any specific metric if you want to view this dataset on the map. Click on the toggle button again or the remove dataset icon on the legend to clear the screen. 
 

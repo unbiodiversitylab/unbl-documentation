@@ -19,6 +19,9 @@ Add an entry under **Unreleased** in the same PR as your change. Group entries a
   as a separate language (#43).
 
 ### Content
+- House style: UI labels are now written in bold without quote marks (CONTRIBUTING.md).
+  Applied to every page in all five languages, except Add your own geospatial data to
+  your workspace, which follows once its open PRs (#69, #70) merge.
 - Public platform screenshots retaken from the current map app on ten pages (13
   screenshots, all five languages): navigation, language, map view, registration,
   find a country, dynamic metrics, find datasets (figure 2), DPG open data, clip and

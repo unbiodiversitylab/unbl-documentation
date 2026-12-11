@@ -22,11 +22,11 @@ Antes de empezar a explorar los mapas, regístrese en el UN Biodiversity Lab.
   </div>
 </details>
 
-1. Haga clic en el botón «Iniciar mapa» del sitio web del [UN Biodiversity Lab](https://unbiodiversitylab.org/es/).
+1. Haga clic en el botón **Iniciar mapa** del sitio web del [UN Biodiversity Lab](https://unbiodiversitylab.org/es/).
 
 	![Página de inicio del sitio web del UNBL con «Iniciar mapa» resaltado en el menú superior](images/register-01.png)
 
-2. Una vez que se haya cargado, seleccione el icono de la cuenta ![Cuenta](images/icons/account-icon.png){.inline-icon} en la esquina superior derecha y elija «iniciar sesión». Una vez cargada la página, seleccione «registrarse». Introduzca su correo electrónico, establezca su contraseña, nombre, país, institución/organización y tipo de organización para registrarse.
+2. Una vez que se haya cargado, seleccione el icono de la cuenta ![Cuenta](images/icons/account-icon.png){.inline-icon} en la esquina superior derecha y elija **iniciar sesión**. Una vez cargada la página, seleccione **registrarse**. Introduzca su correo electrónico, establezca su contraseña, nombre, país, institución/organización y tipo de organización para registrarse.
 
 	![Aplicación de mapas con el icono de la cuenta resaltado en la esquina superior derecha](images/register-02.png)
 
@@ -40,7 +40,7 @@ Antes de empezar a explorar los mapas, regístrese en el UN Biodiversity Lab.
 
 	![Formulario de inicio de sesión con los campos de correo electrónico y contraseña y el botón «iniciar sesión»](images/register-05.png)
 
-5. Puede cerrar la sesión en cualquier momento haciendo clic en el icono de usuario y seleccionando «Desconectar».
+5. Puede cerrar la sesión en cualquier momento haciendo clic en el icono de usuario y seleccionando **Desconectar**.
 
 	![Aplicación de mapas con el icono de usuario resaltado en la esquina superior derecha](images/register-06.png)
 	

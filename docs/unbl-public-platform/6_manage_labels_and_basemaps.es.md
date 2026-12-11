@@ -19,9 +19,9 @@ translation_status: machine
   </div>
 </details>
 
-Hay varias opciones para personalizar el mapa base. Están disponibles en el botón «CONTROLES DE MAPA», en la parte inferior derecha, e incluyen:
+Hay varias opciones para personalizar el mapa base. Están disponibles en el botón **CONTROLES DE MAPA**, en la parte inferior derecha, e incluyen:
 
-1. *Globo 3D:* Active *Globo 3D*, en la parte superior del menú «CONTROLES DE MAPA», para ver el mapa como un globo tridimensional en lugar de un mapa plano. Desactívelo para volver al mapa plano. Su elección se guarda en el enlace del mapa, de modo que las personas con las que comparta el enlace verán la misma vista.
+1. *Globo 3D:* Active **Globo 3D**, en la parte superior del menú **CONTROLES DE MAPA**, para ver el mapa como un globo tridimensional en lugar de un mapa plano. Desactívelo para volver al mapa plano. Su elección se guarda en el enlace del mapa, de modo que las personas con las que comparta el enlace verán la misma vista.
 
 2. *Fondo del mapa:* Puede elegir un fondo en escala de grises, oscuro o satelital para el mapa. Haga clic en el fondo que desee para activarlo. Los conjuntos de datos con una paleta de colores claros suelen visualizarse mejor sobre fondos más oscuros, ya que el contraste es mayor.
 

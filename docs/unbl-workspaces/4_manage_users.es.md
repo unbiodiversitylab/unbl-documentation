@@ -20,9 +20,9 @@ Para agregar usuarios a su espacio de trabajo:
 
 1.	Solicite que el usuario deseado se registre para una cuenta en UNBL (vea ['¿Cómo me registro o inicio sesión?'](../unbl-public-platform/1_register.es.md) para detalles).
 
-2.	Navegue a la página 'Usuarios' desde el menú desplegable en el lado izquierdo de la interfaz de administración.
+2.	Navegue a la página **Usuarios** desde el menú desplegable en el lado izquierdo de la interfaz de administración.
 
-3.	Ingrese la dirección de correo electrónico del usuario en la barra 'User email' y asígnele uno o más roles de usuario en el menú desplegable adyacente. Se pueden agregar múltiples direcciones de correo electrónico al mismo tiempo; sin embargo, todas se asignarán al mismo rol de usuario seleccionado. Haga clic en 'AGREGAR USUARIOS'. Los nombres se generan automáticamente a partir de la dirección de correo electrónico del usuario.
+3.	Ingrese la dirección de correo electrónico del usuario en la barra **User email** y asígnele uno o más roles de usuario en el menú desplegable adyacente. Se pueden agregar múltiples direcciones de correo electrónico al mismo tiempo; sin embargo, todas se asignarán al mismo rol de usuario seleccionado. Haga clic en **AGREGAR USUARIOS**. Los nombres se generan automáticamente a partir de la dirección de correo electrónico del usuario.
 
 	!!! note
 		El usuario ya debe estar registrado en la plataforma UNBL para ser agregado a su espacio de trabajo. Si la dirección de correo electrónico del usuario no está vinculada a una cuenta registrada en UNBL, recibirá un mensaje de error.
@@ -35,10 +35,10 @@ Los propietarios y administradores del espacio de trabajo son los únicos usuari
 
 Para eliminar o editar usuarios existentes:
 
-1.	Navegue a la página 'Usuarios' desde el menú desplegable en el lado izquierdo de la interfaz de administración. Cuando ingrese a la página 'Usuarios', todos los usuarios dentro de su espacio de trabajo estarán listados.
+1.	Navegue a la página **Usuarios** desde el menú desplegable en el lado izquierdo de la interfaz de administración. Cuando ingrese a la página **Usuarios**, todos los usuarios dentro de su espacio de trabajo estarán listados.
 
 2.	Para alterar el rol y permisos de un usuario en su espacio de trabajo, haga clic en la flecha junto al rol del usuario. Aparecerá un menú desplegable. Luego puede elegir un rol diferente para asignar al usuario.
 
-3.	Para eliminar al usuario, haga clic en 'Eliminar usuario' en el menú desplegable.
+3.	Para eliminar al usuario, haga clic en **Eliminar usuario** en el menú desplegable.
 
 ![Menú desplegable de rol abierto desde la flecha de un usuario, con Admin, Editor, Viewer y 'Eliminar usuario'](images/manage-users-02.png)

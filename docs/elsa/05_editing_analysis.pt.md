@@ -21,7 +21,7 @@ translation_status: machine
 
 ## Nomear a execução de análise ELSA
 
-Ao clicar em 'NEW ANALYSIS RUN' ([Figura 5](04_creating_analysis.md#fig-create-new-analysis)), poderá ver e editar uma análise provisória. Primeiro, deve atribuir um nome novo e único à sua execução de análise. Embora não existam restrições quanto ao nome dado a cada execução, sugerimos que os nomes das execuções incluam descrições significativas, idealmente com referência aos parâmetros utilizados (por exemplo, incluir informações como BPF 10 ou Proteger 38%).
+Ao clicar em **NEW ANALYSIS RUN** ([Figura 5](04_creating_analysis.md#fig-create-new-analysis)), poderá ver e editar uma análise provisória. Primeiro, deve atribuir um nome novo e único à sua execução de análise. Embora não existam restrições quanto ao nome dado a cada execução, sugerimos que os nomes das execuções incluam descrições significativas, idealmente com referência aos parâmetros utilizados (por exemplo, incluir informações como BPF 10 ou Proteger 38%).
 
 ## Selecionar funções de bloqueio
 
@@ -32,19 +32,19 @@ Pode garantir que determinadas áreas são incluídas no seu mapa de ação. Con
 
 Bloqueio de Áreas Protegidas ([Figura 6](#fig-lockin-options)):
 
-* Selecione 'Lock-in Existing Protected Areas' se pretender obrigar a análise a incluir as Áreas Protegidas existentes na ação de 'Proteção' da solução.
-* Selecione 'Lock-in nothing' se pretender avaliar de forma independente a localização ideal das Áreas Protegidas existentes e novas no seu país, com base nas áreas de 'Proteção' selecionadas no mapa de ação resultante.
+* Selecione **Lock-in Existing Protected Areas** se pretender obrigar a análise a incluir as Áreas Protegidas existentes na ação de 'Proteção' da solução.
+* Selecione **Lock-in nothing** se pretender avaliar de forma independente a localização ideal das Áreas Protegidas existentes e novas no seu país, com base nas áreas de **Proteção** selecionadas no mapa de ação resultante.
 
 <figure markdown>
 ![Janela de nova execução de análise com as opções de bloqueio de áreas protegidas destacadas](images/editing-analysis-01.png){#fig-lockin-options}
 <figcaption>Figura 6. Funcionalidades de bloqueio</figcaption>
 </figure>
 
-Como se pode ver na [Figura 6](#fig-lockin-options) para Cuba, as Áreas Protegidas existentes cobrem 17,08% do país. Por isso, a seleção de 'Lock-in Existing Protected Areas' exige que pelo menos 17,08% do território nacional seja atribuído à meta baseada em área de 'Proteção'.
+Como se pode ver na [Figura 6](#fig-lockin-options) para Cuba, as Áreas Protegidas existentes cobrem 17,08% do país. Por isso, a seleção de **Lock-in Existing Protected Areas** exige que pelo menos 17,08% do território nacional seja atribuído à meta baseada em área de **Proteção**.
 
 ## Zonas Alternativas
 
-Os utilizadores não podem definir zonas por si próprios, mas, para algumas ações, pode existir uma zona predefinida e uma zona alternativa que pode ser selecionada. Por exemplo, algumas ferramentas podem ter uma opção para considerar "Apenas áreas agrícolas" para a ação de gestão, ou "Apenas áreas florestais" para a ação de restauração, com base nas necessidades e prioridades individuais dos utilizadores e dos países.
+Os utilizadores não podem definir zonas por si próprios, mas, para algumas ações, pode existir uma zona predefinida e uma zona alternativa que pode ser selecionada. Por exemplo, algumas ferramentas podem ter uma opção para considerar **Apenas áreas agrícolas** para a ação de gestão, ou **Apenas áreas florestais** para a ação de restauração, com base nas necessidades e prioridades individuais dos utilizadores e dos países.
 
 <figure markdown>
 ![Janela de nova execução de análise com as opções de zonas alternativas de gestão e restauração destacadas](images/editing-analysis-02.png){#fig-alt-zone-options}
@@ -99,7 +99,7 @@ Passos:
 
 ## Editar os pesos das características de planeamento
 
-Para editar os pesos das características de planeamento, clique no botão 'SET FEATURE WEIGHTS' junto ao canto superior direito da janela pop-up da execução de análise.
+Para editar os pesos das características de planeamento, clique no botão **SET FEATURE WEIGHTS** junto ao canto superior direito da janela pop-up da execução de análise.
 
 Deve introduzir um peso para cada característica de planeamento da lista de dados de entrada. Recomendamos uma escala de 0 a 10, da seguinte forma, com base no nível de prioridade de cada característica de planeamento e na sua confiança na exatidão do conjunto de dados para o seu país:
 
@@ -108,7 +108,7 @@ Deve introduzir um peso para cada característica de planeamento da lista de dad
 * 5,0 - importância média
 * 10 - máxima importância
 
-Para permitir que os utilizadores tomem a decisão mais informada possível, o tema (biodiversidade/alterações climáticas/bem-estar humano), as ações relevantes e a meta política do KMGBF que serve de referência (ou outra meta relevante da NBSAP/política nacional) são indicados para cada característica de planeamento. Pode avaliar o nível de prioridade de cada característica de planeamento e atribuir um peso informado, decidindo sobre a importância relativa de cada uma das características de planeamento utilizadas para mapear os objetivos do KMGBF (ou outras metas relevantes da NBSAP/política nacional definidas pelo seu país) no seu país. Por exemplo, se o Objetivo 1 do KMGBF for de especial importância para o seu país, características de planeamento como o índice de habitat da biodiversidade e o índice de integridade da biodiversidade devem receber um peso maior (> 3). Em alternativa, se considerar que os ecossistemas ameaçados no seu país estão particularmente degradados e devem ser tidos em conta na identificação de áreas prioritárias para restauração no âmbito do Objetivo 2 do KMGBF, pode atribuir um peso maior à característica de planeamento 'Ecossistemas Ameaçados para Restauração', que mapeia especificamente essas áreas.
+Para permitir que os utilizadores tomem a decisão mais informada possível, o tema (biodiversidade/alterações climáticas/bem-estar humano), as ações relevantes e a meta política do KMGBF que serve de referência (ou outra meta relevante da NBSAP/política nacional) são indicados para cada característica de planeamento. Pode avaliar o nível de prioridade de cada característica de planeamento e atribuir um peso informado, decidindo sobre a importância relativa de cada uma das características de planeamento utilizadas para mapear os objetivos do KMGBF (ou outras metas relevantes da NBSAP/política nacional definidas pelo seu país) no seu país. Por exemplo, se o Objetivo 1 do KMGBF for de especial importância para o seu país, características de planeamento como o índice de habitat da biodiversidade e o índice de integridade da biodiversidade devem receber um peso maior (> 3). Em alternativa, se considerar que os ecossistemas ameaçados no seu país estão particularmente degradados e devem ser tidos em conta na identificação de áreas prioritárias para restauração no âmbito do Objetivo 2 do KMGBF, pode atribuir um peso maior à característica de planeamento **Ecossistemas Ameaçados para Restauração**, que mapeia especificamente essas áreas.
 
 Para uma lista completa dos dados de entrada, bem como dos objetivos do KMGBF que servem para mapear, consulte o [Anexo 2](13_annex2.md).
 
@@ -124,22 +124,22 @@ Para uma lista completa dos dados de entrada, bem como dos objetivos do KMGBF qu
 
 Se pretender visualizar as características de planeamento antes de definir os pesos, pode:
 
-- Minimizar e arrastar a janela pop-up e selecionar as camadas que pretende visualizar, clicando no botão de alternância da coluna *View on Map*
+- Minimizar e arrastar a janela pop-up e selecionar as camadas que pretende visualizar, clicando no botão de alternância da coluna **View on Map**
 
-- Sair da janela pop-up clicando em 'SAVE FOR LATER' no canto inferior direito (pode regressar ao rascunho guardado da sua execução de análise depois de visualizar as características de planeamento pretendidas) e, em seguida, clicar na opção 'INPUT LAYERS', ao lado da opção 'ANALYSIS RUNS', no separador de ferramentas à esquerda. Clique no botão de alternância para visualizar camadas específicas.
+- Sair da janela pop-up clicando em **SAVE FOR LATER** no canto inferior direito (pode regressar ao rascunho guardado da sua execução de análise depois de visualizar as características de planeamento pretendidas) e, em seguida, clicar na opção **INPUT LAYERS**, ao lado da opção **ANALYSIS RUNS**, no separador de ferramentas à esquerda. Clique no botão de alternância para visualizar camadas específicas.
 
 <figure markdown>
 ![Separador INPUT LAYERS, botão de minimizar e botão View on Map destacados sobre um mapa de Cuba](images/editing-analysis-06.png)
 <figcaption>Figura 11. Visualizar zonas de ação e características de planeamento no UNBL</figcaption>
 </figure>
 
-Cada camada individual de característica de planeamento de entrada incluída na análise ELSA foi especificamente adaptada para ajudar a identificar áreas prioritárias para a implementação do KMGBF, bem como para a implementação da NBSAP/outra política nacional, se tal for especificamente solicitado pelo seu país. Se visualizar as camadas através da lista 'INPUT LAYERS' no separador de ferramentas à esquerda, pode também visualizar características de bloqueio (opcionais), nomeadamente as áreas protegidas existentes no seu país, bem como a camada de cada zona de ação que define onde é possível que cada ação ocorra no seu país para a análise.
+Cada camada individual de característica de planeamento de entrada incluída na análise ELSA foi especificamente adaptada para ajudar a identificar áreas prioritárias para a implementação do KMGBF, bem como para a implementação da NBSAP/outra política nacional, se tal for especificamente solicitado pelo seu país. Se visualizar as camadas através da lista **INPUT LAYERS** no separador de ferramentas à esquerda, pode também visualizar características de bloqueio (opcionais), nomeadamente as áreas protegidas existentes no seu país, bem como a camada de cada zona de ação que define onde é possível que cada ação ocorra no seu país para a análise.
 
 Em resumo:
 
 * Clique no botão de alternância de cada zona de ação/zona de bloqueio/camada de característica de planeamento de entrada que pretende apresentar.
 * Clique novamente no botão de alternância para retirar a camada selecionada da visualização.
-* Tem a opção de visualizar informações adicionais (descrição da camada, camadas de entrada originais, fonte) sobre as camadas atualmente ativadas, clicando no ícone redondo '**i**', quer na legenda da camada individual, quer ao lado do botão de alternância de cada camada.
+* Tem a opção de visualizar informações adicionais (descrição da camada, camadas de entrada originais, fonte) sobre as camadas atualmente ativadas, clicando no ícone redondo **i**, quer na legenda da camada individual, quer ao lado do botão de alternância de cada camada.
 
 <figure markdown>
 ![Janela de descrição da Urban Greening Zone aberta a partir do ícone i na lista ou na legenda](images/editing-analysis-07.png)

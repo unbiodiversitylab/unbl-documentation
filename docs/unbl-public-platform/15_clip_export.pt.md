@@ -27,15 +27,15 @@ Os utilizadores registados no UN Biodiversity Lab podem:
 
 Para o fazer:
 
-1.	Clique no separador 'LOCAIS' e selecione os seus locais de interesse.
+1.	Clique no separador **LOCAIS** e selecione os seus locais de interesse.
 
-2.	Clique no ícone ![Mais opções (três pontos)](images/icons/ellipsis-icon.png){.inline-icon} à direita do nome do país e clique em «Baixar GeoJSON» para descarregar o ficheiro de limites da sua área de interesse, ou clique em «Recortar e Exportar Camadas» se pretender recortar e descarregar um conjunto de dados específico. Se escolher a última opção, siga os passos adicionais 3 a 6 descritos abaixo.
+2.	Clique no ícone ![Mais opções (três pontos)](images/icons/ellipsis-icon.png){.inline-icon} à direita do nome do país e clique em **Baixar GeoJSON** para descarregar o ficheiro de limites da sua área de interesse, ou clique em **Recortar e Exportar Camadas** se pretender recortar e descarregar um conjunto de dados específico. Se escolher a última opção, siga os passos adicionais 3 a 6 descritos abaixo.
 
 	![Página do local Colômbia com o menu de três pontos aberto e destacado, com 'Recortar e Exportar Camadas' e 'Baixar GeoJSON'](images/clip-export-01.png)
 
-3.  Escreva o nome do conjunto de dados que pretende descarregar ou selecione-o na lista 'Selecione a camada para download'. Se o conjunto de dados contiver várias camadas, por exemplo uma por ano, selecione a que pretende descarregar na segunda lista, 'Selecione a camada secundária de' seguido do nome do conjunto de dados. Alguns conjuntos de dados não podem ser descarregados devido a restrições do fornecedor ou da licença. Tem a opção de descarregar as camadas recortadas em formato raster GeoTIFF ou em formato de ficheiro de imagem PNG.
+3.  Escreva o nome do conjunto de dados que pretende descarregar ou selecione-o na lista **Selecione a camada para download**. Se o conjunto de dados contiver várias camadas, por exemplo uma por ano, selecione a que pretende descarregar na segunda lista, **Selecione a camada secundária de** seguido do nome do conjunto de dados. Alguns conjuntos de dados não podem ser descarregados devido a restrições do fornecedor ou da licença. Tem a opção de descarregar as camadas recortadas em formato raster GeoTIFF ou em formato de ficheiro de imagem PNG.
 
-4. Clique em 'BAIXAR'.
+4. Clique em **BAIXAR**.
 
 	- A fonte de dados selecionada será recortada para a caixa delimitadora em torno do país.
 
