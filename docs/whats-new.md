@@ -4,6 +4,7 @@ Recent changes to this user guide. For questions, contact <support@unbiodiversit
 
 ## December 2026
 
+- **Custom metrics** (workspaces): clicking **CALCULATE METRIC** is now a step of its own, with a screenshot of the button, and the widget screenshots show the current map view. See [Viewing dashboards and widgets](unbl-workspaces/7_custom_metrics.md#viewing-dashboards-and-widgets).
 - **Try It First**: a new [hands-on planning exercise](elsa/planning_exercise.md) in the ELSA guide lets you set targets, weights and a boundary penalty factor yourself on a small grid, before you use the ELSA tool.
 - **Dataset information** now opens inside the legend: updated steps and screenshots, and how to collapse it again. A new section explains how to click a shape of a vector dataset to see information about that area. See [How do I find more information about each dataset?](unbl-public-platform/11_find_layer_info.md)
 - **Time series**: most time series datasets now have a timeline with a Play button in their legend, instead of a dropdown of years. See [What options do I have to visualize time series datasets?](unbl-public-platform/13_time_series_data.md)

@@ -1,5 +1,5 @@
 ---
-source_rev: 389ad85af90df00309fb536591de90aeca3baea0
+source_rev: ceb86007fb719d66a618e5100a31b5903c97bb94
 translation_status: machine
 ---
 
@@ -39,59 +39,59 @@ Les utilisateurs souhaitant configurer des métriques personnalisées pour des d
 
 - Les polygones superposés doivent être résolus par priorité de gravure de pixels lors de la rastérisation — par exemple, des approches « dernier tracé » ou « valeur la plus élevée gagne » ;
 
-- Choisir une résolution raster appropriée qui tient compte des compromis entre la minimisation des erreurs de bordure lors de la conversion des limites de polygones en pixels et la minimisation de la taille du fichier (les couches téléchargées dans votre espace de travail UNBL via l'option **GeoTIFF File Upload** ne peuvent pas dépasser 1 000 Mo).
+- Choisir une résolution raster appropriée qui tient compte des compromis entre la minimisation des erreurs de bordure lors de la conversion des limites de polygones en pixels et la minimisation de la taille du fichier (les couches téléchargées dans votre espace de travail UNBL via l'option **Téléversement de fichier GeoTIFF** (GeoTIFF File Upload) ne peuvent pas dépasser 1 000 Mo).
 
 ## Étape 3 : Créer une métrique
 
 La création d'une métrique consiste à choisir les couches GeoTIFF de l'espace de travail qui doivent être utilisées pour calculer les statistiques zonales. Pour créer une métrique :
 
-1.	Cliquez sur le bouton **Home** dans la page d'administration de votre espace de travail pour développer le menu déroulant. Sélectionnez **Metrics**.
+1.	Cliquez sur le bouton **Accueil** (Home) dans la page d'administration de votre espace de travail pour développer le menu déroulant. Sélectionnez **Métriques** (Metrics).
 
-2.	Cliquez sur le bouton **CREATE NEW METRIC** qui apparaît.
+2.	Cliquez sur le bouton **CRÉER UNE NOUVELLE MÉTRIQUE** (CREATE NEW METRIC) qui apparaît.
 
 	![Metrics sélectionné dans le menu déroulant d'administration avec le bouton CREATE NEW METRIC mis en évidence](images/custom-metrics-01.png)
 
 3.	Dans la page de nouvelle métrique, renseignez les informations suivantes :
 
-	a) **Title** : Le nom de votre métrique. Il doit décrire ce que montre le jeu de données pour lequel vous configurez la métrique. Il peut être identique à celui de la couche GeoTIFF téléchargée.
+	a) **Titre** (Title) : Le nom de votre métrique. Il doit décrire ce que montre le jeu de données pour lequel vous configurez la métrique. Il peut être identique à celui de la couche GeoTIFF téléchargée.
 
-	b) **Metric slug** : Un slug est un identifiant unique pour la métrique dans votre espace de travail. Vous ne pouvez pas avoir plusieurs métriques avec le même slug dans votre espace de travail. Il ne doit contenir que des lettres, des chiffres et des tirets (« - »). Vous pouvez utiliser le bouton **GENERATE SLUG NAME** pour générer un identifiant unique basé sur le titre de métrique fourni.
+	b) **Slug** : Un slug est un identifiant unique pour la métrique dans votre espace de travail. Vous ne pouvez pas avoir plusieurs métriques avec le même slug dans votre espace de travail. Il ne doit contenir que des lettres, des chiffres et des tirets (« - »). Vous pouvez utiliser le bouton **GÉNÉRER UN NOM DE SLUG** (GENERATE A SLUG NAME) pour générer un identifiant unique basé sur le titre de métrique fourni.
 
-	c) **Metric data source(s)** : Choisissez une couche GeoTIFF téléchargée dans votre espace de travail dans la liste déroulante. Pour les métriques personnalisées montrant l'évolution dans le temps, vous avez la possibilité de sélectionner plusieurs couches GeoTIFF à l'aide du bouton **ADD ADDITIONAL DATA SOURCE**. Sélectionnez cette option uniquement si vous disposez d'une série de couches GeoTIFF avec un schéma d'attributs cohérent, tel que des plages de valeurs min/max pour les données continues, ou des définitions de catégories (c'est-à-dire une configuration de légende) pour les données catégorielles.
+	c) **Source(s) de données de la métrique** (Metric data source(s)) : Choisissez une couche GeoTIFF téléchargée dans votre espace de travail dans la liste déroulante. Pour les métriques personnalisées montrant l'évolution dans le temps, vous avez la possibilité de sélectionner plusieurs couches GeoTIFF à l'aide du bouton **AJOUTER UNE SOURCE DE DONNÉES SUPPLÉMENTAIRE** (ADD ADDITIONAL DATA SOURCE). Sélectionnez cette option uniquement si vous disposez d'une série de couches GeoTIFF avec un schéma d'attributs cohérent, tel que des plages de valeurs min/max pour les données continues, ou des définitions de catégories (c'est-à-dire une configuration de légende) pour les données catégorielles.
 
-	d) **Histogram bins** : Cette option apparaît comme un champ obligatoire si vous avez sélectionné une couche GeoTIFF avec une catégorie de données continues. La métrique utilisera un histogramme pour calculer les statistiques zonales des couches de données continues. Il est donc nécessaire de spécifier le nombre de classes que l'histogramme calculé pour la couche de données continues aura. Les classes sont également appelées intervalles. Elles divisent la plage de données numériques stockées dans la couche GeoTIFF en groupes de largeur égale. Choisissez un nombre qui crée un nombre adéquat d'intervalles de données pour la plage et la dispersion de vos données. Dans la plupart des cas, entre 5 et 20 classes est optimal, mais cela dépend de la plage de données spécifique.
+	d) **Intervalles de l'histogramme** (Histogram bins) : Cette option apparaît comme un champ obligatoire si vous avez sélectionné une couche GeoTIFF avec une catégorie de données continues. La métrique utilisera un histogramme pour calculer les statistiques zonales des couches de données continues. Il est donc nécessaire de spécifier le nombre de classes que l'histogramme calculé pour la couche de données continues aura. Les classes sont également appelées intervalles. Elles divisent la plage de données numériques stockées dans la couche GeoTIFF en groupes de largeur égale. Choisissez un nombre qui crée un nombre adéquat d'intervalles de données pour la plage et la dispersion de vos données. Dans la plupart des cas, entre 5 et 20 classes est optimal, mais cela dépend de la plage de données spécifique.
 
-	e) **Calculate for place types (optional)** : Vous pouvez éventuellement sélectionner le type de lieu pour lequel votre métrique personnalisée doit afficher des statistiques. Ceci est utile, par exemple, pour une métrique montrant l'eutrophisation côtière qui ne couvre que les lieux de la catégorie marine. Cependant, si la couche de données pour la métrique n'est pas conçue pour être limitée à une zone spécifique, ce champ doit rester vide.
+	e) **Calculer pour les types de lieu (facultatif)** (Calculate for place types) : Vous pouvez éventuellement sélectionner le type de lieu pour lequel votre métrique personnalisée doit afficher des statistiques. Ceci est utile, par exemple, pour une métrique montrant l'eutrophisation côtière qui ne couvre que les lieux de la catégorie marine. Cependant, si la couche de données pour la métrique n'est pas conçue pour être limitée à une zone spécifique, ce champ doit rester vide.
 
-	f)	Une fois tous les paramètres spécifiés, le bouton **SAVE AND VIEW DETAILS** s'affichera en bleu, à condition que toutes les informations saisies soient valides. Cliquez sur ce bouton pour configurer la métrique dans votre espace de travail.
+	f)	Une fois tous les paramètres spécifiés, le bouton **ENREGISTRER ET AFFICHER LES DÉTAILS** (SAVE AND VIEW DETAILS) s'affichera en bleu, à condition que toutes les informations saisies soient valides. Cliquez sur ce bouton pour configurer la métrique dans votre espace de travail.
 
 	![Page de nouvelle métrique avec titre, slug, couche source de données et intervalles d'histogramme renseignés](images/custom-metrics-02.png)
 
-4. Dans la page de modification de métrique qui apparaît, activez le bouton **Published** ![Interrupteur activé](images/icons/toggle-on.png){.inline-icon} pour publier la métrique.
+4. Dans la page de modification de métrique qui apparaît, activez le bouton **Publié** (Published) ![Interrupteur activé](images/icons/toggle-on.png){.inline-icon} pour publier la métrique.
 
 ## Étape 4 : Créer un widget
 
 Une fois la métrique personnalisée configurée, il est nécessaire de créer un widget pour cette métrique. Le widget configure la manière dont les données de la métrique seront visualisées et les informations qu'elles afficheront dans la vue cartographique UNBL. Pour créer un widget :
 
-1.	Cliquez sur le bouton **Home** dans la page d'administration de votre espace de travail pour développer le menu déroulant. Sélectionnez **Widgets**.
+1.	Cliquez sur le bouton **Accueil** dans la page d'administration de votre espace de travail pour développer le menu déroulant. Sélectionnez **Widgets**.
 
-2.	Cliquez sur le bouton **CREATE NEW WIDGET** qui apparaît.
+2.	Cliquez sur le bouton **CRÉER UN NOUVEAU WIDGET** (CREATE NEW WIDGET) qui apparaît.
 
 	![Widgets sélectionné dans le menu déroulant d'administration avec le bouton CREATE NEW WIDGET mis en évidence](images/custom-metrics-03.png)
 
 3. Dans la page de nouveau widget, renseignez les informations suivantes :
 
-	a) **Title** : Idéalement, le nom du widget doit être identique à celui de la métrique configurée à l'étape 3. Cela associe clairement le widget à sa métrique.
+	a) **Titre** : Idéalement, le nom du widget doit être identique à celui de la métrique configurée à l'étape 3. Cela associe clairement le widget à sa métrique.
 
-	b) **Widget slug** : Un slug est un identifiant unique pour le widget dans votre espace de travail. Il ne doit contenir que des lettres, des chiffres et des tirets (« - »). Vous pouvez utiliser le bouton **GENERATE SLUG NAME** pour générer un identifiant unique basé sur le titre de métrique fourni. Idéalement, le slug du widget doit correspondre au slug de la métrique de l'étape 3.
+	b) **Slug** : Un slug est un identifiant unique pour le widget dans votre espace de travail. Il ne doit contenir que des lettres, des chiffres et des tirets (« - »). Vous pouvez utiliser le bouton **GÉNÉRER UN NOM DE SLUG** pour générer un identifiant unique basé sur le titre de métrique fourni. Idéalement, le slug du widget doit correspondre au slug de la métrique de l'étape 3.
 
-	c) **Description (optional)** : Créez une courte description pour votre widget. Il doit s'agir d'une description générale des données que votre métrique affiche sur UNBL. Ce champ est optionnel.
+	c) **Description (facultatif)** : Créez une courte description pour votre widget. Il doit s'agir d'une description générale des données que votre métrique affiche sur UNBL. Ce champ est optionnel.
 
-	d) **Metric** : Choisissez la métrique créée à l'étape 3 à associer au widget.
+	d) **Métrique** (Metric) : Choisissez la métrique créée à l'étape 3 à associer au widget.
 
-	e) **Widget Layer(s)** : Ce champ spécifie la couche de données qui peut être visualisée dans la vue cartographique UNBL avec la métrique. Il est automatiquement rempli avec la couche GeoTIFF associée à la métrique choisie. Il est possible de choisir des couches supplémentaires dans le menu déroulant. Cependant, cela n'est pas recommandé, sauf si des couches supplémentaires existent dans l'espace de travail qui ne sont pas utilisées pour calculer la métrique mais sont utiles pour ajouter des informations géospatiales contextuelles.
+	e) **Couche(s) de widget** (Widget Layer(s)) : Ce champ spécifie la couche de données qui peut être visualisée dans la vue cartographique UNBL avec la métrique. Il est automatiquement rempli avec la couche GeoTIFF associée à la métrique choisie. Il est possible de choisir des couches supplémentaires dans le menu déroulant. Cependant, cela n'est pas recommandé, sauf si des couches supplémentaires existent dans l'espace de travail qui ne sont pas utilisées pour calculer la métrique mais sont utiles pour ajouter des informations géospatiales contextuelles.
 
-	f) **Widget Chart** : Détermine le type de graphique qui sera utilisé pour visualiser les statistiques de la métrique pour votre lieu. Le tableau ci-dessous donne un aperçu des types de graphiques disponibles en fonction du type de widget, qui est automatiquement détecté selon a) si la couche GeoTIFF présente des données catégorielles (classes discrètes) ou continues (plage de valeurs numériques), et b) si une seule couche ou plusieurs couches (métrique de série temporelle) ont été choisies pour la métrique.
+	f) **Graphique du widget** (Widget Chart) : Détermine le type de graphique qui sera utilisé pour visualiser les statistiques de la métrique pour votre lieu. Le tableau ci-dessous donne un aperçu des types de graphiques disponibles en fonction du type de widget, qui est automatiquement détecté selon a) si la couche GeoTIFF présente des données catégorielles (classes discrètes) ou continues (plage de valeurs numériques), et b) si une seule couche ou plusieurs couches (métrique de série temporelle) ont été choisies pour la métrique.
 
 	<div style="display: flex; justify-content: center;">
 	<table style="border-collapse: collapse;">
@@ -125,13 +125,13 @@ Une fois la métrique personnalisée configurée, il est nécessaire de créer u
 	| Diagramme en barres | Affiche chaque classe catégorielle sous forme de barre, l'axe X affichant les données mesurées et l'axe Y affichant la superficie mesurée en km<sup>2</sup> de la zone d'intérêt.
 	| Graphique linéaire | Représente la variation de la moyenne entre différents jeux de données continues dans une métrique de série temporelle. L'axe X affiche le temps, et l'axe Y affiche la valeur moyenne mesurée de chaque jeu de données.
 
-	f)i)	**Widget summary (optional)** : Crée un résumé des statistiques clés de la métrique qui sera affiché par le widget. La liste des champs de résumé disponibles fournit des paramètres pouvant être utilisés dans le texte du résumé. Un exemple de résumé de widget pour une métrique de série temporelle utilisant trois couches montrant l'Indice de modification humaine sur trois périodes est présenté ci-dessous.
+	f)i)	**Résumé du widget (facultatif)** (Widget Summary) : Crée un résumé des statistiques clés de la métrique qui sera affiché par le widget. La liste des champs de résumé disponibles fournit des paramètres pouvant être utilisés dans le texte du résumé. Un exemple de résumé de widget pour une métrique de série temporelle utilisant trois couches montrant l'Indice de modification humaine sur trois périodes est présenté ci-dessous.
 
 	![Paramètres du widget avec trois couches de série temporelle et un résumé utilisant les champs de résumé disponibles](images/custom-metrics-10.png)
 
 	Lorsque cette métrique et son widget associé sont actifs sur UNBL, les champs de résumé dans le texte sont automatiquement remplis avec les paramètres nécessaires, comme illustré ci-dessous.
 
-	![Widget de graphique en aires pour le Bhoutan avec les champs de résumé remplacés par le lieu et les années](images/custom-metrics-11.png){style="width:550px !important" }
+	![Widget de graphique linéaire pour le Bhoutan avec les champs de résumé remplacés par le lieu et les années](images/custom-metrics-11.png){style="width:550px !important" }
 
 	Par ailleurs, le résumé du widget pour une métrique à couche unique de l'Indice de modification humaine utiliserait les champs de résumé suivants :
 
@@ -145,56 +145,56 @@ Une fois la métrique personnalisée configurée, il est nécessaire de créer u
 
 	![Widget d'histogramme pour le Bhoutan avec un résumé indiquant la superficie cartographiée et le score HMI moyen](images/custom-metrics-12.png){style="width:550px !important" }
 
-	f)ii) Pour les métriques créées à l'aide d'une couche catégorielle, une option de basculement supplémentaire est disponible, appelée **Use layer categories**.
+	f)ii) Pour les métriques créées à l'aide d'une couche catégorielle, une option de basculement supplémentaire est disponible, appelée **Utiliser les catégories de couches** (Use layer categories).
 
-	L'option est activée par défaut et spécifie que le graphique de widget catégoriel doit utiliser les mêmes catégories de couche que celles configurées dans la couche raster associée sur UNBL. Si les utilisateurs souhaitent utiliser des catégories de graphique de widget différentes de celles spécifiées dans la couche raster associée (par exemple, pour regrouper les catégories de la couche d'origine en un ensemble simplifié de catégories), ils doivent désactiver l'option **Use layer categories** ![Interrupteur désactivé](images/icons/toggle-off.png){.inline-icon}. Cela invitera l'utilisateur à spécifier une liste exhaustive de catégories à utiliser dans le graphique, chaque catégorie nécessitant les paramètres suivants :
+	L'option est activée par défaut et spécifie que le graphique de widget catégoriel doit utiliser les mêmes catégories de couche que celles configurées dans la couche raster associée sur UNBL. Si les utilisateurs souhaitent utiliser des catégories de graphique de widget différentes de celles spécifiées dans la couche raster associée (par exemple, pour regrouper les catégories de la couche d'origine en un ensemble simplifié de catégories), ils doivent désactiver l'option **Utiliser les catégories de couches** ![Interrupteur désactivé](images/icons/toggle-off.png){.inline-icon}. Cela invitera l'utilisateur à spécifier une liste exhaustive de catégories à utiliser dans le graphique, chaque catégorie nécessitant les paramètres suivants :
 
-	- **Label** : Le nom de la catégorie
+	- **Libellé** (Label) : Le nom de la catégorie
 
-	- **Colour** : Un sélecteur de couleur pour choisir la couleur à utiliser pour afficher la catégorie associée dans le graphique du widget
+	- **Couleur** (Colour) : Un sélecteur de couleur pour choisir la couleur à utiliser pour afficher la catégorie associée dans le graphique du widget
 
-	- **Values** : Numéro(s) unique(s) dans la couche de données sous-jacente désignant la catégorie configurée. L'utilisateur peut spécifier plusieurs numéros pour la même catégorie.
+	- **Valeurs** (Values) : Numéro(s) unique(s) dans la couche de données sous-jacente désignant la catégorie configurée. L'utilisateur peut spécifier plusieurs numéros pour la même catégorie.
 
 	![Option Use layer categories désactivée, avec libellés, couleurs et valeurs de catégories personnalisés](images/custom-metrics-13.png)
 
-	g)	**X-Axis Label (optional)** : Pour les types de métriques avec histogramme, graphique linéaire ou graphique en aires, il est possible de spécifier un libellé pour l'axe X. Le libellé doit correspondre à la variable de données affichée. Ce champ est optionnel.
+	g)	**Libellé de l'axe X (facultatif)** (X-Axis Label) : Pour les types de métriques avec histogramme, graphique linéaire ou graphique en aires, il est possible de spécifier un libellé pour l'axe X. Le libellé doit correspondre à la variable de données affichée. Ce champ est optionnel.
 
-	h)	**X-Axis Unit (optional)** : Pour les types de métriques avec histogramme, graphique linéaire ou graphique en aires, il est possible de spécifier les unités de la variable de données. Ce champ est optionnel.
+	h)	**Unité de l'axe X (facultatif)** (X-Axis Unit) : Pour les types de métriques avec histogramme, graphique linéaire ou graphique en aires, il est possible de spécifier les unités de la variable de données. Ce champ est optionnel.
 
-	i)	Une fois tous les paramètres spécifiés, le bouton **SAVE AND VIEW DETAILS** s'affichera en bleu, à condition que toutes les informations saisies soient valides. Cliquez sur ce bouton pour créer le widget.
+	i)	Une fois tous les paramètres spécifiés, le bouton **ENREGISTRER ET AFFICHER LES DÉTAILS** s'affichera en bleu, à condition que toutes les informations saisies soient valides. Cliquez sur ce bouton pour créer le widget.
 
 	![Page New Widget complétée avec X-Axis Label renseigné et le bouton SAVE AND VIEW DETAILS](images/custom-metrics-14.png)
 
-4. Dans la page de modification de widget qui apparaît, activez le bouton **Published** ![Interrupteur activé](images/icons/toggle-on.png){.inline-icon} pour publier le widget.
+4. Dans la page de modification de widget qui apparaît, activez le bouton **Publié** ![Interrupteur activé](images/icons/toggle-on.png){.inline-icon} pour publier le widget.
 
 ## Étape 5 : Créer un tableau de bord
 
 Un tableau de bord est l'interface utilisateur qui affiche la métrique et le widget associé dans la vue cartographique UNBL lors de la sélection d'un lieu pour consulter les métriques. Il est important de noter que les utilisateurs peuvent créer autant de métriques et de widgets qu'ils le souhaitent, mais ils peuvent tous être placés dans le même tableau de bord. Il est donc nécessaire de créer un seul tableau de bord pour toutes les métriques qu'un utilisateur souhaite configurer. Si votre espace de travail ne contient pas encore de tableau de bord, suivez ces étapes pour en créer un :
 
-1.	Cliquez sur le bouton **Home** dans la page d'administration de votre espace de travail pour développer le menu déroulant. Sélectionnez **Dashboards**.
+1.	Cliquez sur le bouton **Accueil** dans la page d'administration de votre espace de travail pour développer le menu déroulant. Sélectionnez **Tableaux de bord** (Dashboards).
 
-2.	Cliquez sur le bouton **CREATE NEW DASHBOARD** qui apparaît.
+2.	Cliquez sur le bouton **CRÉER UN NOUVEAU TABLEAU DE BORD** (CREATE NEW DASHBOARD) qui apparaît.
 
 	![Dashboards sélectionné dans le menu déroulant d'administration avec le bouton CREATE NEW DASHBOARD mis en évidence](images/custom-metrics-15.png)
 
 3. Dans la page de nouveau tableau de bord, renseignez les informations suivantes :
 
-	a)	**Title** : Le tableau de bord doit avoir un nom qui définit clairement un groupe thématique pour les métriques personnalisées qui y sont liées. Par exemple, un tableau de bord peut contenir toutes les métriques personnalisées définies par un utilisateur particulier et s'appeler « Custom metrics by *user x* ». Ou bien un tableau de bord peut contenir des métriques destinées à être consultées pour un lieu spécifique, par exemple « Custom metrics for *country x* ».
+	a)	**Titre** : Le tableau de bord doit avoir un nom qui définit clairement un groupe thématique pour les métriques personnalisées qui y sont liées. Par exemple, un tableau de bord peut contenir toutes les métriques personnalisées définies par un utilisateur particulier et s'appeler « Custom metrics by *user x* ». Ou bien un tableau de bord peut contenir des métriques destinées à être consultées pour un lieu spécifique, par exemple « Custom metrics for *country x* ».
 
-	b)	**Dashboard slug** : Un slug est un identifiant unique pour le tableau de bord dans votre espace de travail. Vous ne pouvez pas avoir plusieurs tableaux de bord avec le même slug dans votre espace de travail. Il ne doit contenir que des lettres, des chiffres et des tirets (« - »). Vous pouvez utiliser le bouton **GENERATE SLUG NAME** pour générer un identifiant unique basé sur le titre de tableau de bord fourni.
+	b)	**Slug** : Un slug est un identifiant unique pour le tableau de bord dans votre espace de travail. Vous ne pouvez pas avoir plusieurs tableaux de bord avec le même slug dans votre espace de travail. Il ne doit contenir que des lettres, des chiffres et des tirets (« - »). Vous pouvez utiliser le bouton **GÉNÉRER UN NOM DE SLUG** pour générer un identifiant unique basé sur le titre de tableau de bord fourni.
 
-	c)	**Dashboard description** : Vous pouvez fournir une brève description du groupe de métriques ici. Par exemple, « This dashboard contains custom metrics defined by *user x*. » Ce champ est optionnel.
+	c)	**Description** : Vous pouvez fournir une brève description du groupe de métriques ici. Par exemple, « This dashboard contains custom metrics defined by *user x*. » Ce champ est optionnel.
 
-	d)	**Included Widgets** : Choisissez le(s) widget(s) à inclure dans ce tableau de bord.
+	d)	**Widgets inclus** (Included Widgets) : Choisissez le(s) widget(s) à inclure dans ce tableau de bord.
 
-	e)	Une fois tous les paramètres spécifiés, le bouton **SAVE AND VIEW DETAILS** s'affichera en bleu, à condition que toutes les informations saisies soient valides. Cliquez sur ce bouton pour créer le tableau de bord.
+	e)	Une fois tous les paramètres spécifiés, le bouton **ENREGISTRER ET AFFICHER LES DÉTAILS** s'affichera en bleu, à condition que toutes les informations saisies soient valides. Cliquez sur ce bouton pour créer le tableau de bord.
 
 	![Page de nouveau tableau de bord avec titre, slug, description et un widget inclus renseignés](images/custom-metrics-16.png)
 
-4. Dans la page de modification de tableau de bord qui apparaît, activez le bouton **Published** ![Interrupteur activé](images/icons/toggle-on.png){.inline-icon} pour publier le tableau de bord.
+4. Dans la page de modification de tableau de bord qui apparaît, activez le bouton **Publié** ![Interrupteur activé](images/icons/toggle-on.png){.inline-icon} pour publier le tableau de bord.
 
 !!! note
-	Si vous disposez déjà d'un tableau de bord et souhaitez y ajouter des widgets nouvellement configurés, vous pouvez modifier votre tableau de bord existant et ajouter des widgets inclus en cliquant sur l'icône de crayon du tableau de bord dans la liste des entrées de tableau de bord qui apparaissent dans la page d'administration après avoir choisi **Dashboards** dans le menu déroulant.
+	Si vous disposez déjà d'un tableau de bord et souhaitez y ajouter des widgets nouvellement configurés, vous pouvez modifier votre tableau de bord existant et ajouter des widgets inclus en cliquant sur l'icône de crayon du tableau de bord dans la liste des entrées de tableau de bord qui apparaissent dans la page d'administration après avoir choisi **Tableaux de bord** dans le menu déroulant.
 
 ## Consultation des tableaux de bord et des widgets
 
@@ -204,7 +204,7 @@ Pour consulter vos métriques personnalisées :
 
 	![Menu des espaces de travail dans la vue cartographique avec le bouton bascule d'un espace de travail activé et mis en évidence](images/custom-metrics-17.png){style="width:600px !important" }
 
-2. Sélectionnez le lieu pour lequel vous souhaitez consulter des métriques personnalisées dans l'onglet **PLACES**.
+2. Sélectionnez le lieu pour lequel vous souhaitez consulter des métriques personnalisées dans l'onglet **LIEUX** (PLACES).
 
 	![Recherche du Bhoutan dans l'onglet PLACES filtrée par le type de lieu Country](images/custom-metrics-18.png){style="width:400px !important" }
 
@@ -215,9 +215,15 @@ Pour consulter vos métriques personnalisées :
 
 	![Menu déroulant Dashboard pour le Bhoutan listant les tableaux de bord disponibles et leurs espaces de travail](images/custom-metrics-19.png){style="width:400px !important" }
 
-4. Vous pouvez maintenant consulter les métriques personnalisées que vous avez configurées pour votre couche GeoTIFF et votre lieu choisis. Toutes les fonctionnalités des métriques dynamiques par défaut d'UNBL sont disponibles pour vos métriques personnalisées, notamment le basculement de la couche associée, la consultation d'informations et le téléchargement de données de métriques aux formats .csv, .tsv et .json.
+4. Les métriques personnalisées ne sont calculées que lorsque vous le demandez. La première fois qu'une métrique personnalisée est affichée pour un lieu, son widget indique *Cette métrique n'a pas encore été calculée pour ce lieu.* (« This metric has not been calculated for this place yet. »). Cliquez sur le bouton **CALCULER LA MÉTRIQUE** (CALCULATE METRIC) dans chaque widget que vous souhaitez consulter.
 
-	![Histogramme de métrique personnalisée pour le Bhoutan à côté de sa couche Human Modification Index sur la carte](images/custom-metrics-20.png)
+	![Tableau de bord Bhutan custom metrics avec deux widgets pas encore calculés et le bouton CALCULATE METRIC mis en évidence](images/custom-metrics-21.png){style="width:400px !important" }
+
+	Pendant le calcul, le widget affiche *Calcul de la métrique...* (« Calculating metric... ») avec une barre de progression. Une fois le calcul terminé, le widget affiche la métrique. Une métrique déjà calculée pour un lieu s'affiche immédiatement la prochaine fois que vous ouvrez ce lieu.
 
 	!!! note
-		**Les métriques personnalisées ne sont calculées que lorsque vous le demandez.** La première fois qu'une métrique personnalisée est affichée pour un lieu, son widget indique *This metric has not been calculated for this place yet.* (« Cette métrique n'a pas encore été calculée pour ce lieu. »). Cliquez sur le bouton **Calculate metric** pour lancer le calcul. Pendant le calcul, le widget affiche *Calculating metric...* (« Calcul de la métrique... ») avec une barre de progression. Si le calcul échoue, le widget affiche *Metric calculation failed* (« Échec du calcul de la métrique ») ; si la demande n'a pas pu être envoyée, *Something went wrong* (« Une erreur s'est produite ») apparaît à côté du bouton et vous pouvez réessayer. Les métriques dynamiques standard de la plateforme publique UNBL ne sont pas concernées et sont calculées automatiquement.
+		Si le calcul échoue, le widget affiche *Le calcul de la métrique a échoué* (« Metric calculation failed »). Si la demande n'a pas pu être envoyée, *Un problème est survenu* (« Something went wrong ») apparaît à côté du bouton et vous pouvez réessayer. Les métriques dynamiques standard de la plateforme publique UNBL ne sont pas concernées et sont calculées automatiquement.
+
+5. Vous pouvez maintenant consulter les métriques personnalisées que vous avez configurées pour votre couche GeoTIFF et votre lieu choisis. Toutes les fonctionnalités des métriques dynamiques par défaut d'UNBL sont disponibles pour vos métriques personnalisées, notamment le basculement de la couche associée, la consultation d'informations et le téléchargement de données de métriques aux formats .csv, .tsv et .json.
+
+	![Histogramme de métrique personnalisée pour le Bhoutan à côté de sa couche Human Modification Index sur la carte](images/custom-metrics-20.png)

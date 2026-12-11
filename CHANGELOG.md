@@ -19,6 +19,17 @@ Add an entry under **Unreleased** in the same PR as your change. Group entries a
   as a separate language (#43).
 
 ### Content
+- Custom metrics: clicking CALCULATE METRIC is now step 4 of Viewing dashboards and
+  widgets, with a new screenshot of the button (figure 21); the two Bhutan widget
+  screenshots and the final map view are retaken from the current map app, and the time
+  series example (widget settings and widget) is now a line graph (all five languages,
+  English screenshots).
+- Custom metrics translations (Spanish, French, Portuguese, Russian) name every control
+  as the app shows it in that language, with the English label of the screenshots in
+  brackets the first time it appears. Their wording for dashboard and metric follows the
+  app and the glossary (Spanish tablero, Portuguese painel, Russian приборная панель and
+  показатель), and dashboard is added to the glossary. The English page says GENERATE A
+  SLUG NAME, as the button reads.
 - House style: UI labels are now written in bold without quote marks (CONTRIBUTING.md).
   Applied to every page in all five languages, except Add your own geospatial data to
   your workspace, which follows once its open PRs (#69, #70) merge.

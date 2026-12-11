@@ -48,7 +48,7 @@ Creating a metric involves choosing which GeoTIFF layers in the workspace should
 
 	a) **Title**: The name of your metric. This should describe what the dataset you are configuring the metric for shows. It can be the same as the uploaded GeoTIFF layer which you are configuring the metric for.
 	
-	b) **Metric slug**: A slug is a unique identifier for the metric within your workspace. You cannot have multiple metrics within your workspace with the same slug. It should contain only letters, digits, and hyphens (“-”). You can use the **GENERATE SLUG NAME** button to generate a unique identifier based on the supplied metric title.
+	b) **Metric slug**: A slug is a unique identifier for the metric within your workspace. You cannot have multiple metrics within your workspace with the same slug. It should contain only letters, digits, and hyphens (“-”). You can use the **GENERATE A SLUG NAME** button to generate a unique identifier based on the supplied metric title.
 	
 	c) **Metric data source(s)**: Choose a GeoTIFF layer uploaded to your workspace from the drop-down list. For custom metrics showing change over time, you have the option to select multiple GeoTIFF layers using the **ADD ADDITIONAL DATA SOURCE** button. Select this option only if you have a series of GeoTIFF layers with a consistent attribute schema, such as min/max values for continuous data, or category definitions (i.e., a legend configuration) for categorical data.
 	
@@ -76,7 +76,7 @@ Once the custom metric has been configured, it is necessary to create a widget f
 
 	a) **Title**: Ideally, the widget name should be the same as the name of the metric configured in Step 3. This clearly associates the widget to its metric.
 	
-	b) **Widget slug**: A slug is a unique identifier for the widget within your workspace. It should contain only letters, digits, and hyphens (“-”). You can use the **GENERATE SLUG NAME** button to generate a unique identifier based on the supplied metric title. Ideally, the widget slug should match the metric slug from Step 3.
+	b) **Widget slug**: A slug is a unique identifier for the widget within your workspace. It should contain only letters, digits, and hyphens (“-”). You can use the **GENERATE A SLUG NAME** button to generate a unique identifier based on the supplied metric title. Ideally, the widget slug should match the metric slug from Step 3.
 	
 	c) **Description (optional)**: Create a short description for your widget. This should be a general description of the data your metric is showing on UNBL. This field is optional, so it does not need to be filled in. 
 	
@@ -124,7 +124,7 @@ Once the custom metric has been configured, it is necessary to create a widget f
 	
 	When this metric and its associated widget are active on UNBL, the summary fields in the text are automatically populated with the necessary parameters, as seen below.
 	
-	![Area chart widget for Bhutan with summary fields replaced by place name and years](images/custom-metrics-11.png){style="width:550px !important" }
+	![Line graph widget for Bhutan with summary fields replaced by place name and years](images/custom-metrics-11.png){style="width:550px !important" }
 
 	Alternatively, the widget summary for a single Human Modification Index layer metric would employ the following summary fields:
 
@@ -174,7 +174,7 @@ A dashboard acts as the user interface which displays the metric and associated 
 
 	a)	**Title**: The dashboard should have a name that clearly defines a thematic group for the custom metrics that are linked to the dashboard. For example, a dashboard can contain all custom metrics defined by a particular user, and therefore be called "Custom metrics by *user x*". Alternatively, a dashboard can contain metrics that are meant to be viewed for a specific place, for example, "Custom metrics for *country x*". 
 	
-	b)	**Dashboard slug**: A slug is a unique identifier for the dashboard within your workspace. You cannot have multiple dashboards within your workspace with the same slug. It should contain only letters, digits, and hyphens (“-”). You can use the **GENERATE SLUG NAME** button to generate a unique identifier based on the supplied dashboard title.
+	b)	**Dashboard slug**: A slug is a unique identifier for the dashboard within your workspace. You cannot have multiple dashboards within your workspace with the same slug. It should contain only letters, digits, and hyphens (“-”). You can use the **GENERATE A SLUG NAME** button to generate a unique identifier based on the supplied dashboard title.
 	
 	c)	**Dashboard description**: You can provide a brief description for the group of metrics here. For example, “This dashboard contains custom metrics defined by *user x*.” This field is optional, so it does not need to be filled in. 
 	
@@ -208,9 +208,15 @@ To view your custom metrics:
 
 	![Dashboard dropdown for Bhutan listing available dashboards and their workspaces](images/custom-metrics-19.png){style="width:400px !important" }
 	
-4. You can now view the custom metrics you set up for your chosen GeoTIFF layer and place. All functionalities of UNBL's default dynamic metrics are available for your custom metrics, including toggling the associated layer, viewing information, and downloading metric data in .csv, .tsv, and .json format.
+4. Custom metrics are calculated only when you ask for them. The first time a custom metric is shown for a place, its widget says *This metric has not been calculated for this place yet.* Click the **CALCULATE METRIC** button in each widget you want to view.
 
-	![Custom metric histogram for Bhutan beside its Human Modification Index layer on the map](images/custom-metrics-20.png)
+	![Bhutan custom metrics dashboard with two widgets not yet calculated and the CALCULATE METRIC button highlighted](images/custom-metrics-21.png){style="width:400px !important" }
+
+	While the calculation runs, the widget shows *Calculating metric...* with a progress bar. When it finishes, the widget shows the metric. A metric that has already been calculated for a place is shown straight away the next time you open that place.
 
 	!!! note
-		**Custom metrics are calculated only when you ask for them.** The first time a custom metric is shown for a place, its widget says *This metric has not been calculated for this place yet.* Click the **Calculate metric** button to start the calculation. While it runs, the widget shows *Calculating metric...* with a progress bar. If the calculation fails, the widget shows *Metric calculation failed*; if the request could not be sent, *Something went wrong* appears next to the button and you can try again. The standard dynamic metrics of the UNBL public platform are not affected and are calculated automatically.
+		If the calculation fails, the widget shows *Metric calculation failed*. If the request could not be sent, *Something went wrong* appears next to the button and you can try again. The standard dynamic metrics of the UNBL public platform are not affected and are calculated automatically.
+
+5. You can now view the custom metrics you set up for your chosen GeoTIFF layer and place. All functionalities of UNBL's default dynamic metrics are available for your custom metrics, including toggling the associated layer, viewing information, and downloading metric data in .csv, .tsv, and .json format.
+
+	![Custom metric histogram for Bhutan beside its Human Modification Index layer on the map](images/custom-metrics-20.png)

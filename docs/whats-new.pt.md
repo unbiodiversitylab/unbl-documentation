@@ -1,5 +1,5 @@
 ---
-source_rev: 2b08d6d588c4fd072f20fae8c4ab7654ddb3721b
+source_rev: ceb86007fb719d66a618e5100a31b5903c97bb94
 translation_status: machine
 ---
 
@@ -10,6 +10,7 @@ Alterações recentes neste guia do utilizador. Em caso de dúvidas, escreva par
 
 ## Dezembro de 2026
 
+- **Métricas personalizadas** (espaços de trabalho): clicar em **CALCULAR MÉTRICA** (CALCULATE METRIC) passa a ser um passo próprio, com uma captura de ecrã do botão, e as capturas de ecrã dos widgets mostram a vista do mapa atual. Consulte [Adicionar as suas próprias métricas personalizadas](unbl-workspaces/7_custom_metrics.md).
 - **Experimente primeiro**: um novo [exercício prático de planeamento](elsa/planning_exercise.md) no guia do ELSA permite-lhe definir por si próprio metas, pesos e um fator de penalização de fronteira numa pequena grelha, antes de utilizar a ferramenta ELSA.
 - As **informações dos conjuntos de dados** abrem-se agora dentro da legenda: passos e capturas de ecrã atualizados, e como voltar a recolhê-las. Uma nova secção explica como clicar numa forma de um conjunto de dados vetorial para ver informações sobre essa área. Consulte [Como posso encontrar mais informações sobre cada conjunto de dados?](unbl-public-platform/11_find_layer_info.md)
 - **Séries temporais**: a maioria dos conjuntos de dados de séries temporais tem agora uma linha do tempo com um botão Reproduzir na legenda, em vez de um menu suspenso de anos. Consulte [Que opções tenho para visualizar conjuntos de dados de séries temporais?](unbl-public-platform/13_time_series_data.md)
