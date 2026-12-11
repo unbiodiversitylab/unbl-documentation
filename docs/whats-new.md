@@ -5,6 +5,7 @@ Recent changes to this user guide. For questions, contact <support@unbiodiversit
 ## December 2026
 
 - **ArcGIS Pro access** (workspaces): workspace members can now connect ArcGIS Pro to the UNBL STAC catalogue and add UNBL rasters to their maps. See [Accessing UNBL Data in ArcGIS Pro (STAC)](unbl-workspaces/10_stac_arcgis_pro.md).
+- **Try It First**: a new [hands-on planning exercise](elsa/planning_exercise.md) in the ELSA guide lets you set targets, weights and a boundary penalty factor yourself on a small grid, before you use the ELSA tool.
 - **Dataset information** now opens inside the legend: updated steps and screenshots, and how to collapse it again. A new section explains how to click a shape of a vector dataset to see information about that area. See [How do I find more information about each dataset?](unbl-public-platform/11_find_layer_info.md)
 - **Time series**: most time series datasets now have a timeline with a Play button in their legend, instead of a dropdown of years. See [What options do I have to visualize time series datasets?](unbl-public-platform/13_time_series_data.md)
 - **Sort and group the dataset list**: sort datasets A–Z or Z–A, see the most recently added first, or group them by category to browse by theme. See [How do I find additional datasets for my country?](unbl-public-platform/9_find_layers.md#sort-and-group-the-dataset-list)
