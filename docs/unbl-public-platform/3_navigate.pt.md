@@ -1,3 +1,8 @@
+---
+source_rev: 2b08d6d588c4fd072f20fae8c4ab7654ddb3721b
+translation_status: machine
+---
+
 # Como navego entre o sítio Web do UN Biodiversity Lab e a aplicação de mapas?
 
 Navegar entre as duas páginas é simples:
@@ -16,13 +21,13 @@ Navegar entre as duas páginas é simples:
   </div>
 </details>
 
-1. Para regressar ao sítio Web do UN Biodiversity Lab a partir da aplicação de mapas, clique em 'VISUALIZAÇÃO DO MAPA' na barra de ferramentas do lado esquerdo e escolha 'INÍCIO' no canto superior direito do painel.
+1. Para regressar ao sítio Web do UN Biodiversity Lab a partir da aplicação de mapas, clique em **VISÃO DO MAPA** na barra de ferramentas do lado esquerdo e escolha **Início** no topo do menu.
 
 	!!! note
-		Se estiver registado no UNBL e possuir um espaço de trabalho, clique em 'ESPAÇOS DE TRABALHO' na barra de ferramentas do lado esquerdo e, em seguida, em 'INÍCIO'.
+		Se tiver sessão iniciada e for membro de um espaço de trabalho, o botão mostra **ÁREAS DE TRABALHO** em vez de **VISÃO DO MAPA**. Clique em **ÁREAS DE TRABALHO** e, em seguida, em **Início**.
 
-	![Menu 'VISUALIZAÇÃO DO MAPA' aberto sobre o mapa com 'INÍCIO' destacado](images/navigate-01.png)
+	![Menu 'VISÃO DO MAPA' aberto sobre o mapa com 'Início' destacado](images/navigate-01.png)
 
-2. Para navegar até à aplicação de mapas a partir do sítio Web do UN Biodiversity Lab, clique em 'Iniciar mapa'.
+2. Para navegar até à aplicação de mapas a partir do sítio Web do UN Biodiversity Lab, clique em **Iniciar mapa**.
 
 	![Página inicial do sítio Web do UNBL com o botão 'Iniciar mapa' destacado](images/navigate-02.png)

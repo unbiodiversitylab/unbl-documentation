@@ -1,5 +1,5 @@
 ---
-source_rev: 5ed7ccbfaec1d9b364807a23018b1bcd7ed4b57f
+source_rev: 389ad85af90df00309fb536591de90aeca3baea0
 translation_status: machine
 ---
 
@@ -60,16 +60,16 @@ Pour consulter ces indicateurs sur le UN Biodiversity Lab :
   </div>
 </details>
 
-1. Sélectionnez un pays ou une zone d'intérêt spécifique dans l'onglet ENDROITS.
+1. Sélectionnez un pays ou une zone d'intérêt spécifique dans l'onglet **LIEUX**.
 
-2. Consultez les indicateurs dans le panneau de gauche. Choisissez entre la liste des dix métriques dynamiques terrestres, la métrique marine ou les deux indicateurs principaux en cliquant sur l'option souhaitée (METRICS, MARINE METRICS ou HEADLINE INDICATORS) dans le tableau de bord affiché.
+2. Consultez les indicateurs dans le panneau de gauche. Choisissez entre la liste des dix métriques dynamiques terrestres, les deux indicateurs principaux ou les métriques marines en sélectionnant **Métriques**, **Indicateurs Phares** ou **Métriques marines** dans le menu **Tableau de bord**.
 
-3. Cliquez sur le bouton à côté d'une mesure spécifique si vous souhaitez afficher cet ensemble de données sur la carte. Cliquez à nouveau sur le bouton ou sur l'icône « Supprimer l'ensemble de données » dans la légende pour effacer l'écran.
+3. Activez le bouton ![Interrupteur activé](images/icons/toggle-on-icon.png){.inline-icon} à côté d'une mesure spécifique si vous souhaitez afficher cet ensemble de données sur la carte. Cliquez à nouveau sur le bouton ou sur l'icône de suppression de l'ensemble de données dans la légende pour effacer l'écran.
 
-	![Indicateurs de la Colombie avec le menu du tableau de bord, le bouton d'un indicateur et l'icône de suppression de la légende mis en évidence](images/dynamic-metrics1-01.png)
+	![Indicateurs de la Colombie avec le menu Tableau de bord ouvert (Métriques, Indicateurs Phares, Métriques marines), le bouton de Changement de la couverture terrestre et l'icône de suppression de la légende mis en évidence](images/dynamic-metrics1-01.png)
 
 4. Cliquez sur l'icône ![Informations](images/icons/info-icon.png){.inline-icon} pour afficher les informations relatives à l'ensemble de données. Les pages d'informations fournissent une brève description des données, des articles connexes à lire, des données brutes à télécharger (si elles sont disponibles gratuitement) et les spécifications de la licence.
 
 5. Pour télécharger les données récapitulatives de l'indicateur au format .csv, .tsv ou .json, cliquez sur l'icône en forme de flèche ![Télécharger](images/icons/download-icon.png){.inline-icon}. Vous pouvez également télécharger les données à partir des liens sources figurant sur les pages d'informations des ensembles de données.
 
-	![Indicateur de couverture terrestre mondiale avec l'icône d'informations et le menu de téléchargement CSV, TSV et JSON mis en évidence](images/dynamic-metrics1-02.png)
+	![Indicateur Couverture terrestre mondiale avec les icônes d'informations et de téléchargement mises en évidence et le menu Télécharger en tant que ouvert, proposant CSV, TSV et JSON](images/dynamic-metrics1-02.png){ width="400" }

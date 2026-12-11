@@ -12,7 +12,7 @@ Metrics are displayed on UNBL through the selection of a particular place that d
 
 ## Step 2: Upload a raster layer in GeoTIFF format
 
-To create a custom metric, it is necessary to upload a raster layer which you would like to view zonal statistics for. UNBL workspaces only support metric calculations using layers uploaded to the workspace through the 'GeoTIFF File Upload' option. For detailed steps on uploading a layer to your workspace using this option, see [‘How do I upload raster layers in GeoTIFF format?’](6_add_data.md#how-do-i-upload-raster-layers-in-geotiff-format).
+To create a custom metric, it is necessary to upload a raster layer which you would like to view zonal statistics for. UNBL workspaces only support metric calculations using layers uploaded to the workspace through the **GeoTIFF File Upload** option. For detailed steps on uploading a layer to your workspace using this option, see [‘How do I upload raster layers in GeoTIFF format?’](6_add_data.md#how-do-i-upload-raster-layers-in-geotiff-format).
 
 For a custom metric to function properly on UNBL, it is necessary to note the following technical pre-requisites for uploaded GeoTIFF layers:
 
@@ -32,59 +32,59 @@ Users wishing to configure custom metrics for vector polygon data must first con
 
 - Overlapping polygons should be resolved through pixel burn priority during rasterization - e.g., last-painted or highest-value-wins approaches;
 
-- Choose an appropriate raster resolution that considers trade-offs between minimizing edge errors through the conversion of polygon boundaries to pixels, and minimizing file size (layers uploaded to your UNBL workspace using the 'GeoTIFF File Upload' option cannot be larger than 1000MB). 
+- Choose an appropriate raster resolution that considers trade-offs between minimizing edge errors through the conversion of polygon boundaries to pixels, and minimizing file size (layers uploaded to your UNBL workspace using the **GeoTIFF File Upload** option cannot be larger than 1000MB). 
 	
 ## Step 3: Create a metric
 
 Creating a metric involves choosing which GeoTIFF layers in the workspace should be used to calculate zonal statistics for the metric. To create a metric:
 
-1.	Click on the ‘Home’ button in the admin page for your workspace to expand the dropdown menu. Select ‘Metrics’.
+1.	Click on the **Home** button in the admin page for your workspace to expand the dropdown menu. Select **Metrics**.
 
-2.	Click on the ‘CREATE NEW METRIC’ button that appears.
+2.	Click on the **CREATE NEW METRIC** button that appears.
 
 	![Metrics selected in the admin dropdown menu with the CREATE NEW METRIC button highlighted](images/custom-metrics-01.png)
 	
 3.	In the new metric page, fill in the following information:
 
-	a) *Title*: The name of your metric. This should describe what the dataset you are configuring the metric for shows. It can be the same as the uploaded GeoTIFF layer which you are configuring the metric for.
+	a) **Title**: The name of your metric. This should describe what the dataset you are configuring the metric for shows. It can be the same as the uploaded GeoTIFF layer which you are configuring the metric for.
 	
-	b) *Metric slug*: A slug is a unique identifier for the metric within your workspace. You cannot have multiple metrics within your workspace with the same slug. It should contain only letters, digits, and hyphens (“-”). You can use the ‘GENERATE SLUG NAME’ button to generate a unique identifier based on the supplied metric title.
+	b) **Metric slug**: A slug is a unique identifier for the metric within your workspace. You cannot have multiple metrics within your workspace with the same slug. It should contain only letters, digits, and hyphens (“-”). You can use the **GENERATE SLUG NAME** button to generate a unique identifier based on the supplied metric title.
 	
-	c) *Metric data source(s)*: Choose a GeoTIFF layer uploaded to your workspace from the drop-down list. For custom metrics showing change over time, you have the option to select multiple GeoTIFF layers using the 'ADD ADDITIONAL DATA SOURCE' button. Select this option only if you have a series of GeoTIFF layers with a consistent attribute schema, such as min/max values for continuous data, or category definitions (i.e., a legend configuration) for categorical data.
+	c) **Metric data source(s)**: Choose a GeoTIFF layer uploaded to your workspace from the drop-down list. For custom metrics showing change over time, you have the option to select multiple GeoTIFF layers using the **ADD ADDITIONAL DATA SOURCE** button. Select this option only if you have a series of GeoTIFF layers with a consistent attribute schema, such as min/max values for continuous data, or category definitions (i.e., a legend configuration) for categorical data.
 	
-	d) *Histogram bins*: This option appears as a mandatory field if you selected a GeoTIFF layer with a continuous data category. The metric will use a histogram to compute zonal statistics for continuous data layers. Therefore, it is necessary to specify the number of bins that the computed histogram for the continuous data layer will have. Bins are also known as intervals. They divide the range of numerical data stored in the GeoTIFF layer into groups of equal width. Choose a number that creates an adequate number of data intervals for the range and spread of your data. In most cases, between 5 and 20 bins is optimal, but it depends on the specific data range.
+	d) **Histogram bins**: This option appears as a mandatory field if you selected a GeoTIFF layer with a continuous data category. The metric will use a histogram to compute zonal statistics for continuous data layers. Therefore, it is necessary to specify the number of bins that the computed histogram for the continuous data layer will have. Bins are also known as intervals. They divide the range of numerical data stored in the GeoTIFF layer into groups of equal width. Choose a number that creates an adequate number of data intervals for the range and spread of your data. In most cases, between 5 and 20 bins is optimal, but it depends on the specific data range.
 	
-	e) *Calculate for place types (optional)*: You can optionally select the type of place your custom metric should display statistics for. This is useful, for example, for a metric showing coastal eutrophication which only covers places in the marine category. However, if the data layer for the metric is not designed to be confined to a specific area, this field should be left empty.
+	e) **Calculate for place types (optional)**: You can optionally select the type of place your custom metric should display statistics for. This is useful, for example, for a metric showing coastal eutrophication which only covers places in the marine category. However, if the data layer for the metric is not designed to be confined to a specific area, this field should be left empty.
 	
-	f)	Once all parameters have been specified, the ‘SAVE AND VIEW DETAILS’ button will light up blue, provided that all the entered information is valid. Click on this button to configure the metric to your workspace.
+	f)	Once all parameters have been specified, the **SAVE AND VIEW DETAILS** button will light up blue, provided that all the entered information is valid. Click on this button to configure the metric to your workspace.
 	
 	![New metric page with title, slug, layer data source and histogram bins filled in](images/custom-metrics-02.png)
 
-4. In the edit metric page that appears, toggle the 'Published' button on to publish the metric.
+4. In the edit metric page that appears, toggle the **Published** button on ![Toggle on](images/icons/toggle-on.png){.inline-icon} to publish the metric.
 	
 ## Step 4: Create a widget
 
 Once the custom metric has been configured, it is necessary to create a widget for the configured metric. The widget configures how the metric data will be visualized, and what information it will show, in the UNBL map view. To create a widget:
 
-1.	Click on the ‘Home’ button in the admin page for your workspace to expand the dropdown menu. Select ‘Widgets’.
+1.	Click on the **Home** button in the admin page for your workspace to expand the dropdown menu. Select **Widgets**.
 
-2.	Click on the ‘CREATE NEW WIDGET’ button that appears.
+2.	Click on the **CREATE NEW WIDGET** button that appears.
 
 	![Widgets selected in the admin dropdown menu with the CREATE NEW WIDGET button highlighted](images/custom-metrics-03.png)
 	
 3. In the new widget page, fill in the following information:
 
-	a) *Title*: Ideally, the widget name should be the same as the name of the metric configured in Step 3. This clearly associates the widget to its metric.
+	a) **Title**: Ideally, the widget name should be the same as the name of the metric configured in Step 3. This clearly associates the widget to its metric.
 	
-	b) *Widget slug*: A slug is a unique identifier for the widget within your workspace. It should contain only letters, digits, and hyphens (“-”). You can use the ‘GENERATE SLUG NAME’ button to generate a unique identifier based on the supplied metric title. Ideally, the widget slug should match the metric slug from Step 3.
+	b) **Widget slug**: A slug is a unique identifier for the widget within your workspace. It should contain only letters, digits, and hyphens (“-”). You can use the **GENERATE SLUG NAME** button to generate a unique identifier based on the supplied metric title. Ideally, the widget slug should match the metric slug from Step 3.
 	
-	c) *Description (optional)*: Create a short description for your widget. This should be a general description of the data your metric is showing on UNBL. This field is optional, so it does not need to be filled in. 
+	c) **Description (optional)**: Create a short description for your widget. This should be a general description of the data your metric is showing on UNBL. This field is optional, so it does not need to be filled in. 
 	
-	d) *Metric*: Choose the metric created in step 3 to be associated with the widget.
+	d) **Metric**: Choose the metric created in step 3 to be associated with the widget.
 	
-	e) *Widget Layer(s)*: This field specifies the data layer that can be visualized in the UNBL map view alongside the metric. It is automatically populated with the GeoTIFF layer that is associated with your chosen metric. It is possible to choose additional layers for inclusion from the drop-down menu. However, this is not recommended, unless additional layers exist in the workspace which are not used to calculate the metric but are still useful for adding contextual geospatial information. 
+	e) **Widget Layer(s)**: This field specifies the data layer that can be visualized in the UNBL map view alongside the metric. It is automatically populated with the GeoTIFF layer that is associated with your chosen metric. It is possible to choose additional layers for inclusion from the drop-down menu. However, this is not recommended, unless additional layers exist in the workspace which are not used to calculate the metric but are still useful for adding contextual geospatial information. 
 	
-	f) *Widget Chart*: This determines what chart type will be used to visualize the metric statistics for your place. The table below gives an outline of the chart types that are available based on the widget type, which is automatically detected based on whether a) the GeoTIFF layer shows categorical data (discrete classes) or continuous data (range of numerical values), and b) whether a single layer has been chosen for the metric, or multiple layers (time series metric).
+	f) **Widget Chart**: This determines what chart type will be used to visualize the metric statistics for your place. The table below gives an outline of the chart types that are available based on the widget type, which is automatically detected based on whether a) the GeoTIFF layer shows categorical data (discrete classes) or continuous data (range of numerical values), and b) whether a single layer has been chosen for the metric, or multiple layers (time series metric).
 	
 	<div style="display: flex; justify-content: center;">
 	<table style="border-collapse: collapse;">
@@ -118,7 +118,7 @@ Once the custom metric has been configured, it is necessary to create a widget f
 	| Bar chart | Displays each categorical class as a bar, with the x-axis displaying the measured data, and the y-axis displaying the measured area in km<sup>2</sup> of the area of interest.
 	| Line graph | Plots the variation in the mean between different continuous datasets in a time series metric. The x-axis displays time, and the y-axis displays the measured mean value of each dataset.
 
-	f)i)	*Widget summary (optional)*: This creates a summary of key metric statistics that will be displayed by the widget. The list of available summary fields provides parameters that can be used within the summary text. An example of a widget summary for a time series metric using three layers showing the Human Modification Index over three time periods is shown below.
+	f)i)	**Widget summary (optional)**: This creates a summary of key metric statistics that will be displayed by the widget. The list of available summary fields provides parameters that can be used within the summary text. An example of a widget summary for a time series metric using three layers showing the Human Modification Index over three time periods is shown below.
 	
 	![Widget settings with three time series layers and a summary using available summary fields](images/custom-metrics-10.png)
 	
@@ -138,66 +138,66 @@ Once the custom metric has been configured, it is necessary to create a widget f
 		
 	![Histogram widget for Bhutan with a summary stating mapped area and mean HMI score](images/custom-metrics-12.png){style="width:550px !important" }
 	
-	f)ii) For metrics created using a categorical layer, an additional toggle option is available called *Use layer categories*. 
+	f)ii) For metrics created using a categorical layer, an additional toggle option is available called **Use layer categories**. 
 	
-	The option is toggled on by default and specifies that the categorical widget chart should use the same layer categories as those configured in the associated raster layer on UNBL. Should users wish to use widget chart categories that are different from those specified in the associated raster layer (e.g., to collate categories in the original layer into a simplified grouping of categories), they should toggle the *Use layer categories* option off. This will prompt the user to specify an exhaustive list of categories that should be used in the chart, with each category requiring the following parameters to be filled in:
+	The option is toggled on by default and specifies that the categorical widget chart should use the same layer categories as those configured in the associated raster layer on UNBL. Should users wish to use widget chart categories that are different from those specified in the associated raster layer (e.g., to collate categories in the original layer into a simplified grouping of categories), they should toggle the **Use layer categories** option off ![Toggle off](images/icons/toggle-off.png){.inline-icon}. This will prompt the user to specify an exhaustive list of categories that should be used in the chart, with each category requiring the following parameters to be filled in:
 	
-	- *Label*: The name of the category
+	- **Label**: The name of the category
 	
-	- *Colour*: A colour picker for choosing the colour that should be used to display the associated category in the widget chart
+	- **Colour**: A colour picker for choosing the colour that should be used to display the associated category in the widget chart
 	
-	- *Values*: Unique number(s) in the underlying data layer that denote the configured category. The user can specify more than one number to fall under the same category.
+	- **Values**: Unique number(s) in the underlying data layer that denote the configured category. The user can specify more than one number to fall under the same category.
 
 	![Use layer categories toggle switched off, with custom category labels, colours and values](images/custom-metrics-13.png)
 	
-	g)	*X-Axis Label (optional)*: For metric types with histogram, line graph, or area graph charts, it is possible to specify a label for the x-axis. The label should be of the data variable being shown. This field is optional, so it does not need to be filled in.
+	g)	**X-Axis Label (optional)**: For metric types with histogram, line graph, or area graph charts, it is possible to specify a label for the x-axis. The label should be of the data variable being shown. This field is optional, so it does not need to be filled in.
 	
-	h)	*X-Axis Unit (optional)*: For metric types with histogram, line graph, or area graph charts, it is possible to specify the units of the data variable. This field is optional, so it can be left blank. 
+	h)	**X-Axis Unit (optional)**: For metric types with histogram, line graph, or area graph charts, it is possible to specify the units of the data variable. This field is optional, so it can be left blank. 
 	
-	i)	Once all parameters have been specified, the ‘SAVE AND VIEW DETAILS’ button will light up blue, provided that all the entered information is valid. Click on this button to create the widget.
+	i)	Once all parameters have been specified, the **SAVE AND VIEW DETAILS** button will light up blue, provided that all the entered information is valid. Click on this button to create the widget.
 	
 	![Completed New Widget page with X-Axis Label filled in and SAVE AND VIEW DETAILS button](images/custom-metrics-14.png)
 	
-4. In the edit widget page that appears, toggle the 'Published' button on to publish the widget.
+4. In the edit widget page that appears, toggle the **Published** button on ![Toggle on](images/icons/toggle-on.png){.inline-icon} to publish the widget.
 
 ## Step 5: Create a dashboard
 
 A dashboard acts as the user interface which displays the metric and associated widget in the UNBL map view when selecting a place to view metrics for. It is important to note that users can create as many metrics and widgets as they want, but they can all be placed within the same dashboard. Therefore, it is necessary to create only one dashboard for all metrics which a user may want to configure. If your workspace does not already contain a dashboard, follow these steps to create one:
 
-1.	Click on the ‘Home’ button in the admin page for your workspace to expand the dropdown menu. Select ‘Dashboards’.
+1.	Click on the **Home** button in the admin page for your workspace to expand the dropdown menu. Select **Dashboards**.
 
-2.	Click on the ‘CREATE NEW DASHBOARD’ button that appears.
+2.	Click on the **CREATE NEW DASHBOARD** button that appears.
 
 	![Dashboards selected in the admin dropdown menu with the CREATE NEW DASHBOARD button highlighted](images/custom-metrics-15.png)
 	
 3. In the new dashboard page, fill in the following information:
 
-	a)	*Title*: The dashboard should have a name that clearly defines a thematic group for the custom metrics that are linked to the dashboard. For example, a dashboard can contain all custom metrics defined by a particular user, and therefore be called "Custom metrics by *user x*". Alternatively, a dashboard can contain metrics that are meant to be viewed for a specific place, for example, "Custom metrics for *country x*". 
+	a)	**Title**: The dashboard should have a name that clearly defines a thematic group for the custom metrics that are linked to the dashboard. For example, a dashboard can contain all custom metrics defined by a particular user, and therefore be called "Custom metrics by *user x*". Alternatively, a dashboard can contain metrics that are meant to be viewed for a specific place, for example, "Custom metrics for *country x*". 
 	
-	b)	*Dashboard slug*: A slug is a unique identifier for the dashboard within your workspace. You cannot have multiple dashboards within your workspace with the same slug. It should contain only letters, digits, and hyphens (“-”). You can use the ‘GENERATE SLUG NAME’ button to generate a unique identifier based on the supplied dashboard title.
+	b)	**Dashboard slug**: A slug is a unique identifier for the dashboard within your workspace. You cannot have multiple dashboards within your workspace with the same slug. It should contain only letters, digits, and hyphens (“-”). You can use the **GENERATE SLUG NAME** button to generate a unique identifier based on the supplied dashboard title.
 	
-	c)	*Dashboard description*: You can provide a brief description for the group of metrics here. For example, “This dashboard contains custom metrics defined by *user x*.” This field is optional, so it does not need to be filled in. 
+	c)	**Dashboard description**: You can provide a brief description for the group of metrics here. For example, “This dashboard contains custom metrics defined by *user x*.” This field is optional, so it does not need to be filled in. 
 	
-	d)	*Included Widgets*: Choose the widget(s) to include in this dashboard.
+	d)	**Included Widgets**: Choose the widget(s) to include in this dashboard.
 	
-	e)	Once all parameters have been specified, the ‘SAVE AND VIEW DETAILS’ button will light up blue, provided that all the entered information is valid. Click on this button to create the dashboard.
+	e)	Once all parameters have been specified, the **SAVE AND VIEW DETAILS** button will light up blue, provided that all the entered information is valid. Click on this button to create the dashboard.
 	
 	![New dashboard page with title, slug, description and one included widget filled in](images/custom-metrics-16.png)
 	
-4. In the edit dashboard page that appears, toggle the 'Published' button on to publish the dashboard.
+4. In the edit dashboard page that appears, toggle the **Published** button on ![Toggle on](images/icons/toggle-on.png){.inline-icon} to publish the dashboard.
 
 !!! note
-	If you already have an existing dashboard, and want to add newly configured widgets to it, you can edit your existing dashboard and add included widgets by clicking on the pen icon for the dashboard in the list of dashboard entries that appear in the admin page after choosing 'Dashboards' from the drop-down menu.
+	If you already have an existing dashboard, and want to add newly configured widgets to it, you can edit your existing dashboard and add included widgets by clicking on the pen icon for the dashboard in the list of dashboard entries that appear in the admin page after choosing **Dashboards** from the drop-down menu.
 
 ## Viewing dashboards and widgets
 
 To view your custom metrics:
 
-1. In the UNBL map view, make sure your workspace is toggled on.
+1. In the UNBL map view, make sure your workspace is toggled on ![Toggle on](images/icons/toggle-on.png){.inline-icon}.
 
 	![Workspaces menu in the map view with a workspace toggle highlighted and switched on](images/custom-metrics-17.png){style="width:600px !important" }
 	
-2. Select the place you want to view custom metrics for from the 'PLACES' tab. 
+2. Select the place you want to view custom metrics for from the **PLACES** tab. 
 
 	![PLACES tab search for Bhutan filtered by the Country place type](images/custom-metrics-18.png){style="width:400px !important" }
 	

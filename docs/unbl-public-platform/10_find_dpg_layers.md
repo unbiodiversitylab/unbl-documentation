@@ -16,21 +16,21 @@ The UN Biodiversity Lab is certified as a Digital Public Good (DPG) platform by 
   </div>
 </details>
 
-1.	Click on the 'DATASETS' tab icon.
+1.	Click on the **DATASETS** tab.
 
-2.	Click to expand the filters.
+2.	Click on **FILTERS** ![Filters](images/icons/filter-icon.png){.inline-icon} to expand the filters.
 
-3.	In filters, click to expand the dataset tags. Then, select “DPG Open Data”.
+3.	In filters, click to expand the **Dataset tags** dropdown. Then, select **DPG Open Data**.
 
-	![Dataset tags dropdown open with the DPG Open Data tag highlighted](images/find-dpg-layers-01.png)
+	![Dataset tags list open, with the dropdown arrow and the DPG Open Data tag highlighted](images/find-dpg-layers-01.png)
 	
-4.	Collapse the 'FILTERS' list and view the list of DPG Open Data on UNBL.
+4.	To narrow the list, you can also select a dataset category, such as **Agriculture**. Collapse the **FILTERS** list and view the list of DPG Open Data on UNBL. To remove all filters, click **CLEAR** next to **FILTERS**.
 
-5.	Click the toggle button to the right of the dataset name to load dataset of interest to the map. 
+5.	Click the toggle button on ![Toggle on](images/icons/toggle-on-icon.png){.inline-icon} to the right of the dataset name to load dataset of interest to the map. 
 
 6.	Click the toggle button again or click the **X** icon in the dataset legend to remove this dataset.
 
-	![Crop Suitability layer on Colombia with DPG Open Data filter and legend X icon highlighted](images/find-dpg-layers-02.png)
+	![Increase in Soil Organic Carbon (SOC) on Croplands dataset on Colombia, with the FILTERS (2) CLEAR button, the DPG Open Data tag, the Agriculture category and the legend X icon highlighted](images/find-dpg-layers-02.png)
 
 
 

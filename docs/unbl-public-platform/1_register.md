@@ -17,11 +17,11 @@ Before you begin exploring the maps, register for the UN Biodiversity Lab.
   </div>
 </details>
 
-1. Click the 'Launch map' button on the [UN Biodiversity Lab](https://unbiodiversitylab.org/) website.
+1. Click the **Launch map** button on the [UN Biodiversity Lab](https://unbiodiversitylab.org/) website.
 
 	![UNBL website home page with 'Launch map' highlighted in the top menu](images/register-01.png)
 
-2. Once this has loaded, select the account icon in the top right-hand corner and choose 'sign in'. In the loaded page then choose 'sign up'. Enter your email, set your password, name, country, institution/organization, and organization type to sign up.
+2. Once this has loaded, select the account icon ![Account](images/icons/account-icon.png){.inline-icon} in the top right-hand corner and choose **sign in**. In the loaded page then choose **sign up**. Enter your email, set your password, name, country, institution/organization, and organization type to sign up.
 
 	![Map app with the account icon highlighted in the top right corner](images/register-02.png)
 
@@ -35,7 +35,7 @@ Before you begin exploring the maps, register for the UN Biodiversity Lab.
 
 	![Sign In form with email and password fields and SIGN IN button](images/register-05.png)
 
-5. You can log out at any time by clicking on your user icon and selecting 'Sign Out'.
+5. You can log out at any time by clicking on your user icon and selecting **Sign Out**.
 
 	![Map app with the user icon highlighted in the top right corner](images/register-06.png)
 	![Account menu with 'sign out' highlighted below the user name](images/register-07.png)

@@ -18,10 +18,10 @@ The UN Biodiversity Lab can help you to navigate to a specific area of interest 
 
 To search for an area of interest, you can either:
 
-1. Click on the 'PLACES' tab, type the name of the country or jurisdiction you want to view into the search box, and select the desired result in the search result list.    
+1. Click on the **PLACES** tab, type the name of the country or jurisdiction you want to view into the search box, and select the desired result in the search result list.    
 
 	**OR**
 
-2. Click on the 'PLACES' tab, click to expand the filters box, and select your filter of interest. You then can select the desired place from the search result list. 
+2. Click on the **PLACES** tab, click on **FILTERS** ![Filters](images/icons/filter-icon.png){.inline-icon} to expand the filters box, and select your filter of interest. You then can select the desired place from the search result list. 
 
-![PLACES tab with the search box, FILTERS and Place type options highlighted](images/find-country-01.png)
+![PLACES tab open, with the tab, the search box, FILTERS and the Place type options highlighted](images/find-country-01.png)

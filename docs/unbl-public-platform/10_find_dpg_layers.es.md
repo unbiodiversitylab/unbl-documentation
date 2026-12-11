@@ -1,3 +1,8 @@
+---
+source_rev: 2b08d6d588c4fd072f20fae8c4ab7654ddb3721b
+translation_status: machine
+---
+
 # ¿Cómo puedo encontrar los conjuntos de datos abiertos de Digital Public Good (DPG)?
 
 El UN Biodiversity Lab está certificado como plataforma de bienes públicos digitales (DPG) por la Alianza de Bienes Públicos Digitales. Ofrece a los responsables políticos nuevas formas de interactuar con datos espaciales de alta calidad. Puede ver los conjuntos de datos espaciales reconocidos como datos abiertos DPG a escala mundial o dentro de un área de interés.
@@ -16,18 +21,18 @@ El UN Biodiversity Lab está certificado como plataforma de bienes públicos dig
   </div>
 </details>
 
-1. Haga clic en el icono «CONJUNTOS DE DATOS».
+1. Haga clic en la pestaña **DATOS**.
 
-2. Haga clic para expandir los filtros.
+2. Haga clic en **FILTROS** ![Filtros](images/icons/filter-icon.png){.inline-icon} para expandir los filtros.
 
-3. En los filtros, haga clic para ampliar las etiquetas del conjunto de datos. A continuación, seleccione «Datos abiertos DPG».
+3. En los filtros, haga clic para expandir el menú desplegable **Etiquetas del conjunto de datos**. A continuación, seleccione **DPG Open Data**.
 
-	![Menú desplegable de etiquetas abierto con la etiqueta «Datos abiertos DPG» resaltada](images/find-dpg-layers-01.png)
+	![Lista de etiquetas abierta, con la flecha del desplegable y la etiqueta «DPG Open Data» resaltadas](images/find-dpg-layers-01.png)
 	
-4. Contraiga la lista «FILTROS» y vea la lista de datos abiertos DPG en UNBL.
+4. Para acotar la lista, también puede seleccionar una categoría de conjunto de datos, como **Agricultura**. Contraiga la lista **FILTROS** y vea la lista de datos abiertos DPG en UNBL. Para quitar todos los filtros, haga clic en **BORRAR** junto a **FILTROS**.
 
-5. Haga clic en el botón de activación situado a la derecha del nombre del conjunto de datos para cargar el conjunto de datos de interés en el mapa.
+5. Active el botón ![Interruptor activado](images/icons/toggle-on-icon.png){.inline-icon} situado a la derecha del nombre del conjunto de datos para cargar el conjunto de datos de interés en el mapa.
 
-6. Haga clic de nuevo en el botón de activación o haga clic en el icono X de la leyenda para eliminar este conjunto de datos.
+6. Haga clic de nuevo en el botón de activación o haga clic en el icono **X** de la leyenda para eliminar este conjunto de datos.
 
-	![Capa Crop Suitability sobre Colombia con el filtro «Datos abiertos DPG» y el icono X de la leyenda resaltados](images/find-dpg-layers-02.png)
+	![Conjunto de datos «Aumento del carbono orgánico en el suelo (SOC)» sobre Colombia, con el botón «(2) BORRAR» de «FILTROS», la etiqueta «DPG Open Data», la categoría «Agricultura» y el icono X de la leyenda resaltados](images/find-dpg-layers-02.png)

@@ -19,6 +19,34 @@ Add an entry under **Unreleased** in the same PR as your change. Group entries a
   as a separate language (#43).
 
 ### Content
+- House style: UI labels are now written in bold without quote marks (CONTRIBUTING.md).
+  Applied to every page in all five languages, except Add your own geospatial data to
+  your workspace, which follows once its open PRs (#69, #70) merge.
+- Public platform screenshots retaken from the current map app on ten pages (13
+  screenshots, all five languages): navigation, language, map view, registration,
+  find a country, dynamic metrics, find datasets (figure 2), DPG open data, clip and
+  export, and download global datasets. Steps and alt text updated to match (Dashboard
+  menu order, dataset information in the legend, the clip and export panel's child
+  layer list, the DPG open data steps' category and CLEAR options, translated controls
+  named as the app shows them), and new account and filter icons in the text where the
+  steps mention them (the filter icon also on the find a country, find datasets,
+  dataset information, time series and workspace viewing pages). The base map page is
+  renamed "How do I show or hide place labels and roads, or switch to 3D Globe or
+  satellite view?", and a new figure 2 under the Roads step shows the dark base map with
+  roads switched on at zoom level 7 (all five languages).
+- Toggle icons beside the steps that use a toggle (all five languages). Steps now say to
+  click or press the toggle button on, followed by the switched-on icon (find datasets,
+  DPG open data, dynamic metrics, time series, workspace viewing, add places, custom
+  metrics, and ELSA's editing, heatmap and download pages). The switched-off icon marks
+  a dataset that isn't loaded yet (dataset information) and switching Use layer
+  categories off (custom metrics).
+- Translated pages name controls as the app shows them: the account page (Spanish,
+  French, Portuguese, Russian) and the workspace viewing, admin, user management and add
+  places pages (Spanish, French, Russian), including role names and place types. The
+  user management and add places pages match the current admin app in all five
+  languages (the Add users to … field with one role, VIEW AND EDIT SHAPE, the DRAW ON
+  MAP tab and the Dashboard menu). The navigation note says when the button reads
+  WORKSPACES, and the Spanish account screenshots are back in order.
 - Customize dataset views: new legend screenshot in all five languages (now with a
   Portuguese one), with alt text naming the layers shown; information, opacity, show and
   hide icons retaken from the current legend (the show icon is no longer squashed).

@@ -1,5 +1,5 @@
 ---
-source_rev: 84de361b4bb37116d7f5388c69d43eb4d5bb4e9d
+source_rev: 4256ee148360a9deaf40a5fe3ca3050a584f87dd
 translation_status: machine
 ---
 # Como altero o idioma?
@@ -20,7 +20,7 @@ O UN Biodiversity Lab está atualmente disponível em **inglês**, **francês**,
   </div>
 </details>
 
-Para alterar o idioma, clique no ícone da conta no canto direito do mapa e clique novamente para selecionar o idioma da sua preferência no menu pendente. Pode alterar o idioma no sítio Web do UN Biodiversity Lab ou na aplicação de mapa.
+Para alterar o idioma, clique no ícone da conta ![Conta](images/icons/account-icon.png){.inline-icon} no canto superior direito do mapa, depois clique em **Idioma** e selecione o idioma da sua preferência na lista. Pode alterar o idioma no sítio Web do UN Biodiversity Lab ou na aplicação de mapa.
 
-![Menu da conta aberto sobre o mapa com o menu pendente de idioma destacado](images/language-01.png)
+![Menu da conta aberto sobre o mapa, com 'Entrar', 'Opções de cookies' e 'Idioma', e 'Idioma' destacado](images/language-01.png)
 

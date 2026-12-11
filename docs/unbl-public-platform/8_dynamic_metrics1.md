@@ -55,16 +55,16 @@ To view these metrics on UN Biodiversity Lab:
   </div>
 </details>
 
-1.	Select a specific country or area of interest in the 'PLACES' tab.
+1.	Select a specific country or area of interest in the **PLACES** tab.
 
-2.	Review the metrics in the left panel. Choose between a list of the ten terrestrial dynamic metrics, marine metric, or two headline indicators by clicking and selecting the preferred option - 'Metrics', 'Marine metrics', 'Headline indicators' - from the displayed dashboard.
+2.	Review the metrics in the left panel. Choose between a list of the ten terrestrial dynamic metrics, two headline indicators or marine metrics by selecting **Metrics**, **Headline Indicators** or **Marine metrics** from the **Dashboard** menu.
 
-3.	Click on the toggle button next to any specific metric if you want to view this dataset on the map. Click on the toggle button again or the remove dataset icon on the legend to clear the screen. 
+3.	Click the toggle button on ![Toggle on](images/icons/toggle-on-icon.png){.inline-icon} next to any specific metric if you want to view this dataset on the map. Click on the toggle button again or the remove dataset icon on the legend to clear the screen. 
 
-	![Colombia metrics with Dashboard menu, a metric toggle and legend remove icon highlighted](images/dynamic-metrics1-01.png)
+	![Colombia metrics with the Dashboard menu open (Metrics, Headline Indicators, Marine metrics), the Land Cover Change toggle and the legend remove icon highlighted](images/dynamic-metrics1-01.png)
 	
 4.  Click on the ![Information](images/icons/info-icon.png){.inline-icon} icon to view dataset info. The info pages provide a brief description of the data, related paper to read, raw data to download (if freely available) and licence specifications.  
 
 5.	To download summary data for the metric in .csv, .tsv or .json format, click on the arrow icon ![Download](images/icons/download-icon.png){.inline-icon}. You can also download the data from source links on the datasets’ info pages.  
 
-	![Global Land Cover metric with info icon and CSV, TSV, JSON download menu highlighted](images/dynamic-metrics1-02.png)
+	![Global Land Cover metric with the info and download icons highlighted and the 'Download as' menu open, offering CSV, TSV and JSON](images/dynamic-metrics1-02.png){ width="400" }

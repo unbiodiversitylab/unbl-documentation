@@ -1,5 +1,5 @@
 ---
-source_rev: 84de361b4bb37116d7f5388c69d43eb4d5bb4e9d
+source_rev: 050e116044ed36e49bf248d0e634a6c453b367db
 translation_status: machine
 ---
 
@@ -27,15 +27,15 @@ Os utilizadores registados no UN Biodiversity Lab podem:
 
 Para o fazer:
 
-1.	Clique no separador 'LOCAIS' e selecione os seus locais de interesse.
+1.	Clique no separador **LOCAIS** e selecione os seus locais de interesse.
 
-2.	Clique no ícone ![Mais opções (três pontos)](images/icons/ellipsis-icon.png){.inline-icon} à direita do nome do país e clique em «Descarregar GeoJSON» para descarregar o ficheiro de limites da sua área de interesse, ou clique em «Recortar e exportar camadas» se pretender recortar e descarregar um conjunto de dados específico. Se escolher a última opção, siga os passos adicionais 3 a 6 descritos abaixo.
+2.	Clique no ícone ![Mais opções (três pontos)](images/icons/ellipsis-icon.png){.inline-icon} à direita do nome do país e clique em **Baixar GeoJSON** para descarregar o ficheiro de limites da sua área de interesse, ou clique em **Recortar e Exportar Camadas** se pretender recortar e descarregar um conjunto de dados específico. Se escolher a última opção, siga os passos adicionais 3 a 6 descritos abaixo.
 
-	![Menu do local Colômbia aberto, com 'Recortar e exportar camadas' e 'Descarregar GeoJSON'](images/clip-export-01.png)
+	![Página do local Colômbia com o menu de três pontos aberto e destacado, com 'Recortar e Exportar Camadas' e 'Baixar GeoJSON'](images/clip-export-01.png)
 
-3.  Escreva o nome ou selecione os dados que pretende descarregar. Se os dados contiverem camadas de vários anos, selecione o ano que pretende descarregar. Tem a opção de descarregar as camadas recortadas em formato raster GeoTIFF ou em formato de ficheiro de imagem PNG.
+3.  Escreva o nome do conjunto de dados que pretende descarregar ou selecione-o na lista **Selecione a camada para download**. Se o conjunto de dados contiver várias camadas, por exemplo uma por ano, selecione a que pretende descarregar na segunda lista, **Selecione a camada secundária de** seguido do nome do conjunto de dados. Alguns conjuntos de dados não podem ser descarregados devido a restrições do fornecedor ou da licença. Tem a opção de descarregar as camadas recortadas em formato raster GeoTIFF ou em formato de ficheiro de imagem PNG.
 
-4. Clique em descarregar.
+4. Clique em **BAIXAR**.
 
 	- A fonte de dados selecionada será recortada para a caixa delimitadora em torno do país.
 
@@ -44,7 +44,7 @@ Para o fazer:
 	!!! note
 		Se estiver a descarregar GeoTIFFs, estes são dados brutos e não incluem informações de estilo.
 
-	![Painel de recorte e exportação com a seleção de camada, o formato PNG ou GeoTIFF e 'descarregar' destacados](images/clip-export-02.png)
+	![Painel de recorte e exportação da Colômbia com 'Densidade de Carbono da Biomassa Acima e Subterrânea 2010' e a camada secundária 'Densidade de Carbono da Biomassa Acima do Solo 2010' selecionadas e visíveis no mapa; as duas listas de camadas, PNG ou GeoTIFF e 'BAIXAR' destacados](images/clip-export-02.png)
 
 5.	Aceda ao ficheiro comprimido .zip descarregado na sua pasta de transferências assim que a transferência estiver concluída.
 

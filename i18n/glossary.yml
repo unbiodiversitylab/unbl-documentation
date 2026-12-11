@@ -31,12 +31,6 @@ do_not_translate:
   - term: DPG
     note: Keep the acronym; translate the expansion "Digital Public Good" (see below).
   - term: GeoTIFF
-  - term: UI labels shown in capitals
-    note: >-
-      Buttons and menu labels as they appear in the interface ('PLACES',
-      'NEW ANALYSIS RUN', 'CREATE NEW METRIC') stay in English because the
-      interface may show them in English. Add a translation in brackets the
-      first time on a page, e.g. FR: « NEW ANALYSIS RUN » (NOUVELLE ANALYSE).
   - term: Markdown and MkDocs syntax
     note: "!!! note, {#fig-id}, image paths, URLs, anchors (#...), file names."
 
@@ -205,5 +199,17 @@ style:
     European Portuguese (decided Nov 2026, issue #42): descarregar, ficheiro,
     utilizador, ecrã, separador, registar, gerir, planeamento, monitorização,
     contacto, equipa, partilhar; "estar a + infinitivo"; enclitic pronouns.
+    UI labels are the exception (see ui_labels).
+  ui_labels: >-
+    Write UI labels (anything the reader clicks, selects or looks for on
+    screen) as the app shows them in that language, in bold without quote
+    marks: FR the **LIEUX** tab. The app's labels win, so PT pages use its
+    Brazilian ones in European Portuguese text: "Clique em **BAIXAR** para
+    descarregar o ficheiro". Where the app shows English (some admin-app
+    strings aren't translated), keep the English label and add a translation
+    in brackets the first time on the page: FR **Themes** (Thèmes), a heading
+    in the admin app's ELSA analysis form.
+    Quote marks only for quoted text such as an app message; `code` for values
+    to type; alt text, page headings and link text stay plain.
   headings: Keep the same heading levels as English. Translate heading text.
   numbers: Use the target language's decimal separator in running text, but not inside code or file names.

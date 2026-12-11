@@ -15,7 +15,7 @@ You can review planning feature representation by clicking the ![Information](im
 <figcaption>Figure 19. Feature representation info box</figcaption>
 </figure>
 
-You can alternatively save this same information to your local computer by clicking on the ![More options (three dots)](images/icons/ellipsis-icon.png){.inline-icon} button next to the entry of your analysis run and then clicking on ‘Download CSV’ or ‘Download JSON’, depending on the format you desire. You can additionally click on ‘Download Excel summary’ to download a more comprehensive information sheet which shows data descriptions and metadata for each planning feature, descriptions of policy targets used for the analysis, and ELSA analysis resources alongside the representation scores.  
+You can alternatively save this same information to your local computer by clicking on the ![More options (three dots)](images/icons/ellipsis-icon.png){.inline-icon} button next to the entry of your analysis run and then clicking on **Download CSV** or **Download JSON**, depending on the format you desire. You can additionally click on **Download Excel summary** to download a more comprehensive information sheet which shows data descriptions and metadata for each planning feature, descriptions of policy targets used for the analysis, and ELSA analysis resources alongside the representation scores.  
 
 <figure markdown>
 ![Analysis run menu with Download CSV, JSON and Excel summary options highlighted](images/analyse-synergies-02.png)

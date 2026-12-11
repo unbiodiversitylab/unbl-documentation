@@ -1,5 +1,5 @@
 ---
-source_rev: d69a1e5af348655fdd217792129d5fe9b446f6f7
+source_rev: 992a680de550446ca9274506b2da560063a20990
 translation_status: machine
 ---
 
@@ -43,13 +43,13 @@ translation_status: machine
 4. Pour replier les informations, cliquez de nouveau sur l'icône ![Informations (développées)](images/icons/info-icon-expanded.png){.inline-icon}.
 
 !!! tip
-    Vous pouvez aussi consulter les informations d'un ensemble de données avant de le charger. Dans l'onglet **DONNÉES**, cliquez sur l'icône ![Informations](images/icons/info-icon.png){.inline-icon} à côté du bouton d'activation de l'ensemble de données. Les informations s'ouvrent dans un panneau à côté de la barre latérale ; cliquez sur le bouton de fermeture (X) pour le fermer.
+    Vous pouvez aussi consulter les informations d'un ensemble de données avant de le charger. Dans l'onglet **DONNÉES**, cliquez sur l'icône ![Informations](images/icons/info-icon.png){.inline-icon} à côté du bouton bascule de l'ensemble de données ![Interrupteur désactivé](images/icons/toggle-off-icon.png){.inline-icon}. Les informations s'ouvrent dans un panneau à côté de la barre latérale ; cliquez sur le bouton de fermeture (X) pour le fermer.
 
 ## Informations sur une zone d'un ensemble de données vectorielles
 
 Certains ensembles de données du UN Biodiversity Lab sont des données vectorielles : ils sont constitués de formes, comme des polygones, plutôt que d'une image continue. Pour ces ensembles de données, vous pouvez cliquer sur une forme de la carte pour afficher plus d'informations sur cette zone.
 
-1. Dans l'onglet **DONNÉES**, ouvrez **FILTRES** et sélectionnez **Vecteur** sous **Type de jeu de données** pour afficher les ensembles de données vectorielles, puis chargez-en un sur la carte.
+1. Dans l'onglet **DONNÉES**, ouvrez **FILTRES** ![Filtres](images/icons/filter-icon.png){.inline-icon} et sélectionnez **Vecteur** sous **Type de jeu de données** pour afficher les ensembles de données vectorielles, puis chargez-en un sur la carte.
 
 2. Cliquez sur l'une de ses formes sur la carte. Une fenêtre contextuelle s'ouvre avec des informations sur cette zone. Son contenu dépend de l'ensemble de données.
 
