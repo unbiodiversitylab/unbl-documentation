@@ -12,6 +12,7 @@ Modifications récentes de ce guide de l'utilisateur. Pour toute question, écri
 
 ## Décembre 2026
 
+- **Métriques personnalisées** (espaces de travail) : cliquer sur **CALCULER LA MÉTRIQUE** (CALCULATE METRIC) est désormais une étape à part entière, avec une capture d'écran du bouton, et les captures d'écran des widgets montrent la vue cartographique actuelle. Voir [Ajouter vos propres métriques personnalisées](unbl-workspaces/7_custom_metrics.md).
 - **Essayez d'abord** : un nouvel [exercice pratique de planification](elsa/planning_exercise.md) dans le guide ELSA vous permet de définir vous-même des objectifs, des pondérations et un facteur de pénalité de limites sur une petite grille, avant d'utiliser l'outil ELSA.
 - Les **informations sur les ensembles de données** s'ouvrent désormais dans la légende : étapes et captures d'écran mises à jour, et comment les replier. Une nouvelle section explique comment cliquer sur une forme d'un ensemble de données vectorielles pour afficher des informations sur cette zone. Voir [Comment trouver plus d'informations sur chaque ensemble de données ?](unbl-public-platform/11_find_layer_info.md)
 - **Séries chronologiques** : la plupart des ensembles de données chronologiques disposent désormais d'une chronologie avec un bouton Lire dans leur légende, au lieu d'un menu déroulant des années. Voir [Quelles sont les options disponibles pour visualiser les ensembles de données chronologiques ?](unbl-public-platform/13_time_series_data.md)

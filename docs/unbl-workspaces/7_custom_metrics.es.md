@@ -14,7 +14,7 @@ Las métricas se muestran en UNBL mediante la selección de un lugar específico
 
 ## Paso 2: Cargar una capa raster en formato GeoTIFF
 
-Para crear una métrica personalizada, es necesario cargar una capa raster para la que desee ver estadísticas zonales. Los espacios de trabajo de UNBL solo admiten cálculos de métricas utilizando capas cargadas en el espacio de trabajo mediante la opción **Carga de archivo GeoTIFF**. Para conocer los pasos detallados sobre cómo cargar una capa con esta opción, consulte [«¿Cómo cargo capas raster en formato GeoTIFF?»](6_add_data.md#como-cargo-capas-raster-en-formato-geotiff).
+Para crear una métrica personalizada, es necesario cargar una capa raster para la que desee ver estadísticas zonales. Los espacios de trabajo de UNBL solo admiten cálculos de métricas utilizando capas cargadas en el espacio de trabajo mediante la opción **Carga de archivo GeoTIFF** (GeoTIFF File Upload). Para conocer los pasos detallados sobre cómo cargar una capa con esta opción, consulte [«¿Cómo cargo capas raster en formato GeoTIFF?»](6_add_data.md#como-cargo-capas-raster-en-formato-geotiff).
 
 Para que una métrica personalizada funcione correctamente en UNBL, es necesario tener en cuenta los siguientes requisitos técnicos previos para las capas GeoTIFF cargadas:
 
@@ -40,53 +40,53 @@ Los usuarios que deseen configurar métricas personalizadas para datos de políg
 
 Crear una métrica implica elegir qué capas GeoTIFF del espacio de trabajo se deben usar para calcular estadísticas zonales. Para crear una métrica:
 
-1.	Haga clic en el botón **Home** en la página de administración de su espacio de trabajo para expandir el menú desplegable. Seleccione **Metrics**.
+1.	Haga clic en el botón **Inicio** (Home) en la página de administración de su espacio de trabajo para expandir el menú desplegable. Seleccione **Métricas** (Metrics).
 
-2.	Haga clic en el botón **CREATE NEW METRIC** que aparece.
+2.	Haga clic en el botón **CREAR NUEVA MÉTRICA** (CREATE NEW METRIC) que aparece.
 
 	![Metrics seleccionado en el menú desplegable de administración con el botón CREATE NEW METRIC resaltado](images/custom-metrics-01.png)
 
 3.	En la página de nueva métrica, rellene la siguiente información:
 
-	a) **Title**: El nombre de su métrica. Debe describir lo que muestra el conjunto de datos para el que está configurando la métrica. Puede ser el mismo que el de la capa GeoTIFF cargada.
+	a) **Título** (Title): El nombre de su métrica. Debe describir lo que muestra el conjunto de datos para el que está configurando la métrica. Puede ser el mismo que el de la capa GeoTIFF cargada.
 
-	b) **Metric slug**: Un slug es un identificador único para la métrica dentro de su espacio de trabajo. No puede tener múltiples métricas dentro de su espacio de trabajo con el mismo slug. Solo debe contener letras, dígitos y guiones («-»). Puede usar el botón **GENERATE SLUG NAME** para generar un identificador único basado en el título de métrica proporcionado.
+	b) **Slug**: Un slug es un identificador único para la métrica dentro de su espacio de trabajo. No puede tener múltiples métricas dentro de su espacio de trabajo con el mismo slug. Solo debe contener letras, dígitos y guiones («-»). Puede usar el botón **GENERA UN NOMBRE DEL SLUG** (GENERATE A SLUG NAME) para generar un identificador único basado en el título de métrica proporcionado.
 
-	c) **Metric data source(s)**: Elija una capa GeoTIFF cargada en su espacio de trabajo de la lista desplegable. Para métricas personalizadas que muestran cambios a lo largo del tiempo, tiene la opción de seleccionar múltiples capas GeoTIFF usando el botón **ADD ADDITIONAL DATA SOURCE**. Seleccione esta opción solo si tiene una serie de capas GeoTIFF con un esquema de atributos consistente, como rangos de valores mín./máx. para datos continuos, o definiciones de categorías (es decir, una configuración de leyenda) para datos categóricos.
+	c) **Fuente(s) de datos de la métrica** (Metric data source(s)): Elija una capa GeoTIFF cargada en su espacio de trabajo de la lista desplegable. Para métricas personalizadas que muestran cambios a lo largo del tiempo, tiene la opción de seleccionar múltiples capas GeoTIFF usando el botón **AGREGAR FUENTE DE DATOS ADICIONAL** (ADD ADDITIONAL DATA SOURCE). Seleccione esta opción solo si tiene una serie de capas GeoTIFF con un esquema de atributos consistente, como rangos de valores mín./máx. para datos continuos, o definiciones de categorías (es decir, una configuración de leyenda) para datos categóricos.
 
-	d) **Histogram bins**: Esta opción aparece como un campo obligatorio si seleccionó una capa GeoTIFF con una categoría de datos continuos. La métrica usará un histograma para calcular estadísticas zonales para capas de datos continuos. Por lo tanto, es necesario especificar el número de intervalos que tendrá el histograma calculado para la capa de datos continuos. Los intervalos también se conocen como clases. Dividen el rango de datos numéricos almacenados en la capa GeoTIFF en grupos de igual anchura. Elija un número que cree un número adecuado de intervalos de datos para el rango y la dispersión de sus datos. En la mayoría de los casos, entre 5 y 20 intervalos es óptimo, pero depende del rango de datos específico.
+	d) **Intervalos del histograma** (Histogram bins): Esta opción aparece como un campo obligatorio si seleccionó una capa GeoTIFF con una categoría de datos continuos. La métrica usará un histograma para calcular estadísticas zonales para capas de datos continuos. Por lo tanto, es necesario especificar el número de intervalos que tendrá el histograma calculado para la capa de datos continuos. Los intervalos también se conocen como clases. Dividen el rango de datos numéricos almacenados en la capa GeoTIFF en grupos de igual anchura. Elija un número que cree un número adecuado de intervalos de datos para el rango y la dispersión de sus datos. En la mayoría de los casos, entre 5 y 20 intervalos es óptimo, pero depende del rango de datos específico.
 
-	e) **Calculate for place types (optional)**: Opcionalmente puede seleccionar el tipo de lugar para el que su métrica personalizada debe mostrar estadísticas. Esto es útil, por ejemplo, para una métrica que muestra la eutrofización costera que solo cubre lugares de la categoría marina. Sin embargo, si la capa de datos para la métrica no está diseñada para estar confinada a un área específica, este campo debe dejarse vacío.
+	e) **Calcular para tipos de lugar (opcional)** (Calculate for place types): Opcionalmente puede seleccionar el tipo de lugar para el que su métrica personalizada debe mostrar estadísticas. Esto es útil, por ejemplo, para una métrica que muestra la eutrofización costera que solo cubre lugares de la categoría marina. Sin embargo, si la capa de datos para la métrica no está diseñada para estar confinada a un área específica, este campo debe dejarse vacío.
 
-	f)	Una vez especificados todos los parámetros, el botón **SAVE AND VIEW DETAILS** se iluminará en azul, siempre que toda la información introducida sea válida. Haga clic en este botón para configurar la métrica en su espacio de trabajo.
+	f)	Una vez especificados todos los parámetros, el botón **GUARDAR Y VER DETALLES** (SAVE AND VIEW DETAILS) se iluminará en azul, siempre que toda la información introducida sea válida. Haga clic en este botón para configurar la métrica en su espacio de trabajo.
 
 	![Página de nueva métrica con título, slug, capa de origen de datos e intervalos del histograma completados](images/custom-metrics-02.png)
 
-4. En la página de edición de métrica que aparece, active el botón **Published** ![Interruptor activado](images/icons/toggle-on.png){.inline-icon} para publicar la métrica.
+4. En la página de edición de métrica que aparece, active el botón **Publicado** (Published) ![Interruptor activado](images/icons/toggle-on.png){.inline-icon} para publicar la métrica.
 
 ## Paso 4: Crear un widget
 
 Una vez configurada la métrica personalizada, es necesario crear un widget para la métrica configurada. El widget configura cómo se visualizarán los datos de la métrica y qué información mostrará en la vista de mapa de UNBL. Para crear un widget:
 
-1.	Haga clic en el botón **Home** en la página de administración de su espacio de trabajo para expandir el menú desplegable. Seleccione **Widgets**.
+1.	Haga clic en el botón **Inicio** en la página de administración de su espacio de trabajo para expandir el menú desplegable. Seleccione **Widgets**.
 
-2.	Haga clic en el botón **CREATE NEW WIDGET** que aparece.
+2.	Haga clic en el botón **CREAR NUEVO WIDGET** (CREATE NEW WIDGET) que aparece.
 
 	![Widgets seleccionado en el menú desplegable de administración con el botón CREATE NEW WIDGET resaltado](images/custom-metrics-03.png)
 
 3. En la página de nuevo widget, rellene la siguiente información:
 
-	a) **Title**: Idealmente, el nombre del widget debe ser el mismo que el nombre de la métrica configurada en el Paso 3. Esto asocia claramente el widget a su métrica.
+	a) **Título**: Idealmente, el nombre del widget debe ser el mismo que el nombre de la métrica configurada en el Paso 3. Esto asocia claramente el widget a su métrica.
 
-	b) **Widget slug**: Un slug es un identificador único para el widget dentro de su espacio de trabajo. Solo debe contener letras, dígitos y guiones («-»). Puede usar el botón **GENERATE SLUG NAME** para generar un identificador único basado en el título de métrica proporcionado. Idealmente, el slug del widget debe coincidir con el slug de la métrica del Paso 3.
+	b) **Slug**: Un slug es un identificador único para el widget dentro de su espacio de trabajo. Solo debe contener letras, dígitos y guiones («-»). Puede usar el botón **GENERA UN NOMBRE DEL SLUG** para generar un identificador único basado en el título de métrica proporcionado. Idealmente, el slug del widget debe coincidir con el slug de la métrica del Paso 3.
 
-	c) **Description (optional)**: Cree una descripción corta para su widget. Debe ser una descripción general de los datos que su métrica muestra en UNBL. Este campo es opcional.
+	c) **Descripción (opcional)** (Description): Cree una descripción corta para su widget. Debe ser una descripción general de los datos que su métrica muestra en UNBL. Este campo es opcional.
 
-	d) **Metric**: Elija la métrica creada en el paso 3 para asociarla con el widget.
+	d) **Métrica** (Metric): Elija la métrica creada en el paso 3 para asociarla con el widget.
 
-	e) **Widget Layer(s)**: Este campo especifica la capa de datos que se puede visualizar en la vista de mapa de UNBL junto con la métrica. Se rellena automáticamente con la capa GeoTIFF asociada a su métrica elegida. Es posible elegir capas adicionales para su inclusión desde el menú desplegable. Sin embargo, esto no se recomienda, a menos que existan capas adicionales en el espacio de trabajo que no se utilicen para calcular la métrica pero que sean útiles para añadir información geoespacial contextual.
+	e) **Capa(s) de widget** (Widget Layer(s)): Este campo especifica la capa de datos que se puede visualizar en la vista de mapa de UNBL junto con la métrica. Se rellena automáticamente con la capa GeoTIFF asociada a su métrica elegida. Es posible elegir capas adicionales para su inclusión desde el menú desplegable. Sin embargo, esto no se recomienda, a menos que existan capas adicionales en el espacio de trabajo que no se utilicen para calcular la métrica pero que sean útiles para añadir información geoespacial contextual.
 
-	f) **Widget Chart**: Determina qué tipo de gráfico se usará para visualizar las estadísticas de métricas para su lugar. La tabla a continuación ofrece un resumen de los tipos de gráficos disponibles según el tipo de widget, que se detecta automáticamente en función de a) si la capa GeoTIFF muestra datos categóricos (clases discretas) o datos continuos (rango de valores numéricos), y b) si se ha elegido una sola capa o múltiples capas (métrica de serie temporal) para la métrica.
+	f) **Gráfico del widget** (Widget Chart): Determina qué tipo de gráfico se usará para visualizar las estadísticas de métricas para su lugar. La tabla a continuación ofrece un resumen de los tipos de gráficos disponibles según el tipo de widget, que se detecta automáticamente en función de a) si la capa GeoTIFF muestra datos categóricos (clases discretas) o datos continuos (rango de valores numéricos), y b) si se ha elegido una sola capa o múltiples capas (métrica de serie temporal) para la métrica.
 
 	<div style="display: flex; justify-content: center;">
 	<table style="border-collapse: collapse;">
@@ -120,13 +120,13 @@ Una vez configurada la métrica personalizada, es necesario crear un widget para
 	| Gráfico de barras | Muestra cada clase categórica como una barra, con el eje X mostrando los datos medidos y el eje Y mostrando el área medida en km<sup>2</sup> del área de interés.
 	| Gráfico de líneas | Representa la variación en la media entre diferentes conjuntos de datos continuos en una métrica de serie temporal. El eje X muestra el tiempo, y el eje Y muestra el valor medio medido de cada conjunto de datos.
 
-	f)i)	**Widget summary (optional)**: Crea un resumen de las estadísticas clave de la métrica que mostrará el widget. La lista de campos de resumen disponibles proporciona parámetros que se pueden usar dentro del texto del resumen. A continuación se muestra un ejemplo de resumen de widget para una métrica de serie temporal que usa tres capas que muestran el Índice de Modificación Humana en tres períodos de tiempo.
+	f)i)	**Resumen del widget (opcional)** (Widget Summary): Crea un resumen de las estadísticas clave de la métrica que mostrará el widget. La lista de campos de resumen disponibles proporciona parámetros que se pueden usar dentro del texto del resumen. A continuación se muestra un ejemplo de resumen de widget para una métrica de serie temporal que usa tres capas que muestran el Índice de Modificación Humana en tres períodos de tiempo.
 
 	![Configuración del widget con tres capas de serie temporal y un resumen con los campos de resumen disponibles](images/custom-metrics-10.png)
 
 	Cuando esta métrica y su widget asociado están activos en UNBL, los campos de resumen en el texto se rellenan automáticamente con los parámetros necesarios, como se ve a continuación.
 
-	![Widget de gráfico de área para Bután con los campos de resumen sustituidos por el lugar y los años](images/custom-metrics-11.png){style="width:550px !important" }
+	![Widget de gráfico de líneas para Bután con los campos de resumen sustituidos por el lugar y los años](images/custom-metrics-11.png){style="width:550px !important" }
 
 	Alternativamente, el resumen del widget para una métrica de capa única del Índice de Modificación Humana emplearía los siguientes campos de resumen:
 
@@ -140,58 +140,58 @@ Una vez configurada la métrica personalizada, es necesario crear un widget para
 
 	![Widget de histograma para Bután con un resumen de la superficie cartografiada y la puntuación media de HMI](images/custom-metrics-12.png){style="width:550px !important" }
 
-	f)ii) Para las métricas creadas usando una capa categórica, está disponible una opción de alternancia adicional llamada **Use layer categories**.
+	f)ii) Para las métricas creadas usando una capa categórica, está disponible una opción de alternancia adicional llamada **Usar categorías de capa** (Use layer categories).
 
-	La opción está activada por defecto y especifica que el gráfico de widget categórico debe usar las mismas categorías de capa que las configuradas en la capa raster asociada en UNBL. Si los usuarios desean usar categorías de gráfico de widget diferentes a las especificadas en la capa raster asociada, deben desactivar la opción **Use layer categories** ![Interruptor desactivado](images/icons/toggle-off.png){.inline-icon}. Esto solicitará al usuario que especifique una lista exhaustiva de categorías que deben usarse en el gráfico, con cada categoría requiriendo que se rellenen los siguientes parámetros:
+	La opción está activada por defecto y especifica que el gráfico de widget categórico debe usar las mismas categorías de capa que las configuradas en la capa raster asociada en UNBL. Si los usuarios desean usar categorías de gráfico de widget diferentes a las especificadas en la capa raster asociada, deben desactivar la opción **Usar categorías de capa** ![Interruptor desactivado](images/icons/toggle-off.png){.inline-icon}. Esto solicitará al usuario que especifique una lista exhaustiva de categorías que deben usarse en el gráfico, con cada categoría requiriendo que se rellenen los siguientes parámetros:
 
-	- **Label**: El nombre de la categoría
+	- **Etiqueta** (Label): El nombre de la categoría
 
-	- **Colour**: Un selector de color para elegir el color que debe usarse para mostrar la categoría asociada en el gráfico del widget
+	- **Color** (Colour): Un selector de color para elegir el color que debe usarse para mostrar la categoría asociada en el gráfico del widget
 
-	- **Values**: Número(s) único(s) en la capa de datos subyacente que denotan la categoría configurada. El usuario puede especificar más de un número para la misma categoría.
+	- **Valores** (Values): Número(s) único(s) en la capa de datos subyacente que denotan la categoría configurada. El usuario puede especificar más de un número para la misma categoría.
 
 	![Opción Use layer categories desactivada, con etiquetas, colores y valores de categorías personalizados](images/custom-metrics-13.png)
 
-	g)	**X-Axis Label (optional)**: Para tipos de métricas con histograma, gráfico de líneas o gráfico de áreas, es posible especificar una etiqueta para el eje X. La etiqueta debe ser la de la variable de datos que se muestra. Este campo es opcional.
+	g)	**Etiqueta del eje X (opcional)** (X-Axis Label): Para tipos de métricas con histograma, gráfico de líneas o gráfico de áreas, es posible especificar una etiqueta para el eje X. La etiqueta debe ser la de la variable de datos que se muestra. Este campo es opcional.
 
-	h)	**X-Axis Unit (optional)**: Para tipos de métricas con histograma, gráfico de líneas o gráfico de áreas, es posible especificar las unidades de la variable de datos. Este campo es opcional.
+	h)	**Unidad del eje X (opcional)** (X-Axis Unit): Para tipos de métricas con histograma, gráfico de líneas o gráfico de áreas, es posible especificar las unidades de la variable de datos. Este campo es opcional.
 
-	i)	Una vez especificados todos los parámetros, el botón **SAVE AND VIEW DETAILS** se iluminará en azul, siempre que toda la información introducida sea válida. Haga clic en este botón para crear el widget.
+	i)	Una vez especificados todos los parámetros, el botón **GUARDAR Y VER DETALLES** se iluminará en azul, siempre que toda la información introducida sea válida. Haga clic en este botón para crear el widget.
 
 	![Página New Widget completada con X-Axis Label rellenado y el botón SAVE AND VIEW DETAILS](images/custom-metrics-14.png)
 
-4. En la página de edición de widget que aparece, active el botón **Published** ![Interruptor activado](images/icons/toggle-on.png){.inline-icon} para publicar el widget.
+4. En la página de edición de widget que aparece, active el botón **Publicado** ![Interruptor activado](images/icons/toggle-on.png){.inline-icon} para publicar el widget.
 
-## Paso 5: Crear un panel de control
+## Paso 5: Crear un tablero
 
-Un panel de control actúa como la interfaz de usuario que muestra la métrica y el widget asociado en la vista de mapa de UNBL al seleccionar un lugar para ver métricas. Es importante tener en cuenta que los usuarios pueden crear tantas métricas y widgets como deseen, pero todos pueden colocarse dentro del mismo panel de control. Por lo tanto, solo es necesario crear un panel de control para todas las métricas que un usuario desee configurar. Si su espacio de trabajo aún no contiene un panel de control, siga estos pasos para crear uno:
+Un tablero actúa como la interfaz de usuario que muestra la métrica y el widget asociado en la vista de mapa de UNBL al seleccionar un lugar para ver métricas. Es importante tener en cuenta que los usuarios pueden crear tantas métricas y widgets como deseen, pero todos pueden colocarse dentro del mismo tablero. Por lo tanto, solo es necesario crear un tablero para todas las métricas que un usuario desee configurar. Si su espacio de trabajo aún no contiene un tablero, siga estos pasos para crear uno:
 
-1.	Haga clic en el botón **Home** en la página de administración de su espacio de trabajo para expandir el menú desplegable. Seleccione **Dashboards**.
+1.	Haga clic en el botón **Inicio** en la página de administración de su espacio de trabajo para expandir el menú desplegable. Seleccione **Tableros** (Dashboards).
 
-2.	Haga clic en el botón **CREATE NEW DASHBOARD** que aparece.
+2.	Haga clic en el botón **CREAR NUEVO TABLERO** (CREATE NEW DASHBOARD) que aparece.
 
 	![Dashboards seleccionado en el menú desplegable de administración con el botón CREATE NEW DASHBOARD resaltado](images/custom-metrics-15.png)
 
-3. En la página de nuevo panel de control, rellene la siguiente información:
+3. En la página de nuevo tablero, rellene la siguiente información:
 
-	a)	**Title**: El panel de control debe tener un nombre que defina claramente un grupo temático para las métricas personalizadas vinculadas a él. Por ejemplo, un panel de control puede contener todas las métricas personalizadas definidas por un usuario particular y llamarse «Custom metrics by *user x*». Alternativamente, un panel de control puede contener métricas destinadas a verse para un lugar específico, por ejemplo, «Custom metrics for *country x*».
+	a)	**Título**: El tablero debe tener un nombre que defina claramente un grupo temático para las métricas personalizadas vinculadas a él. Por ejemplo, un tablero puede contener todas las métricas personalizadas definidas por un usuario particular y llamarse «Custom metrics by *user x*». Alternativamente, un tablero puede contener métricas destinadas a verse para un lugar específico, por ejemplo, «Custom metrics for *country x*».
 
-	b)	**Dashboard slug**: Un slug es un identificador único para el panel de control dentro de su espacio de trabajo. No puede tener múltiples paneles de control dentro de su espacio de trabajo con el mismo slug. Solo debe contener letras, dígitos y guiones («-»). Puede usar el botón **GENERATE SLUG NAME** para generar un identificador único basado en el título de panel de control proporcionado.
+	b)	**Slug**: Un slug es un identificador único para el tablero dentro de su espacio de trabajo. No puede tener múltiples tableros dentro de su espacio de trabajo con el mismo slug. Solo debe contener letras, dígitos y guiones («-»). Puede usar el botón **GENERA UN NOMBRE DEL SLUG** para generar un identificador único basado en el título de tablero proporcionado.
 
-	c)	**Dashboard description**: Puede proporcionar una breve descripción para el grupo de métricas aquí. Por ejemplo, «This dashboard contains custom metrics defined by *user x*.» Este campo es opcional.
+	c)	**Descripción**: Puede proporcionar una breve descripción para el grupo de métricas aquí. Por ejemplo, «This dashboard contains custom metrics defined by *user x*.» Este campo es opcional.
 
-	d)	**Included Widgets**: Elija el/los widget(s) para incluir en este panel de control.
+	d)	**Widgets incluidos** (Included Widgets): Elija el/los widget(s) para incluir en este tablero.
 
-	e)	Una vez especificados todos los parámetros, el botón **SAVE AND VIEW DETAILS** se iluminará en azul, siempre que toda la información introducida sea válida. Haga clic en este botón para crear el panel de control.
+	e)	Una vez especificados todos los parámetros, el botón **GUARDAR Y VER DETALLES** se iluminará en azul, siempre que toda la información introducida sea válida. Haga clic en este botón para crear el tablero.
 
-	![Página de nuevo panel de control con título, slug, descripción y un widget incluido completados](images/custom-metrics-16.png)
+	![Página de nuevo tablero con título, slug, descripción y un widget incluido completados](images/custom-metrics-16.png)
 
-4. En la página de edición de panel de control que aparece, active el botón **Published** ![Interruptor activado](images/icons/toggle-on.png){.inline-icon} para publicar el panel de control.
+4. En la página de edición de tablero que aparece, active el botón **Publicado** ![Interruptor activado](images/icons/toggle-on.png){.inline-icon} para publicar el tablero.
 
 !!! note
-	Si ya tiene un panel de control existente y desea añadirle widgets recién configurados, puede editar su panel de control existente y añadir widgets incluidos haciendo clic en el icono de lápiz del panel de control en la lista de entradas de panel de control que aparecen en la página de administración después de elegir **Dashboards** en el menú desplegable.
+	Si ya tiene un tablero existente y desea añadirle widgets recién configurados, puede editar su tablero existente y añadir widgets incluidos haciendo clic en el icono de lápiz del tablero en la lista de entradas de tablero que aparecen en la página de administración después de elegir **Tableros** en el menú desplegable.
 
-## Visualización de paneles de control y widgets
+## Visualización de tableros y widgets
 
 Para ver sus métricas personalizadas:
 
@@ -199,20 +199,26 @@ Para ver sus métricas personalizadas:
 
 	![Menú de espacios de trabajo en la vista de mapa con el interruptor de un espacio de trabajo activado y resaltado](images/custom-metrics-17.png){style="width:600px !important" }
 
-2. Seleccione el lugar para el que desea ver métricas personalizadas desde la pestaña **PLACES**.
+2. Seleccione el lugar para el que desea ver métricas personalizadas desde la pestaña **LUGARES** (PLACES).
 
 	![Búsqueda de Bután en la pestaña PLACES filtrada por el tipo de lugar Country](images/custom-metrics-18.png){style="width:400px !important" }
 
-3. Si tiene la plataforma pública de UNBL y/u otros espacios de trabajo activos junto con su propio espacio de trabajo, puede que tenga que seleccionar el panel de control que contiene sus métricas personalizadas para verlas. En este caso, aparecerá un menú desplegable con una lista de paneles de control y los espacios de trabajo asociados de cada panel de control. Seleccione su panel de control del menú desplegable.
+3. Si tiene la plataforma pública de UNBL y/u otros espacios de trabajo activos junto con su propio espacio de trabajo, puede que tenga que seleccionar el tablero que contiene sus métricas personalizadas para verlas. En este caso, aparecerá un menú desplegable con una lista de tableros y los espacios de trabajo asociados de cada tablero. Seleccione su tablero del menú desplegable.
 
 	!!! note
-		Si las métricas personalizadas en su panel de control no se superponen con el lugar activado, su panel de control no aparecerá en el menú desplegable.
+		Si las métricas personalizadas en su tablero no se superponen con el lugar activado, su tablero no aparecerá en el menú desplegable.
 
-	![Menú desplegable Dashboard de Bután con los paneles de control disponibles y sus espacios de trabajo](images/custom-metrics-19.png){style="width:400px !important" }
+	![Menú desplegable Dashboard de Bután con los tableros disponibles y sus espacios de trabajo](images/custom-metrics-19.png){style="width:400px !important" }
 
-4. Ahora puede ver las métricas personalizadas que configuró para su capa GeoTIFF y lugar elegidos. Todas las funcionalidades de las métricas dinámicas predeterminadas de UNBL están disponibles para sus métricas personalizadas, incluyendo la activación de la capa asociada, la visualización de información y la descarga de datos de métricas en formato .csv, .tsv y .json.
+4. Las métricas personalizadas solo se calculan cuando usted lo solicita. La primera vez que se muestra una métrica personalizada para un lugar, su widget indica *Esta métrica aún no se ha calculado para este lugar.* (This metric has not been calculated for this place yet). Haga clic en el botón **CALCULAR MÉTRICA** (CALCULATE METRIC) en cada widget que desee ver.
+
+	![Tablero Bhutan custom metrics con dos widgets aún sin calcular y el botón CALCULATE METRIC resaltado](images/custom-metrics-21.png){style="width:400px !important" }
+
+	Mientras se ejecuta el cálculo, el widget muestra *Calculando métrica...* (Calculating metric...) con una barra de progreso. Cuando termina, el widget muestra la métrica. Una métrica que ya se ha calculado para un lugar se muestra de inmediato la próxima vez que abra ese lugar.
+
+	!!! note
+		Si el cálculo falla, el widget muestra *El cálculo de la métrica ha fallado* (Metric calculation failed). Si no se pudo enviar la solicitud, aparece *Algo salió mal* (Something went wrong) junto al botón y puede volver a intentarlo. Las métricas dinámicas estándar de la plataforma pública de UNBL no se ven afectadas y se calculan automáticamente.
+
+5. Ahora puede ver las métricas personalizadas que configuró para su capa GeoTIFF y lugar elegidos. Todas las funcionalidades de las métricas dinámicas predeterminadas de UNBL están disponibles para sus métricas personalizadas, incluyendo la activación de la capa asociada, la visualización de información y la descarga de datos de métricas en formato .csv, .tsv y .json.
 
 	![Histograma de métrica personalizada para Bután junto a su capa Human Modification Index en el mapa](images/custom-metrics-20.png)
-
-	!!! note
-		**Las métricas personalizadas solo se calculan cuando usted lo solicita.** La primera vez que se muestra una métrica personalizada para un lugar, su widget indica *This metric has not been calculated for this place yet.* (Esta métrica aún no se ha calculado para este lugar). Haga clic en el botón **Calculate metric** (Calcular métrica) para iniciar el cálculo. Mientras se ejecuta, el widget muestra *Calculating metric...* (Calculando métrica...) con una barra de progreso. Si el cálculo falla, el widget muestra *Metric calculation failed* (Error en el cálculo de la métrica); si no se pudo enviar la solicitud, aparece *Something went wrong* (Algo salió mal) junto al botón y puede volver a intentarlo. Las métricas dinámicas estándar de la plataforma pública de UNBL no se ven afectadas y se calculan automáticamente.

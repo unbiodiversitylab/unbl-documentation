@@ -63,6 +63,11 @@ terms:
     fr: métrique personnalisée
     pt: métrica personalizada
     ru: пользовательский показатель
+  - en: dashboard
+    es: tablero
+    fr: tableau de bord
+    pt: painel
+    ru: приборная панель
   - en: dataset
     es: conjunto de datos
     fr: ensemble de données
