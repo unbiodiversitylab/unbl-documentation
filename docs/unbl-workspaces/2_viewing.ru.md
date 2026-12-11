@@ -1,5 +1,5 @@
 ---
-source_rev: 32703d85315c4077915c939567d70b846cce3b64
+source_rev: 050e116044ed36e49bf248d0e634a6c453b367db
 translation_status: machine
 ---
 # Просмотр вашего рабочего пространства UNBL
