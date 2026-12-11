@@ -29,11 +29,11 @@ Pour ce faire :
 
 1. Cliquez sur l'onglet ENDROITS et sélectionnez les lieux qui vous intéressent.
 
-2. Cliquez sur l'icône ![Plus d'options (trois points)](images/icons/ellipsis-icon.png){.inline-icon} située à droite du nom du pays, puis cliquez sur « Télécharger GeoJSON » pour télécharger le fichier des limites de la zone qui vous intéresse, ou cliquez sur « Découper et exporter les couches » si vous souhaitez découper et télécharger un ensemble de données spécifique. Si vous choisissez cette dernière option, suivez les étapes supplémentaires 3 à 6 décrites ci-dessous.
+2. Cliquez sur l'icône ![Plus d'options (trois points)](images/icons/ellipsis-icon.png){.inline-icon} située à droite du nom du pays, puis cliquez sur « Télécharger GeoJSON » pour télécharger le fichier des limites de la zone qui vous intéresse, ou cliquez sur « Découper et exporter des couches » si vous souhaitez découper et télécharger un ensemble de données spécifique. Si vous choisissez cette dernière option, suivez les étapes supplémentaires 3 à 6 décrites ci-dessous.
 
-	![Menu du lieu Colombie ouvert, avec « Découper et exporter les couches » et « Télécharger GeoJSON »](images/clip-export-01.png)
+	![Page du lieu Colombie avec le menu à trois points ouvert et mis en évidence, avec « Découper et exporter des couches » et « Télécharger GeoJSON »](images/clip-export-01.png)
 
-3. Saisissez le nom ou sélectionnez les données que vous souhaitez télécharger. Si les données contiennent des couches couvrant plusieurs années, sélectionnez l'année que vous souhaitez télécharger. Vous avez la possibilité de télécharger les couches découpées au format raster GeoTIFF ou au format de fichier image PNG.
+3. Saisissez le nom de l'ensemble de données que vous souhaitez télécharger, ou sélectionnez-le dans la liste « Sélectionner la couche à télécharger ». Si l'ensemble de données contient plusieurs couches, par exemple une par année, sélectionnez dans la deuxième liste celle que vous souhaitez télécharger. Certains ensembles de données ne peuvent pas être téléchargés en raison de restrictions liées à leur fournisseur ou à leur licence. Vous avez la possibilité de télécharger les couches découpées au format raster GeoTIFF ou au format de fichier image PNG.
 
 4. Cliquez sur Télécharger.
 
@@ -44,7 +44,7 @@ Pour ce faire :
 	!!! note
 		Si vous téléchargez des fichiers GeoTIFF, il s'agit de données brutes qui ne contiennent pas d'informations de style.
 
-	![Panneau de découpage et d'exportation avec la sélection de couche, le format PNG ou GeoTIFF et Télécharger mis en évidence](images/clip-export-02.png)
+	![Panneau de découpage et d'exportation pour la Colombie avec « Densité de carbone de la biomasse aérienne et souterraine en 2010 » et sa couche enfant « Densité de carbone de la biomasse aérienne 2010 » sélectionnées et affichées sur la carte ; les deux listes de couches, PNG ou GeoTIFF et TÉLÉCHARGER mis en évidence](images/clip-export-02.png)
 
 5. Une fois le téléchargement terminé, accédez au fichier compressé .zip dans votre dossier de téléchargements.
 
