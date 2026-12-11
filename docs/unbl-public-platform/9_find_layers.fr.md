@@ -32,7 +32,7 @@ Les données du UN Biodiversity Lab comprennent les meilleurs ensembles de donn�
 
 	**OU**
 
-	b) Cliquez pour développer les filtres afin d'afficher et de sélectionner les catégories d'ensembles de données qui vous intéressent. Vous pouvez ensuite sélectionner l'ensemble de données souhaité dans la liste des résultats de recherche.
+	b) Cliquez sur FILTRES ![Filtres](images/icons/filter-icon.png){.inline-icon} pour développer les filtres afin d'afficher et de sélectionner les catégories d'ensembles de données qui vous intéressent. Vous pouvez ensuite sélectionner l'ensemble de données souhaité dans la liste des résultats de recherche.
 
 	![Onglet DONNÉES avec le champ de recherche, les filtres développés, les étiquettes et la liste complète des catégories d'ensembles de données](images/find-layers-01.png){ width="300" }
 

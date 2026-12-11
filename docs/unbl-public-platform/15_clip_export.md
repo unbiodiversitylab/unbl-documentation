@@ -28,7 +28,7 @@ To do this:
 
 	![Colombia's place page with the three-dots menu open and highlighted, showing 'Clip and Export Layers' and 'Download GeoJSON'](images/clip-export-01.png)
 
-3.  Type the name of the dataset you want to download, or select it from the 'Select layer for download' list. If the dataset contains several layers, for example one for each year, select the one you want to download from the second list. Some datasets can't be downloaded because of their provider's or licence restrictions. You have the option of downloading clipped layers in a GeoTIFF raster format or a PNG image file format.
+3.  Type the name of the dataset you want to download, or select it from the 'Select layer for download' list. If the dataset contains several layers, for example one for each year, select the one you want to download from the second list, 'Select child layer of' followed by the dataset's name. Some datasets can't be downloaded because of provider or licence restrictions. You have the option of downloading clipped layers in a GeoTIFF raster format or a PNG image file format.
 
 4. Click download.
 

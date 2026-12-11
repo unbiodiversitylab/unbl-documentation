@@ -1,4 +1,4 @@
-# How do I add/remove place labels, roads, or switch to 3D Globe or satellite view from the base map?
+# How do I show or hide place labels and roads, or switch to 3D Globe or satellite view?
 
 <details class="unbl-video">
   <summary>▶️ Prefer video? Click here!</summary>
@@ -24,6 +24,6 @@ There are several options for you to customize the base map. These are available
 
 4. *Roads*: Click on the toggle to show roads; toggle off to hide roads. Roads only appear at higher zoom levels.
 
-![3D globe with the satellite base map and the MAP CONTROLS menu open: 3D Globe, Grayscale, Dark, Satellite, Labels and Roads](images/manage-labels-and-basemaps-01.png)
+    ![Dark base map around London at zoom level 7 with roads switched on, and the MAP CONTROLS menu open with Dark and Roads highlighted](images/manage-labels-and-basemaps-02.png)
 
-![Dark base map around London at zoom level 7 with roads switched on, and the MAP CONTROLS menu open with Dark and Roads highlighted](images/manage-labels-and-basemaps-02.png)
+![3D globe with the satellite base map and the MAP CONTROLS menu open: 3D Globe, Grayscale, Dark, Satellite, Labels and Roads](images/manage-labels-and-basemaps-01.png)

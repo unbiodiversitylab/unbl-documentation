@@ -27,7 +27,7 @@ Data on UN Biodiversity Lab include the best available global datasets related t
     
     **OR**
     
-    b) Click to expand the filters to view and select the dataset categories of your interest. You then can select the desired dataset from the search result list.
+    b) Click on 'FILTERS' ![Filters](images/icons/filter-icon.png){.inline-icon} to expand the filters, then view and select the dataset categories of your interest. You then can select the desired dataset from the search result list.
 
 	![DATASETS tab with search box, expanded FILTERS, Dataset tags and the full list of dataset categories](images/find-layers-01.png){ width="300" }
 	

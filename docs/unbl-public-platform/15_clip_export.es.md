@@ -32,7 +32,7 @@ Para ello:
 
 	![Página del lugar Colombia con el menú de tres puntos abierto y resaltado, con «Recortar y exportar capas» y «Descargar GeoJSON»](images/clip-export-01.png)
 
-3. Escriba el nombre del conjunto de datos que desea descargar o selecciónelo en la lista «Seleccionar capa para descargar». Si el conjunto de datos contiene varias capas, por ejemplo una por año, seleccione en la segunda lista la que desea descargar. Algunos conjuntos de datos no se pueden descargar debido a restricciones de su proveedor o de su licencia. Tiene la opción de descargar las capas recortadas en formato ráster GeoTIFF o en formato de archivo de imagen PNG.
+3. Escriba el nombre del conjunto de datos que desea descargar o selecciónelo en la lista «Seleccionar capa para descargar». Si el conjunto de datos contiene varias capas, por ejemplo una por año, seleccione la que desea descargar en la segunda lista, «Seleccionar capa secundaria de» seguido del nombre del conjunto de datos. Algunos conjuntos de datos no se pueden descargar debido a restricciones del proveedor o de la licencia. Tiene la opción de descargar las capas recortadas en formato ráster GeoTIFF o en formato de archivo de imagen PNG.
 
 4. Haga clic en «Descargar».
 

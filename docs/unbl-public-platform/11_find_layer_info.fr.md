@@ -49,7 +49,7 @@ translation_status: machine
 
 Certains ensembles de données du UN Biodiversity Lab sont des données vectorielles : ils sont constitués de formes, comme des polygones, plutôt que d'une image continue. Pour ces ensembles de données, vous pouvez cliquer sur une forme de la carte pour afficher plus d'informations sur cette zone.
 
-1. Dans l'onglet **DONNÉES**, ouvrez **FILTRES** et sélectionnez **Vecteur** sous **Type de jeu de données** pour afficher les ensembles de données vectorielles, puis chargez-en un sur la carte.
+1. Dans l'onglet **DONNÉES**, ouvrez **FILTRES** ![Filtres](images/icons/filter-icon.png){.inline-icon} et sélectionnez **Vecteur** sous **Type de jeu de données** pour afficher les ensembles de données vectorielles, puis chargez-en un sur la carte.
 
 2. Cliquez sur l'une de ses formes sur la carte. Une fenêtre contextuelle s'ouvre avec des informations sur cette zone. Son contenu dépend de l'ensemble de données.
 

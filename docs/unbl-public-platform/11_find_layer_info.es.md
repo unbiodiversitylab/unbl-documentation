@@ -49,7 +49,7 @@ translation_status: machine
 
 Algunos conjuntos de datos del UN Biodiversity Lab son conjuntos de datos vectoriales: están formados por formas, como polígonos, en lugar de una imagen continua. En estos conjuntos de datos, puede hacer clic en una forma del mapa para ver más información sobre esa zona.
 
-1. En la pestaña **DATOS**, abra **FILTROS** y seleccione **Vectorial** en **Tipo de conjunto de datos** para ver los conjuntos de datos vectoriales; después, cargue uno de ellos en el mapa.
+1. En la pestaña **DATOS**, abra **FILTROS** ![Filtros](images/icons/filter-icon.png){.inline-icon} y seleccione **Vectorial** en **Tipo de conjunto de datos** para ver los conjuntos de datos vectoriales; después, cargue uno de ellos en el mapa.
 
 2. Haga clic en una de sus formas en el mapa. Se abre una ventana emergente con información sobre esa zona. Lo que muestra depende del conjunto de datos.
 

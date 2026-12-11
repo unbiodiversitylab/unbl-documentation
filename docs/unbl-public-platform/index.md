@@ -13,7 +13,7 @@ This guide covers the following questions:
 - **[How do I navigate between the UN Biodiversity Lab website and map app?](3_navigate.md)**
 - **[How do I change the language?](4_language.md)**
 - **[How do I adjust my map view?](5_adjust_mapview.md)**
-- **[How do I add/remove place labels, roads, or switch to 3D Globe or satellite view from the base map?](6_manage_labels_and_basemaps.md)**
+- **[How do I show or hide place labels and roads, or switch to 3D Globe or satellite view?](6_manage_labels_and_basemaps.md)**
 - **[How do I find my country?](7_find_country.md)**
 - **[What dynamic metrics are available for my country/area of interest?](8_dynamic_metrics1.md)**
 - **[How do I find additional datasets for my country?](9_find_layers.md)**

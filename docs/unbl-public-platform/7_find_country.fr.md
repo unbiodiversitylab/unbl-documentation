@@ -27,6 +27,6 @@ Pour rechercher une zone d'intérêt, vous pouvez soit :
 
 	**OU**
 
-2. Cliquer sur l'onglet LIEUX, cliquer pour développer la boîte de filtres et sélectionner le filtre qui vous intéresse. Vous pouvez ensuite sélectionner le lieu souhaité dans la liste des résultats de recherche.
+2. Cliquer sur l'onglet LIEUX, cliquer sur FILTRES ![Filtres](images/icons/filter-icon.png){.inline-icon} pour développer la boîte de filtres et sélectionner le filtre qui vous intéresse. Vous pouvez ensuite sélectionner le lieu souhaité dans la liste des résultats de recherche.
 
 ![Onglet LIEUX ouvert, avec l'onglet, le champ de recherche, FILTRES et les options de Type de lieu mis en évidence](images/find-country-01.png)

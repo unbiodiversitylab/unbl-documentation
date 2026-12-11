@@ -32,7 +32,7 @@ Os dados no UN Biodiversity Lab incluem os melhores conjuntos de dados globais d
 
     **OU**
 
-    b) Clique para expandir os filtros para visualizar e selecionar as categorias de conjuntos de dados do seu interesse. Em seguida, pode selecionar o conjunto de dados pretendido na lista de resultados da pesquisa.
+    b) Clique em 'FILTROS' ![Filtros](images/icons/filter-icon.png){.inline-icon} para expandir os filtros, visualizar e selecionar as categorias de conjuntos de dados do seu interesse. Em seguida, pode selecionar o conjunto de dados pretendido na lista de resultados da pesquisa.
 
 	![Separador 'CONJUNTOS DE DADOS' com a caixa de pesquisa, os filtros expandidos, as etiquetas e a lista completa de categorias de conjuntos de dados](images/find-layers-01.png){ width="300" }
 

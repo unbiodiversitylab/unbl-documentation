@@ -76,7 +76,7 @@ Su espacio de trabajo UNBL le ofrece la capacidad de visualizar cualquier dato a
 
 Para buscar conjuntos de datos disponibles:
 
-1.	Haga clic en el botón 'DATOS'. Las capas de datos de los espacios de trabajo que ha seleccionado llenarán esta pestaña automáticamente.
+1.	Haga clic en la pestaña 'DATOS'. Las capas de datos de los espacios de trabajo que ha seleccionado llenarán esta pestaña automáticamente.
 
 2.	Para buscar un conjunto de datos, puede:
 
@@ -84,7 +84,7 @@ Para buscar conjuntos de datos disponibles:
 
 	**O**
 
-	b.	Hacer clic para expandir el cuadro 'FILTROS' y seleccionar su filtro de interés. Luego puede seleccionar el resultado deseado en la lista de resultados de búsqueda.
+	b.	Hacer clic en 'FILTROS' ![Filtros](images/icons/filter.png){.inline-icon} para expandir el cuadro de filtros y seleccionar su filtro de interés. Luego puede seleccionar el resultado deseado en la lista de resultados de búsqueda.
 
 	**O**
 

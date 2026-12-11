@@ -3,7 +3,7 @@ source_rev: 4256ee148360a9deaf40a5fe3ca3050a584f87dd
 translation_status: machine
 ---
 
-# Como adiciono/removo etiquetas de locais, estradas ou mudo para a vista de Globo 3D ou de satélite do mapa base?
+# Como mostro ou oculto etiquetas de locais e estradas, ou mudo para a vista de Globo 3D ou de satélite?
 
 <details class="unbl-video">
   <summary>▶️ Prefere vídeo? Clique aqui!</summary>
@@ -29,6 +29,6 @@ Existem várias opções para personalizar o mapa base. Estas estão disponívei
 
 4. *Estradas*: Clique no botão de alternância para mostrar estradas; desative para ocultar estradas. As estradas só aparecem com níveis de zoom mais elevados.
 
-![Globo 3D com o mapa base de satélite e o menu 'MAP CONTROLS' aberto: 3D Globe, Grayscale, Dark, Satellite, Labels e Roads](images/manage-labels-and-basemaps-01.png)
+    ![Mapa base escuro em torno de São Paulo com o nível de zoom 7 e as estradas ativadas, e o menu 'CONTROLES DE MAPA' aberto com 'Escuro' e 'Estradas' destacados](images/manage-labels-and-basemaps-02.png)
 
-![Mapa base escuro em torno de São Paulo com o nível de zoom 7 e as estradas ativadas, e o menu 'CONTROLES DE MAPA' aberto com 'Escuro' e 'Estradas' destacados](images/manage-labels-and-basemaps-02.png)
+![Globo 3D com o mapa base de satélite e o menu 'MAP CONTROLS' aberto: 3D Globe, Grayscale, Dark, Satellite, Labels e Roads](images/manage-labels-and-basemaps-01.png)

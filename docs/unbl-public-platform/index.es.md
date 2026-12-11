@@ -18,7 +18,7 @@ Esta guía aborda las siguientes preguntas:
 - **[¿Cómo puedo navegar entre el sitio web del UN Biodiversity Lab y la aplicación de mapas?](3_navigate.md)**
 - **[¿Cómo puedo cambiar el idioma?](4_language.md)**
 - **[¿Cómo puedo ajustar la vista del mapa?](5_adjust_mapview.md)**
-- **[¿Cómo puedo añadir o eliminar etiquetas de lugares y carreteras, o cambiar a la vista de Globo 3D o satelital del mapa base?](6_manage_labels_and_basemaps.md)**
+- **[¿Cómo puedo mostrar u ocultar etiquetas de lugares y carreteras, o cambiar a la vista de Globo 3D o satelital?](6_manage_labels_and_basemaps.md)**
 - **[¿Cómo puedo encontrar mi país?](7_find_country.md)**
 - **[¿Qué métricas dinámicas hay disponibles para mi país/área de interés?](8_dynamic_metrics1.md)**
 - **[¿Cómo puedo encontrar conjuntos de datos adicionales para mi país?](9_find_layers.md)**

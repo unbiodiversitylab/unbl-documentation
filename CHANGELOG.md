@@ -24,10 +24,13 @@ Add an entry under **Unreleased** in the same PR as your change. Group entries a
   find a country, dynamic metrics, find datasets (figure 2), DPG open data, clip and
   export, and download global datasets. Steps and alt text updated to match (Dashboard
   menu order, dataset information in the legend, the clip and export panel's child
-  layer list, translated controls named as the app shows them), and a new account icon
-  in the text where the steps mention it. The base map page's
-  title now mentions switching to 3D Globe, and a new figure 2 shows the dark base map
-  with roads switched on at zoom level 7 (all five languages).
+  layer list, the DPG open data steps' category and CLEAR options, translated controls
+  named as the app shows them), and new account and filter icons in the text where the
+  steps mention them (the filter icon also on the find a country, find datasets,
+  dataset information, time series and workspace viewing pages). The base map page is renamed "How do I show or hide place labels
+  and roads, or switch to 3D Globe or satellite view?", and a new figure 2 under the
+  Roads step shows the dark base map with roads switched on at zoom level 7 (all five
+  languages).
 - Customize dataset views: new legend screenshot in all five languages (now with a
   Portuguese one), with alt text naming the layers shown; information, opacity, show and
   hide icons retaken from the current legend (the show icon is no longer squashed).

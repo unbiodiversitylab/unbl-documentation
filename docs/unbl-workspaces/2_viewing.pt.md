@@ -77,7 +77,7 @@ O seu espaço de trabalho UNBL oferece-lhe a capacidade de visualizar quaisquer 
 
 Para pesquisar conjuntos de dados disponíveis:
 
-1.	Clique no botão 'DATASETS'. As camadas de dados dos espaços de trabalho que selecionou preencherão este separador automaticamente.
+1.	Clique no separador 'DATASETS'. As camadas de dados dos espaços de trabalho que selecionou preencherão este separador automaticamente.
 
 2.	Para pesquisar um conjunto de dados, pode:
 
@@ -85,7 +85,7 @@ Para pesquisar conjuntos de dados disponíveis:
 
 	**OU**
 
-	b.	Clicar para expandir a caixa 'FILTERS' e selecionar o seu filtro de interesse. Pode então selecionar o resultado desejado na lista de resultados de pesquisa.
+	b.	Clicar em 'FILTERS' ![Filtros](images/icons/filter.png){.inline-icon} para expandir a caixa de filtros e selecionar o seu filtro de interesse. Pode então selecionar o resultado desejado na lista de resultados de pesquisa.
 
 	**OU**
 

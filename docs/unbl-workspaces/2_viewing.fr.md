@@ -77,7 +77,7 @@ Votre espace de travail UNBL vous offre la possibilité de visualiser toutes les
 
 Pour rechercher les jeux de données disponibles :
 
-1.	Cliquez sur le bouton « JEUX DE DONNEES ». Les couches de données des espaces de travail que vous avez sélectionnés rempliront cet onglet automatiquement.
+1.	Cliquez sur l'onglet « JEUX DE DONNEES ». Les couches de données des espaces de travail que vous avez sélectionnés rempliront cet onglet automatiquement.
 
 2.	Pour rechercher un jeu de données, vous pouvez soit :
 
@@ -85,7 +85,7 @@ Pour rechercher les jeux de données disponibles :
 
 	**OU**
 
-	b.	Cliquer pour développer la boîte « FILTRES » et sélectionner votre filtre d'intérêt. Vous pouvez ensuite sélectionner le résultat souhaité dans la liste des résultats de recherche.
+	b.	Cliquer sur « FILTRES » ![Filtres](images/icons/filter.png){.inline-icon} pour développer la boîte de filtres et sélectionner votre filtre d'intérêt. Vous pouvez ensuite sélectionner le résultat souhaité dans la liste des résultats de recherche.
 
 	**OU**
 

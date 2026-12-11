@@ -22,6 +22,6 @@ To search for an area of interest, you can either:
 
 	**OR**
 
-2. Click on the 'PLACES' tab, click to expand the filters box, and select your filter of interest. You then can select the desired place from the search result list. 
+2. Click on the 'PLACES' tab, click on 'FILTERS' ![Filters](images/icons/filter-icon.png){.inline-icon} to expand the filters box, and select your filter of interest. You then can select the desired place from the search result list. 
 
 ![PLACES tab open, with the tab, the search box, FILTERS and the Place type options highlighted](images/find-country-01.png)

@@ -115,7 +115,7 @@ plugins:
             How do I navigate between the UN Biodiversity Lab website and map app?: ¿Cómo navego entre el sitio web del UN Biodiversity Lab y la aplicación de mapas?
             How do I change the language?: ¿Cómo cambio el idioma?
             How do I adjust my map view?: ¿Cómo ajusto la vista del mapa?
-            How do I add/remove place labels, roads, or switch to 3D Globe or satellite view from the base map?: ¿Cómo agrego/elimino etiquetas de lugares y carreteras, o cambio a la vista de Globo 3D o satelital del mapa base?
+            How do I show or hide place labels and roads, or switch to 3D Globe or satellite view?: ¿Cómo muestro u oculto etiquetas de lugares y carreteras, o cambio a la vista de Globo 3D o satelital?
             How do I find my country?: ¿Cómo encuentro mi país?
             What dynamic metrics are available for my country?: ¿Qué métricas dinámicas están disponibles para mi país?
             How do I find additional datasets for my country?: ¿Cómo encuentro conjuntos de datos adicionales para mi país?
@@ -187,7 +187,7 @@ plugins:
             How do I navigate between the UN Biodiversity Lab website and map app?: Comment puis-je naviguer entre le site web du UN Biodiversity Lab et l'application cartographique ?
             How do I change the language?: Comment puis-je changer la langue ?
             How do I adjust my map view?: Comment puis-je ajuster ma vue de carte ?
-            How do I add/remove place labels, roads, or switch to 3D Globe or satellite view from the base map?: Comment puis-je ajouter/supprimer les étiquettes de lieux, les routes, ou passer à la vue Globe 3D ou satellite de la carte de base ?
+            How do I show or hide place labels and roads, or switch to 3D Globe or satellite view?: Comment puis-je afficher ou masquer les étiquettes de lieux et les routes, ou passer à la vue Globe 3D ou satellite ?
             How do I find my country?: Comment puis-je trouver mon pays ?
             What dynamic metrics are available for my country?: Quelles métriques dynamiques sont disponibles pour mon pays ?
             How do I find additional datasets for my country?: Comment puis-je trouver des ensembles de données supplémentaires pour mon pays ?
@@ -259,7 +259,7 @@ plugins:
             How do I navigate between the UN Biodiversity Lab website and map app?: Como navego entre o sítio Web do UN Biodiversity Lab e a aplicação de mapas?
             How do I change the language?: Como altero o idioma?
             How do I adjust my map view?: Como ajusto a visualização do mapa?
-            How do I add/remove place labels, roads, or switch to 3D Globe or satellite view from the base map?: Como adiciono/removo etiquetas de locais, estradas ou mudo para a vista de Globo 3D ou de satélite do mapa base?
+            How do I show or hide place labels and roads, or switch to 3D Globe or satellite view?: Como mostro ou oculto etiquetas de locais e estradas, ou mudo para a vista de Globo 3D ou de satélite?
             How do I find my country?: Como encontro o meu país?
             What dynamic metrics are available for my country?: Que métricas dinâmicas estão disponíveis para o meu país?
             How do I find additional datasets for my country?: Como encontro conjuntos de dados adicionais para o meu país?
@@ -331,7 +331,7 @@ plugins:
             How do I navigate between the UN Biodiversity Lab website and map app?: Как мне переходить между веб-сайтом UN Biodiversity Lab и картографическим приложением
             How do I change the language?: Как мне изменить язык?
             How do I adjust my map view?: Как мне маневрировать просмотром карты?
-            How do I add/remove place labels, roads, or switch to 3D Globe or satellite view from the base map?: Как мне добавить/удалить метки мест, дороги или переключиться на 3D-глобус или спутниковый вид в базовой карте?
+            How do I show or hide place labels and roads, or switch to 3D Globe or satellite view?: Как мне показать или скрыть метки мест и дороги либо переключиться на 3D-глобус или спутниковый вид?
             How do I find my country?: Как мне найти свою страну?
             What dynamic metrics are available for my country?: Какие динамические показатели доступны для моей страны/области, представляющею интерес?
             How do I find additional datasets for my country?: Как мне найти дополнительные наборы данных для моей страны?
@@ -476,7 +476,7 @@ nav:
       - How do I navigate between the UN Biodiversity Lab website and map app?: unbl-public-platform/3_navigate.md
       - How do I change the language?: unbl-public-platform/4_language.md
       - How do I adjust my map view?: unbl-public-platform/5_adjust_mapview.md
-      - How do I add/remove place labels, roads, or switch to 3D Globe or satellite view from the base map?: unbl-public-platform/6_manage_labels_and_basemaps.md
+      - How do I show or hide place labels and roads, or switch to 3D Globe or satellite view?: unbl-public-platform/6_manage_labels_and_basemaps.md
       - How do I find my country?: unbl-public-platform/7_find_country.md
       - What dynamic metrics are available for my country?: unbl-public-platform/8_dynamic_metrics1.md
       - How do I find additional datasets for my country?: unbl-public-platform/9_find_layers.md

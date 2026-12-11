@@ -33,9 +33,9 @@ Para o fazer:
 
 	![Página do local Colômbia com o menu de três pontos aberto e destacado, com 'Recortar e Exportar Camadas' e 'Baixar GeoJSON'](images/clip-export-01.png)
 
-3.  Escreva o nome do conjunto de dados que pretende descarregar ou selecione-o na lista 'Selecione a camada para download'. Se o conjunto de dados contiver várias camadas, por exemplo uma por ano, selecione na segunda lista a que pretende descarregar. Alguns conjuntos de dados não podem ser descarregados devido a restrições do fornecedor ou da licença. Tem a opção de descarregar as camadas recortadas em formato raster GeoTIFF ou em formato de ficheiro de imagem PNG.
+3.  Escreva o nome do conjunto de dados que pretende descarregar ou selecione-o na lista 'Selecione a camada para download'. Se o conjunto de dados contiver várias camadas, por exemplo uma por ano, selecione a que pretende descarregar na segunda lista, 'Selecione a camada secundária de' seguido do nome do conjunto de dados. Alguns conjuntos de dados não podem ser descarregados devido a restrições do fornecedor ou da licença. Tem a opção de descarregar as camadas recortadas em formato raster GeoTIFF ou em formato de ficheiro de imagem PNG.
 
-4. Clique em descarregar.
+4. Clique em 'BAIXAR'.
 
 	- A fonte de dados selecionada será recortada para a caixa delimitadora em torno do país.
 

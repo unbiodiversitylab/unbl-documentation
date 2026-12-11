@@ -72,7 +72,7 @@ Your UNBL workspace offers you the ability to visualize any data added to your U
 
 To search for available datasets: 
 
-1.	Click on the ‘DATASETS’ button. The data layers from the workspaces you have selected will populate this tab automatically.
+1.	Click on the ‘DATASETS’ tab. The data layers from the workspaces you have selected will populate this tab automatically.
 
 2.	To search for a dataset, you can either:
 
@@ -80,7 +80,7 @@ To search for available datasets:
 
 	**OR**
 
-	b.	Click to expand the 'FILTERS’ box and select your filter of interest. You then can select the desired result in the search result list. 
+	b.	Click on ‘FILTERS’ ![Filters](images/icons/filter.png){.inline-icon} to expand the filters box and select your filter of interest. You then can select the desired result in the search result list. 
 	
 	**OR**
 	
