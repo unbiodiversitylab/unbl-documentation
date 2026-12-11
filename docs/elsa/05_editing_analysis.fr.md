@@ -1,5 +1,5 @@
 ---
-source_rev: 23d17b970bfb181c7d29ae84bebaf0e69a7a14b6
+source_rev: 4a9ffaad7d0237143c06c8dad6852738a9575175
 translation_status: machine
 ---
 # Modification d'une analyse ELSA
@@ -94,6 +94,9 @@ Le facteur de pénalité de limites est utilisé pour favoriser la cohésion spa
 <figcaption>Figure 9. Ajustement du facteur de pénalité de limite</figcaption>
 </figure>
 
+!!! tip
+    Pour voir l'effet du facteur de pénalité de limites avant de lancer une analyse, essayez-le dans l'[exercice pratique de planification](planning_exercise.md#exercise).
+
 ## Modification des pondérations des caractéristiques de planification
 
 Pour modifier les pondérations des caractéristiques de planification, cliquez sur le bouton « SET FEATURE WEIGHTS » (Définir les pondérations des caractéristiques) situé dans le coin supérieur droit de la fenêtre contextuelle d'analyse.
@@ -113,6 +116,9 @@ Pour obtenir la liste complète des données d'entrée, ainsi que les cibles KMG
 ![Onglet « SET FEATURE WEIGHTS » listant les caractéristiques de planification avec thème, objectif politique et pondération](images/editing-analysis-05.png){#fig-edit-weights}
 <figcaption>Figure 10. Modification des pondérations</figcaption>
 </figure>
+
+!!! tip
+    Pour voir comment les pondérations modifient les zones sélectionnées, essayez-les dans l'[exercice pratique de planification](planning_exercise.md#exercise).
 
 ## Afficher les couches d'entrée
 

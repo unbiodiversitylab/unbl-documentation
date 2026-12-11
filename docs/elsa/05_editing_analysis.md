@@ -90,6 +90,9 @@ Steps:
 <figcaption> Figure 9. Adjustment of the boundary penalty factor</figcaption>
 </figure>
 
+!!! tip
+    To see what the boundary penalty factor does before you run an analysis, try it in the [hands-on planning exercise](planning_exercise.md#exercise).
+
 ## Editing the weights of planning features
 
 To edit planning feature weights, click on the ‘SET FEATURE WEIGHTS’ button near the top-right corner of the analysis run pop-up window. 
@@ -109,6 +112,9 @@ For a full list of input data, as well as which KMGBF targets they are used to m
 ![SET FEATURE WEIGHTS tab listing planning features with theme, policy target and weight](images/editing-analysis-05.png){#fig-edit-weights}
 <figcaption> Figure 10. Editing weights</figcaption>
 </figure>
+
+!!! tip
+    To see how weights change which areas are chosen, try them in the [hands-on planning exercise](planning_exercise.md#exercise).
 
 ## View input layers
 

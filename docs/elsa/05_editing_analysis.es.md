@@ -1,5 +1,5 @@
 ---
-source_rev: 1242819c271876b7abc7ddce11718e01b3bc3ed4
+source_rev: 4a9ffaad7d0237143c06c8dad6852738a9575175
 translation_status: machine
 ---
 # Edición de una ejecución de análisis ELSA 
@@ -95,6 +95,9 @@ Pasos:
 <figcaption>Figura 9. Ajuste del factor de penalización de los límites</figcaption>
 </figure>
 
+!!! tip
+    Para ver el efecto del factor de penalización por límites antes de ejecutar un análisis, pruébelo en el [ejercicio práctico de planificación](planning_exercise.md#exercise).
+
 ## Edición de las ponderaciones de las características de planificación  
 
 Para editar las ponderaciones de las características de planificación, haga clic en el botón «ESTABLECER PONDERACIONES DE CARACTERÍSTICAS» situado en la esquina superior derecha de la ventana emergente de ejecución del análisis.   
@@ -114,6 +117,9 @@ Para obtener una lista completa de los datos de entrada, así como de las Metas 
 ![Pestaña «ESTABLECER PONDERACIONES DE CARACTERÍSTICAS» con características de planificación, tema, objetivo político y ponderación](images/editing-analysis-05.png){#fig-edit-weights}
 <figcaption>Figura 10. Edición de ponderaciones</figcaption>
 </figure>
+
+!!! tip
+    Para ver cómo las ponderaciones cambian las áreas seleccionadas, pruébelas en el [ejercicio práctico de planificación](planning_exercise.md#exercise).
 
 ## Ver capas de entrada
 

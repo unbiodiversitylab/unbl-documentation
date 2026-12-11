@@ -1,5 +1,5 @@
 ---
-source_rev: 3efc0a6ccf9e69fdcf72ed40044f65c22639b382
+source_rev: 4a9ffaad7d0237143c06c8dad6852738a9575175
 translation_status: machine
 ---
 
@@ -12,6 +12,7 @@ Modifications récentes de ce guide de l'utilisateur. Pour toute question, écri
 
 ## Décembre 2026
 
+- **Essayez d'abord** : un nouvel [exercice pratique de planification](elsa/planning_exercise.md) dans le guide ELSA vous permet de définir vous-même des objectifs, des pondérations et un facteur de pénalité de limites sur une petite grille, avant d'utiliser l'outil ELSA.
 - Les **informations sur les ensembles de données** s'ouvrent désormais dans la légende : étapes et captures d'écran mises à jour, et comment les replier. Une nouvelle section explique comment cliquer sur une forme d'un ensemble de données vectorielles pour afficher des informations sur cette zone. Voir [Comment trouver plus d'informations sur chaque ensemble de données ?](unbl-public-platform/11_find_layer_info.md)
 - **Séries chronologiques** : la plupart des ensembles de données chronologiques disposent désormais d'une chronologie avec un bouton Lire dans leur légende, au lieu d'un menu déroulant des années. Voir [Quelles sont les options disponibles pour visualiser les ensembles de données chronologiques ?](unbl-public-platform/13_time_series_data.md)
 - **Trier et regrouper la liste des ensembles de données** : triez les ensembles de données de A à Z ou de Z à A, affichez d'abord les plus récemment ajoutés, ou regroupez-les par catégorie pour les parcourir par thème. Voir [Comment trouver des ensembles de données supplémentaires pour mon pays ?](unbl-public-platform/9_find_layers.md#sort-and-group-the-dataset-list)

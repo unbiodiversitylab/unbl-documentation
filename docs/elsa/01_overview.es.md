@@ -1,5 +1,5 @@
 ---
-source_rev: be39f8f2e5aa0c69faa532076a4f4e8b7c307cce
+source_rev: 4a9ffaad7d0237143c06c8dad6852738a9575175
 translation_status: machine
 ---
 # Descripción general de la Herramienta de Planificación Espacial Integrada ELSA  
@@ -17,3 +17,5 @@ Para obtener más información sobre la ciencia que respalda el proceso de prior
 - [Preimpresión: Marco operativo para cartografiar las zonas esenciales para la vida (ELSA) para la biodiversidad, el clima y el desarrollo sostenible](https://www.biorxiv.org/content/10.1101/2024.11.25.625159v1.full.pdf)
 
 - [Resumen técnico: Herramientas de priorización espacial disponibles para apoyar los procesos nacionales de planificación espacial](https://unbiodiversitylab.org/es/integrated-spatial-planning/)
+
+- [Pruébelo primero: un ejercicio práctico de planificación](planning_exercise.md): establezca usted mismo metas, ponderaciones y un factor de penalización de los límites en una cuadrícula pequeña, en unos diez minutos.
