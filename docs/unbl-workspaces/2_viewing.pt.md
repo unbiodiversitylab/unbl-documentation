@@ -13,7 +13,7 @@ Se é um utilizador registado a quem foi concedido acesso a um ou múltiplos esp
 
 2.	Clique no botão **WORKSPACES** no canto superior esquerdo. Isto mostrará os espaços de trabalho aos quais pertence.
 
-3.	Pode ver os recursos (lugares e conjuntos de dados) de cada espaço de trabalho independentemente, ou ao mesmo tempo se for membro de mais de um espaço de trabalho. Prima o botão de alternância para os espaços de trabalho que deseja incluir na sua vista do mapa.
+3.	Pode ver os recursos (lugares e conjuntos de dados) de cada espaço de trabalho independentemente, ou ao mesmo tempo se for membro de mais de um espaço de trabalho. Prima o botão de alternância ![Interruptor ligado](images/icons/toggle-on.png){.inline-icon} para ativar os espaços de trabalho que deseja incluir na sua vista do mapa.
 
 	!!! note
 		Pode alternar/desalternar todos os espaços de trabalho de uma vez usando o botão de alternância **Map View** no topo.
@@ -91,7 +91,7 @@ Para pesquisar conjuntos de dados disponíveis:
 
 	c.	Clicar para expandir o menu suspenso **Dataset tags** e selecionar a sua etiqueta de interesse. Pode então selecionar o resultado desejado na lista de resultados de pesquisa.
 
-3.	Clique no botão de alternância à direita do nome do conjunto de dados para carregar este conjunto de dados na vista do mapa.
+3.	Clique no botão de alternância ![Interruptor desligado](images/icons/toggle-off.png){.inline-icon} à direita do nome do conjunto de dados para carregar este conjunto de dados na vista do mapa.
 
 4.	Clique no botão de alternância novamente ou clique no ícone ![Fechar](images/icons/cross.png){.inline-icon} na legenda da camada para remover este conjunto de dados.
 

@@ -43,7 +43,7 @@ translation_status: machine
 4. Pour replier les informations, cliquez de nouveau sur l'icône ![Informations (développées)](images/icons/info-icon-expanded.png){.inline-icon}.
 
 !!! tip
-    Vous pouvez aussi consulter les informations d'un ensemble de données avant de le charger. Dans l'onglet **DONNÉES**, cliquez sur l'icône ![Informations](images/icons/info-icon.png){.inline-icon} à côté du bouton d'activation de l'ensemble de données. Les informations s'ouvrent dans un panneau à côté de la barre latérale ; cliquez sur le bouton de fermeture (X) pour le fermer.
+    Vous pouvez aussi consulter les informations d'un ensemble de données avant de le charger. Dans l'onglet **DONNÉES**, cliquez sur l'icône ![Informations](images/icons/info-icon.png){.inline-icon} à côté du bouton d'activation de l'ensemble de données ![Interrupteur désactivé](images/icons/toggle-off-icon.png){.inline-icon}. Les informations s'ouvrent dans un panneau à côté de la barre latérale ; cliquez sur le bouton de fermeture (X) pour le fermer.
 
 ## Informations sur une zone d'un ensemble de données vectorielles
 

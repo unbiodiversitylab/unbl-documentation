@@ -8,7 +8,7 @@ If you are a registered user who has been granted access to one or multiple UNBL
 
 2.	Click the **WORKSPACES** button in the top-left corner. This will display the workspaces you belong to.
 
-3.	You can view the assets (places and datasets) for each workspace independently, or at the same time if you are a member of more than one workspace. Press the toggle button for workspaces you want to include in your map view. 
+3.	You can view the assets (places and datasets) for each workspace independently, or at the same time if you are a member of more than one workspace. Press the toggle button on ![Toggle on](images/icons/toggle-on.png){.inline-icon} for workspaces you want to include in your map view. 
 
 	!!! note
 		You can toggle/untoggle all workspaces at once using the top-most **Map View** toggle button.
@@ -86,7 +86,7 @@ To search for available datasets:
 	
 	c.	Click to expand the **Dataset tags** dropdown menu and select your tag of interest. You then can select the desired result in the search result list.
 	
-3.	Click the toggle button to the right of the dataset name to load this dataset to the map view. 
+3.	Click the toggle button ![Toggle off](images/icons/toggle-off.png){.inline-icon} to the right of the dataset name to load this dataset to the map view. 
 
 4.	Click the toggle button again or click the ![Close](images/icons/cross.png){.inline-icon} icon in the layer legend to remove this dataset.
 

@@ -120,9 +120,9 @@ For a full list of input data, as well as which KMGBF targets they are used to m
 
 If you want to view planning features before setting weights, you can either:
 
-- Minimize and drag the pop-up window, and select the layers you want to view by clicking on the toggle button in the **View on Map** column
+- Minimize and drag the pop-up window, and select the layers you want to view by clicking on the toggle button ![Toggle off](images/icons/toggle-off-icon.png){.inline-icon} in the **View on Map** column
 
-- Exit the pop-up window by clicking **SAVE FOR LATER** in the bottom-right corner (you can come back to your saved draft analysis run after viewing the desired planning features), then click on the **INPUT LAYERS** option next to the **ANALYSIS RUNS** option in the left tool tab. Click on the toggle button to view specific layers.
+- Exit the pop-up window by clicking **SAVE FOR LATER** in the bottom-right corner (you can come back to your saved draft analysis run after viewing the desired planning features), then click on the **INPUT LAYERS** option next to the **ANALYSIS RUNS** option in the left tool tab. Click on the toggle button ![Toggle off](images/icons/toggle-off-icon.png){.inline-icon} to view specific layers.
 
 <figure markdown>
 ![INPUT LAYERS tab, minimize button and View on Map toggle highlighted over a Cuba map](images/editing-analysis-06.png)
@@ -133,7 +133,7 @@ Each individual input planning feature layer included in the ELSA analysis is sp
 
 In sum: 
 
-* Click the toggle button for each action zone/lock-in zone/input planning feature layer you want to display.
+* Click the toggle button ![Toggle off](images/icons/toggle-off-icon.png){.inline-icon} for each action zone/lock-in zone/input planning feature layer you want to display.
 * Click the toggle button again to remove the selected layer from the view.  
 * You have the option to view additional information (description of the layer, original input layers, source) for currently toggled layers by clicking on the round **i** icon either in the individual layer’s legend or next to the toggle button for each layer. 
 

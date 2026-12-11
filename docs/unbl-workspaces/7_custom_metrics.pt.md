@@ -67,7 +67,7 @@ Criar uma métrica implica escolher que camadas GeoTIFF do espaço de trabalho d
 
 	![Página de nova métrica com título, slug, camada de origem de dados e intervalos do histograma preenchidos](images/custom-metrics-02.png)
 
-4. Na página de edição da métrica que aparece, ative o botão **Published** para publicar a métrica.
+4. Na página de edição da métrica que aparece, ative o botão **Published** ![Interruptor desligado](images/icons/toggle-off.png){.inline-icon} para publicar a métrica.
 
 ## Etapa 4: Criar um widget
 
@@ -147,7 +147,7 @@ Depois de configurada a métrica personalizada, é necessário criar um widget p
 
 	f)ii) Para métricas criadas com uma camada categórica, está disponível uma opção de alternância adicional chamada **Use layer categories**.
 
-	A opção está ativada por defeito e especifica que o gráfico categórico do widget deve usar as mesmas categorias de camada configuradas na camada raster associada no UNBL. Caso os utilizadores pretendam usar no gráfico do widget categorias diferentes das especificadas na camada raster associada (por exemplo, para agregar as categorias da camada original num agrupamento de categorias simplificado), devem desativar a opção **Use layer categories**. Será então pedido ao utilizador que especifique uma lista exaustiva das categorias a usar no gráfico, sendo necessário preencher os seguintes parâmetros para cada categoria:
+	A opção está ativada por defeito e especifica que o gráfico categórico do widget deve usar as mesmas categorias de camada configuradas na camada raster associada no UNBL. Caso os utilizadores pretendam usar no gráfico do widget categorias diferentes das especificadas na camada raster associada (por exemplo, para agregar as categorias da camada original num agrupamento de categorias simplificado), devem desativar a opção **Use layer categories** ![Interruptor ligado](images/icons/toggle-on.png){.inline-icon}. Será então pedido ao utilizador que especifique uma lista exaustiva das categorias a usar no gráfico, sendo necessário preencher os seguintes parâmetros para cada categoria:
 
 	- **Label**: O nome da categoria
 
@@ -165,7 +165,7 @@ Depois de configurada a métrica personalizada, é necessário criar um widget p
 
 	![Página New Widget preenchida com X-Axis Label definido e o botão SAVE AND VIEW DETAILS](images/custom-metrics-14.png)
 
-4. Na página de edição do widget que aparece, ative o botão **Published** para publicar o widget.
+4. Na página de edição do widget que aparece, ative o botão **Published** ![Interruptor desligado](images/icons/toggle-off.png){.inline-icon} para publicar o widget.
 
 ## Etapa 5: Criar um painel de controlo
 
@@ -191,7 +191,7 @@ Um painel de controlo funciona como a interface de utilizador que apresenta a m�
 
 	![Página de novo painel de controlo com título, slug, descrição e um widget incluído preenchidos](images/custom-metrics-16.png)
 
-4. Na página de edição do painel de controlo que aparece, ative o botão **Published** para publicar o painel de controlo.
+4. Na página de edição do painel de controlo que aparece, ative o botão **Published** ![Interruptor desligado](images/icons/toggle-off.png){.inline-icon} para publicar o painel de controlo.
 
 !!! note
 	Se já tiver um painel de controlo e quiser adicionar-lhe widgets recém-configurados, pode editar o painel de controlo existente e adicionar widgets incluídos clicando no ícone de caneta do painel de controlo na lista de entradas de painéis de controlo que aparece na página de administração depois de escolher **Dashboards** no menu suspenso.
@@ -200,7 +200,7 @@ Um painel de controlo funciona como a interface de utilizador que apresenta a m�
 
 Para visualizar as suas métricas personalizadas:
 
-1. Na vista do mapa UNBL, certifique-se de que o seu espaço de trabalho está ativado.
+1. Na vista do mapa UNBL, certifique-se de que o seu espaço de trabalho está ativado ![Interruptor ligado](images/icons/toggle-on.png){.inline-icon}.
 
 	![Menu de espaços de trabalho na vista do mapa com o botão de alternância de um espaço de trabalho ativado e destacado](images/custom-metrics-17.png){style="width:600px !important" }
 

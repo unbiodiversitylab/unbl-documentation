@@ -27,7 +27,7 @@ Pour visualiser les ensembles de données chronologiques :
 
     ![Filtres ouverts dans l'onglet DONNÉES, avec l'étiquette Time series sélectionnée sous Étiquettes du jeu de données](images/time-series-data-01.png){style="width:380px !important"}
 
-2. Activez l'ensemble de données qui vous intéresse. Sa légende affiche une chronologie sous le nom de l'ensemble de données.
+2. Activez l'ensemble de données qui vous intéresse ![Interrupteur activé](images/icons/toggle-on-icon.png){.inline-icon}. Sa légende affiche une chronologie sous le nom de l'ensemble de données.
 
 3. Utilisez la chronologie pour choisir ce que la carte affiche :
 

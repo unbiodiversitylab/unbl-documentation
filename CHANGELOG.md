@@ -30,10 +30,16 @@ Add an entry under **Unreleased** in the same PR as your change. Group entries a
   layer list, the DPG open data steps' category and CLEAR options, translated controls
   named as the app shows them), and new account and filter icons in the text where the
   steps mention them (the filter icon also on the find a country, find datasets,
-  dataset information, time series and workspace viewing pages). The base map page is renamed "How do I show or hide place labels
-  and roads, or switch to 3D Globe or satellite view?", and a new figure 2 under the
-  Roads step shows the dark base map with roads switched on at zoom level 7 (all five
-  languages).
+  dataset information, time series and workspace viewing pages). The base map page is
+  renamed "How do I show or hide place labels and roads, or switch to 3D Globe or
+  satellite view?", and a new figure 2 under the Roads step shows the dark base map with
+  roads switched on at zoom level 7 (all five languages).
+- Toggle icons beside the steps that use a toggle (all five languages). Switched off
+  where the reader clicks a switched-off toggle (find datasets, DPG open data, dataset
+  information, dynamic metrics, add places, Published in custom metrics, workspace
+  datasets, and ELSA's editing, heatmap and download pages); switched on where the text
+  says the toggle is or goes on (time series, choosing workspaces, whose step now reads
+  "Press the toggle button on", Use layer categories, and a workspace that should be on).
 - Customize dataset views: new legend screenshot in all five languages (now with a
   Portuguese one), with alt text naming the layers shown; information, opacity, show and
   hide icons retaken from the current legend (the show icon is no longer squashed).

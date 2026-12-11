@@ -62,7 +62,7 @@ Crear una métrica implica elegir qué capas GeoTIFF del espacio de trabajo se d
 
 	![Página de nueva métrica con título, slug, capa de origen de datos e intervalos del histograma completados](images/custom-metrics-02.png)
 
-4. En la página de edición de métrica que aparece, active el botón **Published** para publicar la métrica.
+4. En la página de edición de métrica que aparece, active el botón **Published** ![Interruptor desactivado](images/icons/toggle-off.png){.inline-icon} para publicar la métrica.
 
 ## Paso 4: Crear un widget
 
@@ -142,7 +142,7 @@ Una vez configurada la métrica personalizada, es necesario crear un widget para
 
 	f)ii) Para las métricas creadas usando una capa categórica, está disponible una opción de alternancia adicional llamada **Use layer categories**.
 
-	La opción está activada por defecto y especifica que el gráfico de widget categórico debe usar las mismas categorías de capa que las configuradas en la capa raster asociada en UNBL. Si los usuarios desean usar categorías de gráfico de widget diferentes a las especificadas en la capa raster asociada, deben desactivar la opción **Use layer categories**. Esto solicitará al usuario que especifique una lista exhaustiva de categorías que deben usarse en el gráfico, con cada categoría requiriendo que se rellenen los siguientes parámetros:
+	La opción está activada por defecto y especifica que el gráfico de widget categórico debe usar las mismas categorías de capa que las configuradas en la capa raster asociada en UNBL. Si los usuarios desean usar categorías de gráfico de widget diferentes a las especificadas en la capa raster asociada, deben desactivar la opción **Use layer categories** ![Interruptor activado](images/icons/toggle-on.png){.inline-icon}. Esto solicitará al usuario que especifique una lista exhaustiva de categorías que deben usarse en el gráfico, con cada categoría requiriendo que se rellenen los siguientes parámetros:
 
 	- **Label**: El nombre de la categoría
 
@@ -160,7 +160,7 @@ Una vez configurada la métrica personalizada, es necesario crear un widget para
 
 	![Página New Widget completada con X-Axis Label rellenado y el botón SAVE AND VIEW DETAILS](images/custom-metrics-14.png)
 
-4. En la página de edición de widget que aparece, active el botón **Published** para publicar el widget.
+4. En la página de edición de widget que aparece, active el botón **Published** ![Interruptor desactivado](images/icons/toggle-off.png){.inline-icon} para publicar el widget.
 
 ## Paso 5: Crear un panel de control
 
@@ -186,7 +186,7 @@ Un panel de control actúa como la interfaz de usuario que muestra la métrica y
 
 	![Página de nuevo panel de control con título, slug, descripción y un widget incluido completados](images/custom-metrics-16.png)
 
-4. En la página de edición de panel de control que aparece, active el botón **Published** para publicar el panel de control.
+4. En la página de edición de panel de control que aparece, active el botón **Published** ![Interruptor desactivado](images/icons/toggle-off.png){.inline-icon} para publicar el panel de control.
 
 !!! note
 	Si ya tiene un panel de control existente y desea añadirle widgets recién configurados, puede editar su panel de control existente y añadir widgets incluidos haciendo clic en el icono de lápiz del panel de control en la lista de entradas de panel de control que aparecen en la página de administración después de elegir **Dashboards** en el menú desplegable.
@@ -195,7 +195,7 @@ Un panel de control actúa como la interfaz de usuario que muestra la métrica y
 
 Para ver sus métricas personalizadas:
 
-1. En la vista de mapa de UNBL, asegúrese de que su espacio de trabajo esté activado.
+1. En la vista de mapa de UNBL, asegúrese de que su espacio de trabajo esté activado ![Interruptor activado](images/icons/toggle-on.png){.inline-icon}.
 
 	![Menú de espacios de trabajo en la vista de mapa con el interruptor de un espacio de trabajo activado y resaltado](images/custom-metrics-17.png){style="width:600px !important" }
 

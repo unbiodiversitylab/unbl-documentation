@@ -60,7 +60,7 @@ Creating a metric involves choosing which GeoTIFF layers in the workspace should
 	
 	![New metric page with title, slug, layer data source and histogram bins filled in](images/custom-metrics-02.png)
 
-4. In the edit metric page that appears, toggle the **Published** button on to publish the metric.
+4. In the edit metric page that appears, toggle the **Published** button ![Toggle off](images/icons/toggle-off.png){.inline-icon} on to publish the metric.
 	
 ## Step 4: Create a widget
 
@@ -140,7 +140,7 @@ Once the custom metric has been configured, it is necessary to create a widget f
 	
 	f)ii) For metrics created using a categorical layer, an additional toggle option is available called **Use layer categories**. 
 	
-	The option is toggled on by default and specifies that the categorical widget chart should use the same layer categories as those configured in the associated raster layer on UNBL. Should users wish to use widget chart categories that are different from those specified in the associated raster layer (e.g., to collate categories in the original layer into a simplified grouping of categories), they should toggle the **Use layer categories** option off. This will prompt the user to specify an exhaustive list of categories that should be used in the chart, with each category requiring the following parameters to be filled in:
+	The option is toggled on by default and specifies that the categorical widget chart should use the same layer categories as those configured in the associated raster layer on UNBL. Should users wish to use widget chart categories that are different from those specified in the associated raster layer (e.g., to collate categories in the original layer into a simplified grouping of categories), they should toggle the **Use layer categories** option ![Toggle on](images/icons/toggle-on.png){.inline-icon} off. This will prompt the user to specify an exhaustive list of categories that should be used in the chart, with each category requiring the following parameters to be filled in:
 	
 	- **Label**: The name of the category
 	
@@ -158,7 +158,7 @@ Once the custom metric has been configured, it is necessary to create a widget f
 	
 	![Completed New Widget page with X-Axis Label filled in and SAVE AND VIEW DETAILS button](images/custom-metrics-14.png)
 	
-4. In the edit widget page that appears, toggle the **Published** button on to publish the widget.
+4. In the edit widget page that appears, toggle the **Published** button ![Toggle off](images/icons/toggle-off.png){.inline-icon} on to publish the widget.
 
 ## Step 5: Create a dashboard
 
@@ -184,7 +184,7 @@ A dashboard acts as the user interface which displays the metric and associated 
 	
 	![New dashboard page with title, slug, description and one included widget filled in](images/custom-metrics-16.png)
 	
-4. In the edit dashboard page that appears, toggle the **Published** button on to publish the dashboard.
+4. In the edit dashboard page that appears, toggle the **Published** button ![Toggle off](images/icons/toggle-off.png){.inline-icon} on to publish the dashboard.
 
 !!! note
 	If you already have an existing dashboard, and want to add newly configured widgets to it, you can edit your existing dashboard and add included widgets by clicking on the pen icon for the dashboard in the list of dashboard entries that appear in the admin page after choosing **Dashboards** from the drop-down menu.
@@ -193,7 +193,7 @@ A dashboard acts as the user interface which displays the metric and associated 
 
 To view your custom metrics:
 
-1. In the UNBL map view, make sure your workspace is toggled on.
+1. In the UNBL map view, make sure your workspace is toggled on ![Toggle on](images/icons/toggle-on.png){.inline-icon}.
 
 	![Workspaces menu in the map view with a workspace toggle highlighted and switched on](images/custom-metrics-17.png){style="width:600px !important" }
 	

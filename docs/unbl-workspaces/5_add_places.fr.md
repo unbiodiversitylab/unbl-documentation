@@ -43,7 +43,7 @@ Pour ajouter un nouveau lieu :
 
 	![Formulaire « Nouveau lieu » avec Titre, Slug, Type de lieu, chargement du shape et « SAUVEGARDER ET VOIR LES DETAILS »](images/add-places-02.png)
 
-4.	Une fois votre nouveau lieu enregistré, vous serez amené à la page de modification du lieu. Pour que votre lieu soit découvrable et visible dans la vue cartographique, vous devez publier le lieu en cliquant sur le bouton bascule **Publié**. Les lieux non publiés restent dans l'interface d'administration jusqu'à ce que vous soyez prêt à les publier dans la vue cartographique du UNBL.
+4.	Une fois votre nouveau lieu enregistré, vous serez amené à la page de modification du lieu. Pour que votre lieu soit découvrable et visible dans la vue cartographique, vous devez publier le lieu en cliquant sur le bouton bascule **Publié** ![Interrupteur désactivé](images/icons/toggle-off.png){.inline-icon}. Les lieux non publiés restent dans l'interface d'administration jusqu'à ce que vous soyez prêt à les publier dans la vue cartographique du UNBL.
 
 	![Page de modification d'un parc national avec le bouton bascule « Publié » en surbrillance](images/add-places-03.png)
 
@@ -91,7 +91,7 @@ Les métriques dynamiques standard du UNBL deviennent automatiquement disponible
 
 	![Panneau du lieu Albanie avec le menu « Tableau de bord » ouvert : « Métriques », « Indicateurs Phares » ou « Métriques marines »](images/add-places-09.png)
 
-3.	Cliquez sur le bouton bascule à côté de n'importe quelle métrique spécifique si vous souhaitez visualiser ce jeu de données sur la carte. Cliquez à nouveau sur le bouton bascule ou sur l'icône ![Fermer](images/icons/cross.png){.inline-icon} dans la légende de la couche pour supprimer ce jeu de données de la vue cartographique. Vous pouvez également cliquer sur l'icône de flèche vers le haut pour masquer la métrique de la vue dans l'onglet des métriques disponibles, et vice versa.
+3.	Cliquez sur le bouton bascule ![Interrupteur désactivé](images/icons/toggle-off.png){.inline-icon} à côté de n'importe quelle métrique spécifique si vous souhaitez visualiser ce jeu de données sur la carte. Cliquez à nouveau sur le bouton bascule ou sur l'icône ![Fermer](images/icons/cross.png){.inline-icon} dans la légende de la couche pour supprimer ce jeu de données de la vue cartographique. Vous pouvez également cliquer sur l'icône de flèche vers le haut pour masquer la métrique de la vue dans l'onglet des métriques disponibles, et vice versa.
 
 	![Bouton bascule et flèche de repli de la métrique Global Land Cover et icône de fermeture de la légende en surbrillance, couche affichée sur la carte](images/add-places-10.png)
 

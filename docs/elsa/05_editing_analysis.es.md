@@ -125,9 +125,9 @@ Para obtener una lista completa de los datos de entrada, así como de las Metas 
 
 Si desea ver las características de planificación antes de establecer las ponderaciones, puede:
 
-- Minimizar y arrastrar la ventana emergente, y seleccionar las capas que desea ver haciendo clic en el botón de activación de la columna **View on Map** (Ver en el mapa)
+- Minimizar y arrastrar la ventana emergente, y seleccionar las capas que desea ver haciendo clic en el botón de activación ![Interruptor desactivado](images/icons/toggle-off-icon.png){.inline-icon} de la columna **View on Map** (Ver en el mapa)
 
-- Salir de la ventana emergente haciendo clic en **GUARDAR PARA MÁS TARDE** en la esquina inferior derecha (podrá volver a su borrador de análisis guardado después de ver las características de planificación deseadas) y, a continuación, hacer clic en la opción **CAPAS DE ENTRADA** junto a la opción **ANÁLISIS EJECUTADOS** en la pestaña de herramientas de la izquierda. Haga clic en el botón de activación para ver capas específicas.
+- Salir de la ventana emergente haciendo clic en **GUARDAR PARA MÁS TARDE** en la esquina inferior derecha (podrá volver a su borrador de análisis guardado después de ver las características de planificación deseadas) y, a continuación, hacer clic en la opción **CAPAS DE ENTRADA** junto a la opción **ANÁLISIS EJECUTADOS** en la pestaña de herramientas de la izquierda. Haga clic en el botón de activación ![Interruptor desactivado](images/icons/toggle-off-icon.png){.inline-icon} para ver capas específicas.
 
 <figure markdown>
 ![Pestaña «CAPAS DE ENTRADA», botón de minimizar y botón de activación View on Map resaltados sobre un mapa de Cuba](images/editing-analysis-06.png)
@@ -138,7 +138,7 @@ Cada capa de características de planificación de entrada individual incluida e
 
 En resumen:
 
-* Haga clic en el botón de activación de cada zona de acción/zona bloqueada/capa de características de planificación de entrada que desee mostrar.  
+* Haga clic en el botón de activación ![Interruptor desactivado](images/icons/toggle-off-icon.png){.inline-icon} de cada zona de acción/zona bloqueada/capa de características de planificación de entrada que desee mostrar.  
 * Vuelva a hacer clic en el botón de activación para eliminar la capa seleccionada de la vista.  
 * Tiene la opción de ver información adicional (descripción de la capa, capas de entrada originales, fuente) para las capas actualmente activadas haciendo clic en el icono redondo **i** en la leyenda de la capa individual o junto al botón de activación de cada capa. 
 

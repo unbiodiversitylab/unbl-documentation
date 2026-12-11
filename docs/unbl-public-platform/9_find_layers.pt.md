@@ -43,7 +43,7 @@ Os dados no UN Biodiversity Lab incluem os melhores conjuntos de dados globais d
 	![Seta dos filtros e menu pendente de etiquetas de conjuntos de dados destacados, com a lista de etiquetas](images/find-layers-02.png){ width="300" }
 	![Filtros com a etiqueta DPG Open Data e a categoria Agricultura selecionadas e destacadas](images/find-layers-03.png){ width="300" }
 
-3.	Clique no botão de alternância à direita do nome do conjunto de dados para carregar este conjunto de dados no mapa.
+3.	Clique no botão de alternância ![Interruptor desligado](images/icons/toggle-off-icon.png){.inline-icon} à direita do nome do conjunto de dados para carregar este conjunto de dados no mapa.
 
 4.	Clique no botão de alternância novamente ou clique no ícone **X** na legenda do conjunto de dados para remover este conjunto de dados.
 

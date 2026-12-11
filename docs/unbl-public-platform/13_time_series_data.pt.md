@@ -25,7 +25,7 @@ O UN Biodiversity Lab dá-lhe acesso a conjuntos de dados que mostram alteraçõ
 
     ![Filtros abertos no separador CONJUNTOS DE DADOS, com a etiqueta Time series selecionada em Etiquetas do conjunto de dados](images/time-series-data-01.png){style="width:380px !important"}
 
-2. Ative o conjunto de dados de interesse. A sua legenda mostra uma linha do tempo abaixo do nome do conjunto de dados.
+2. Ative o conjunto de dados de interesse ![Interruptor ligado](images/icons/toggle-on-icon.png){.inline-icon}. A sua legenda mostra uma linha do tempo abaixo do nome do conjunto de dados.
 
 3. Utilize a linha do tempo para escolher o que o mapa mostra:
 

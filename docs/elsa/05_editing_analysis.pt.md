@@ -124,9 +124,9 @@ Para uma lista completa dos dados de entrada, bem como dos objetivos do KMGBF qu
 
 Se pretender visualizar as características de planeamento antes de definir os pesos, pode:
 
-- Minimizar e arrastar a janela pop-up e selecionar as camadas que pretende visualizar, clicando no botão de alternância da coluna **View on Map**
+- Minimizar e arrastar a janela pop-up e selecionar as camadas que pretende visualizar, clicando no botão de alternância ![Interruptor desligado](images/icons/toggle-off-icon.png){.inline-icon} da coluna **View on Map**
 
-- Sair da janela pop-up clicando em **SAVE FOR LATER** no canto inferior direito (pode regressar ao rascunho guardado da sua execução de análise depois de visualizar as características de planeamento pretendidas) e, em seguida, clicar na opção **INPUT LAYERS**, ao lado da opção **ANALYSIS RUNS**, no separador de ferramentas à esquerda. Clique no botão de alternância para visualizar camadas específicas.
+- Sair da janela pop-up clicando em **SAVE FOR LATER** no canto inferior direito (pode regressar ao rascunho guardado da sua execução de análise depois de visualizar as características de planeamento pretendidas) e, em seguida, clicar na opção **INPUT LAYERS**, ao lado da opção **ANALYSIS RUNS**, no separador de ferramentas à esquerda. Clique no botão de alternância ![Interruptor desligado](images/icons/toggle-off-icon.png){.inline-icon} para visualizar camadas específicas.
 
 <figure markdown>
 ![Separador INPUT LAYERS, botão de minimizar e botão View on Map destacados sobre um mapa de Cuba](images/editing-analysis-06.png)
@@ -137,7 +137,7 @@ Cada camada individual de característica de planeamento de entrada incluída na
 
 Em resumo:
 
-* Clique no botão de alternância de cada zona de ação/zona de bloqueio/camada de característica de planeamento de entrada que pretende apresentar.
+* Clique no botão de alternância ![Interruptor desligado](images/icons/toggle-off-icon.png){.inline-icon} de cada zona de ação/zona de bloqueio/camada de característica de planeamento de entrada que pretende apresentar.
 * Clique novamente no botão de alternância para retirar a camada selecionada da visualização.
 * Tem a opção de visualizar informações adicionais (descrição da camada, camadas de entrada originais, fonte) sobre as camadas atualmente ativadas, clicando no ícone redondo **i**, quer na legenda da camada individual, quer ao lado do botão de alternância de cada camada.
 

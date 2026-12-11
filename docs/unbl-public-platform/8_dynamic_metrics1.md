@@ -59,7 +59,7 @@ To view these metrics on UN Biodiversity Lab:
 
 2.	Review the metrics in the left panel. Choose between a list of the ten terrestrial dynamic metrics, two headline indicators or marine metrics by selecting **Metrics**, **Headline Indicators** or **Marine metrics** from the **Dashboard** menu.
 
-3.	Click on the toggle button next to any specific metric if you want to view this dataset on the map. Click on the toggle button again or the remove dataset icon on the legend to clear the screen. 
+3.	Click on the toggle button ![Toggle off](images/icons/toggle-off-icon.png){.inline-icon} next to any specific metric if you want to view this dataset on the map. Click on the toggle button again or the remove dataset icon on the legend to clear the screen. 
 
 	![Colombia metrics with the Dashboard menu open (Metrics, Headline Indicators, Marine metrics), the Land Cover Change toggle and the legend remove icon highlighted](images/dynamic-metrics1-01.png)
 	

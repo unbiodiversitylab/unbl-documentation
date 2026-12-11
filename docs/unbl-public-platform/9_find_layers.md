@@ -38,7 +38,7 @@ Data on UN Biodiversity Lab include the best available global datasets related t
 	![FILTERS arrow and Dataset tags dropdown highlighted, showing the list of tags](images/find-layers-02.png){ width="300" }
 	![Filters with the DPG Open Data tag and Agriculture category selected and highlighted](images/find-layers-03.png){ width="300" }
 
-3.	Click the toggle button to the right of the dataset name to load this dataset to the map. 
+3.	Click the toggle button ![Toggle off](images/icons/toggle-off-icon.png){.inline-icon} to the right of the dataset name to load this dataset to the map. 
 
 4.	Click the toggle button again or click the **X** icon in the dataset legend to remove this dataset.
 

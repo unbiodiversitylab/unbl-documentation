@@ -4,7 +4,7 @@ translation_status: machine
 ---
 # Visualizar mapas de calor
 
-Depois de executar uma análise ELSA, poderá ver os resultados clicando no botão de alternância no separador esquerdo. No menu pendente da legenda que aparece no mapa, pode escolher entre visualizar o mapa de ação final ou as camadas de mapa de calor. Sugerimos que visualize primeiro os mapas de calor.
+Depois de executar uma análise ELSA, poderá ver os resultados clicando no botão de alternância ![Interruptor desligado](images/icons/toggle-off-icon.png){.inline-icon} no separador esquerdo. No menu pendente da legenda que aparece no mapa, pode escolher entre visualizar o mapa de ação final ou as camadas de mapa de calor. Sugerimos que visualize primeiro os mapas de calor.
 
 <figure markdown>
 ![Execução de análise ativada e menu pendente da legenda com ELSA Action e quatro mapas de calor](images/viewing-heatmaps-01.png){#fig-viewing-hm}

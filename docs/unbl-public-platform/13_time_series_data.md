@@ -20,7 +20,7 @@ UN Biodiversity Lab provides you with access to datasets that show change over t
 
     ![Filters open in the DATASETS tab, with the Time series tag selected under Dataset tags](images/time-series-data-01.png){style="width:380px !important"}
 
-2. Switch on the dataset of interest. Its legend shows a timeline below the dataset name.
+2. Switch on the dataset of interest ![Toggle on](images/icons/toggle-on-icon.png){.inline-icon}. Its legend shows a timeline below the dataset name.
 
 3. Use the timeline to choose what the map shows:
 

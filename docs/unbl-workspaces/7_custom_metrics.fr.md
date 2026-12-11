@@ -67,7 +67,7 @@ La création d'une métrique consiste à choisir les couches GeoTIFF de l'espace
 
 	![Page de nouvelle métrique avec titre, slug, couche source de données et intervalles d'histogramme renseignés](images/custom-metrics-02.png)
 
-4. Dans la page de modification de métrique qui apparaît, activez le bouton **Published** pour publier la métrique.
+4. Dans la page de modification de métrique qui apparaît, activez le bouton **Published** ![Interrupteur désactivé](images/icons/toggle-off.png){.inline-icon} pour publier la métrique.
 
 ## Étape 4 : Créer un widget
 
@@ -147,7 +147,7 @@ Une fois la métrique personnalisée configurée, il est nécessaire de créer u
 
 	f)ii) Pour les métriques créées à l'aide d'une couche catégorielle, une option de basculement supplémentaire est disponible, appelée **Use layer categories**.
 
-	L'option est activée par défaut et spécifie que le graphique de widget catégoriel doit utiliser les mêmes catégories de couche que celles configurées dans la couche raster associée sur UNBL. Si les utilisateurs souhaitent utiliser des catégories de graphique de widget différentes de celles spécifiées dans la couche raster associée (par exemple, pour regrouper les catégories de la couche d'origine en un ensemble simplifié de catégories), ils doivent désactiver l'option **Use layer categories**. Cela invitera l'utilisateur à spécifier une liste exhaustive de catégories à utiliser dans le graphique, chaque catégorie nécessitant les paramètres suivants :
+	L'option est activée par défaut et spécifie que le graphique de widget catégoriel doit utiliser les mêmes catégories de couche que celles configurées dans la couche raster associée sur UNBL. Si les utilisateurs souhaitent utiliser des catégories de graphique de widget différentes de celles spécifiées dans la couche raster associée (par exemple, pour regrouper les catégories de la couche d'origine en un ensemble simplifié de catégories), ils doivent désactiver l'option **Use layer categories** ![Interrupteur activé](images/icons/toggle-on.png){.inline-icon}. Cela invitera l'utilisateur à spécifier une liste exhaustive de catégories à utiliser dans le graphique, chaque catégorie nécessitant les paramètres suivants :
 
 	- **Label** : Le nom de la catégorie
 
@@ -165,7 +165,7 @@ Une fois la métrique personnalisée configurée, il est nécessaire de créer u
 
 	![Page New Widget complétée avec X-Axis Label renseigné et le bouton SAVE AND VIEW DETAILS](images/custom-metrics-14.png)
 
-4. Dans la page de modification de widget qui apparaît, activez le bouton **Published** pour publier le widget.
+4. Dans la page de modification de widget qui apparaît, activez le bouton **Published** ![Interrupteur désactivé](images/icons/toggle-off.png){.inline-icon} pour publier le widget.
 
 ## Étape 5 : Créer un tableau de bord
 
@@ -191,7 +191,7 @@ Un tableau de bord est l'interface utilisateur qui affiche la métrique et le wi
 
 	![Page de nouveau tableau de bord avec titre, slug, description et un widget inclus renseignés](images/custom-metrics-16.png)
 
-4. Dans la page de modification de tableau de bord qui apparaît, activez le bouton **Published** pour publier le tableau de bord.
+4. Dans la page de modification de tableau de bord qui apparaît, activez le bouton **Published** ![Interrupteur désactivé](images/icons/toggle-off.png){.inline-icon} pour publier le tableau de bord.
 
 !!! note
 	Si vous disposez déjà d'un tableau de bord et souhaitez y ajouter des widgets nouvellement configurés, vous pouvez modifier votre tableau de bord existant et ajouter des widgets inclus en cliquant sur l'icône de crayon du tableau de bord dans la liste des entrées de tableau de bord qui apparaissent dans la page d'administration après avoir choisi **Dashboards** dans le menu déroulant.
@@ -200,7 +200,7 @@ Un tableau de bord est l'interface utilisateur qui affiche la métrique et le wi
 
 Pour consulter vos métriques personnalisées :
 
-1. Dans la vue cartographique UNBL, assurez-vous que votre espace de travail est activé.
+1. Dans la vue cartographique UNBL, assurez-vous que votre espace de travail est activé ![Interrupteur activé](images/icons/toggle-on.png){.inline-icon}.
 
 	![Menu des espaces de travail dans la vue cartographique avec le bouton bascule d'un espace de travail activé et mis en évidence](images/custom-metrics-17.png){style="width:600px !important" }
 

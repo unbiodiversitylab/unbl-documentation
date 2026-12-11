@@ -13,7 +13,7 @@ Si vous êtes un utilisateur enregistré ayant obtenu l'accès à un ou plusieur
 
 2.	Cliquez sur le bouton **ESPACES DE TRAVAIL** dans le coin supérieur gauche. Cela affichera les espaces de travail auxquels vous appartenez.
 
-3.	Vous pouvez visualiser les ressources (lieux et jeux de données) de chaque espace de travail indépendamment, ou simultanément si vous êtes membre de plusieurs espaces de travail. Appuyez sur le bouton bascule pour les espaces de travail que vous souhaitez inclure dans votre vue cartographique.
+3.	Vous pouvez visualiser les ressources (lieux et jeux de données) de chaque espace de travail indépendamment, ou simultanément si vous êtes membre de plusieurs espaces de travail. Appuyez sur le bouton bascule ![Interrupteur activé](images/icons/toggle-on.png){.inline-icon} pour activer les espaces de travail que vous souhaitez inclure dans votre vue cartographique.
 
 	!!! note
 		Vous pouvez activer/désactiver tous les espaces de travail à la fois en utilisant le bouton bascule **Vue carte** situé tout en haut.
@@ -91,7 +91,7 @@ Pour rechercher les jeux de données disponibles :
 
 	c.	Cliquer pour développer le menu déroulant **Etiquettes du jeu de données** et sélectionner votre étiquette d'intérêt. Vous pouvez ensuite sélectionner le résultat souhaité dans la liste des résultats de recherche.
 
-3.	Cliquer sur le bouton bascule à droite du nom du jeu de données pour charger ce jeu de données dans la vue cartographique.
+3.	Cliquer sur le bouton bascule ![Interrupteur désactivé](images/icons/toggle-off.png){.inline-icon} à droite du nom du jeu de données pour charger ce jeu de données dans la vue cartographique.
 
 4.	Cliquer à nouveau sur le bouton bascule ou cliquez sur l'icône ![Fermer](images/icons/cross.png){.inline-icon} dans la légende de la couche pour supprimer ce jeu de données.
 

@@ -43,7 +43,7 @@ Para adicionar um novo lugar:
 
 	![Formulário 'New place' com Título, Slug, Tipo de lugar, carregamento do ficheiro de forma e 'SAVE AND VIEW DETAILS'](images/add-places-02.png)
 
-4.	Uma vez que guarde o seu novo lugar, será levado para a página de edição do lugar. Para que o seu lugar seja descobrível e visível na vista do mapa, deve publicar o lugar clicando no botão de alternância **Published**. Os lugares não publicados permanecem na interface de administração até que esteja pronto para publicá-los na vista do mapa UNBL.
+4.	Uma vez que guarde o seu novo lugar, será levado para a página de edição do lugar. Para que o seu lugar seja descobrível e visível na vista do mapa, deve publicar o lugar clicando no botão de alternância **Published** ![Interruptor desligado](images/icons/toggle-off.png){.inline-icon}. Os lugares não publicados permanecem na interface de administração até que esteja pronto para publicá-los na vista do mapa UNBL.
 
 	![Página de edição de um parque nacional com o botão de alternância 'Published' destacado](images/add-places-03.png)
 
@@ -91,7 +91,7 @@ As métricas dinâmicas padrão do UNBL tornam-se automaticamente disponíveis p
 
 	![Painel do lugar Albânia com o menu 'Painel' aberto: 'Métricas', 'Indicadores de Referência' ou 'Métricas marinhas'](images/add-places-09.png)
 
-3.	Clique no botão de alternância ao lado de qualquer métrica específica se quiser ver este conjunto de dados no mapa. Clique no botão de alternância novamente ou no ícone ![Fechar](images/icons/cross.png){.inline-icon} na legenda da camada para remover este conjunto de dados da vista do mapa. Também pode clicar no ícone de seta para cima para ocultar a métrica da vista no separador de métricas disponíveis, e vice-versa.
+3.	Clique no botão de alternância ![Interruptor desligado](images/icons/toggle-off.png){.inline-icon} ao lado de qualquer métrica específica se quiser ver este conjunto de dados no mapa. Clique no botão de alternância novamente ou no ícone ![Fechar](images/icons/cross.png){.inline-icon} na legenda da camada para remover este conjunto de dados da vista do mapa. Também pode clicar no ícone de seta para cima para ocultar a métrica da vista no separador de métricas disponíveis, e vice-versa.
 
 	![Botão de alternância e seta de recolher da métrica Global Land Cover e ícone de fechar da legenda destacados, com a camada no mapa](images/add-places-10.png)
 

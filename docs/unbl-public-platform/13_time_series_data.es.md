@@ -27,7 +27,7 @@ Para visualizar conjuntos de datos de series temporales:
 
     ![Filtros abiertos en la pestaña DATOS, con la etiqueta Time series seleccionada en Etiquetas del conjunto de datos](images/time-series-data-01.png){style="width:380px !important"}
 
-2. Active el conjunto de datos que le interese. Su leyenda muestra una línea de tiempo debajo del nombre del conjunto de datos.
+2. Active el conjunto de datos que le interese ![Interruptor activado](images/icons/toggle-on-icon.png){.inline-icon}. Su leyenda muestra una línea de tiempo debajo del nombre del conjunto de datos.
 
 3. Utilice la línea de tiempo para elegir lo que muestra el mapa:
 

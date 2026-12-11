@@ -124,9 +124,9 @@ Pour obtenir la liste complète des données d'entrée, ainsi que les cibles KMG
 
 Si vous souhaitez afficher les caractéristiques de planification avant de définir les pondérations, vous pouvez :
 
-- Réduire et faire glisser la fenêtre contextuelle, puis sélectionner les couches que vous souhaitez afficher en cliquant sur le bouton d'activation dans la colonne **View on Map** (Afficher sur la carte)
+- Réduire et faire glisser la fenêtre contextuelle, puis sélectionner les couches que vous souhaitez afficher en cliquant sur le bouton d'activation ![Interrupteur désactivé](images/icons/toggle-off-icon.png){.inline-icon} dans la colonne **View on Map** (Afficher sur la carte)
 
-- Quitter la fenêtre contextuelle en cliquant sur **ENREGISTRER POUR PLUS TARD** dans le coin inférieur droit (vous pourrez revenir à votre analyse préliminaire enregistrée après avoir affiché les caractéristiques de planification souhaitées), puis cliquer sur l'option **INPUT LAYERS** (COUCHES D'ENTRÉE) à côté de l'option **ANALYSIS RUNS** (EXÉCUTIONS D'ANALYSE) dans l'onglet d'outils de gauche. Cliquez sur le bouton d'activation pour afficher des couches spécifiques.
+- Quitter la fenêtre contextuelle en cliquant sur **ENREGISTRER POUR PLUS TARD** dans le coin inférieur droit (vous pourrez revenir à votre analyse préliminaire enregistrée après avoir affiché les caractéristiques de planification souhaitées), puis cliquer sur l'option **INPUT LAYERS** (COUCHES D'ENTRÉE) à côté de l'option **ANALYSIS RUNS** (EXÉCUTIONS D'ANALYSE) dans l'onglet d'outils de gauche. Cliquez sur le bouton d'activation ![Interrupteur désactivé](images/icons/toggle-off-icon.png){.inline-icon} pour afficher des couches spécifiques.
 
 <figure markdown>
 ![Onglet « INPUT LAYERS », bouton de réduction et bouton d'activation View on Map encadrés sur une carte de Cuba](images/editing-analysis-06.png)
@@ -137,7 +137,7 @@ Chaque couche individuelle de caractéristiques de planification d'entrée inclu
 
 En résumé :
 
-- Cliquez sur le bouton d'activation de chaque zone d'action/zone verrouillée/couche de caractéristique de planification d'entrée que vous souhaitez afficher.
+- Cliquez sur le bouton d'activation ![Interrupteur désactivé](images/icons/toggle-off-icon.png){.inline-icon} de chaque zone d'action/zone verrouillée/couche de caractéristique de planification d'entrée que vous souhaitez afficher.
 - Cliquez à nouveau sur le bouton d'activation pour retirer la couche sélectionnée de l'affichage.
 - Vous avez la possibilité d'afficher des informations supplémentaires (description de la couche, couches d'entrée d'origine, source) pour les couches actuellement activées en cliquant sur l'icône ronde **i** dans la légende de chaque couche ou à côté du bouton d'activation de chaque couche.
 

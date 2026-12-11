@@ -43,7 +43,7 @@ translation_status: machine
 4. Para contraer la información, vuelva a hacer clic en el icono ![Información (desplegada)](images/icons/info-icon-expanded.png){.inline-icon}.
 
 !!! tip
-    También puede consultar la información de un conjunto de datos antes de cargarlo. En la pestaña **DATOS**, haga clic en el icono ![Información](images/icons/info-icon.png){.inline-icon} situado junto al botón de activación del conjunto de datos. La información se abre en un panel junto a la barra lateral; haga clic en el botón de cierre (X) para cerrarlo.
+    También puede consultar la información de un conjunto de datos antes de cargarlo. En la pestaña **DATOS**, haga clic en el icono ![Información](images/icons/info-icon.png){.inline-icon} situado junto al botón de activación del conjunto de datos ![Interruptor desactivado](images/icons/toggle-off-icon.png){.inline-icon}. La información se abre en un panel junto a la barra lateral; haga clic en el botón de cierre (X) para cerrarlo.
 
 ## Información sobre una zona de un conjunto de datos vectorial
 
