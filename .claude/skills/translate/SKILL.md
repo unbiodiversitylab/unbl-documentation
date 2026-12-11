@@ -23,7 +23,7 @@ Arguments: `$ARGUMENTS`. The first is the English page (`docs/.../name.md`). Opt
 - Keep the structure identical to English: the same headings at the same levels, the same lists, admonitions, figures, figure IDs, anchors and link targets.
 - Image paths: keep them **exactly as in English** (e.g. `images/creating-analysis-05.png`). The site serves `creating-analysis-05.<lang>.png` automatically if it exists. Never write a `.<lang>.png` path into a page. Translate alt text and figure captions.
 - Links: keep the target unchanged and translate the link text.
-- UI labels: keep them as they appear in the interface, in capitals, with a translation in brackets the first time on the page, as existing pages do. Put them in **bold**, without quote marks, as the English does (plain in alt text).
+- UI labels: write them as the app shows them in that language, in **bold** without quote marks, as the English does (plain in alt text, page headings and link text). Portuguese uses the app's labels even though they are Brazilian. Where the app shows English, keep the English label and add a translation in brackets the first time on the page. Take labels from a screenshot in that language or unbl-frontend's `packages/earth-shared/src/translations/<lang>/`; if you can't confirm one, tell the user rather than guess.
 - Formal register. Follow the existing wording in neighbouring pages of the same language over your own preferences; consistency matters more than elegance.
 - If a glossary term doesn't fit the context, or you find a term not in the glossary that appears repeatedly, note it for the user. Don't edit the glossary without asking.
 

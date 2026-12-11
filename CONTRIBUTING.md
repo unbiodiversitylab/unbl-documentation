@@ -77,7 +77,8 @@ native speaker reviews them.
   **CREATE NEW METRIC**, open the **Sort by** menu. This covers anything the reader
   clicks, selects or looks for on screen: tabs, buttons, menus and their options, fields,
   toggles and panel headings. Keep quote marks for text you quote, such as a message the
-  app shows, and use `code` for values to type. Alt text is plain text, so no bold there.
+  app shows, and use `code` for values to type. Alt text, page headings and link text
+  stay plain, so no bold there.
 - Page structure: one `#` title (it must match the title in the site menu), then `##`
   sections. Use `!!! note` / `!!! tip` / `!!! warning` boxes sparingly.
 - **Screenshots** go in `docs/<section>/images/`, named after the page and position:
@@ -106,6 +107,11 @@ native speaker reviews them.
 - **Keep structure identical** to English: headings, lists, boxes (`!!! note` stays in
   English), figure IDs like `{#fig-create-new-analysis}`, link targets and anchors.
   Translate the text, link text, alt text and captions.
+- **UI labels**: write them as the app shows them in your language, in bold without
+  quote marks, e.g. the French **LIEUX** tab. The app's labels win, even the Brazilian
+  Portuguese ones in otherwise European Portuguese pages. Where the app shows English
+  (some admin pages aren't fully translated), keep the English label and add a
+  translation in brackets the first time it appears on the page.
 - **Images**: keep the image path exactly as in English. To provide a screenshot in
   your language, save it next to the English one with your language code added:
   `custom-metrics-03.png` → `custom-metrics-03.fr.png`. Your language's site then shows

@@ -50,7 +50,9 @@ Every page exists as `name.md` (English) plus `name.es.md`, `name.fr.md`, `name.
   Get the SHA with `git log -1 --format=%H -- docs/<path>.md`. If the English file has
   uncommitted changes, set `source_rev` after committing it.
 - Use `i18n/glossary.yml`. Product names (UN Biodiversity Lab, UNBL, ELSA) are never
-  translated. UI labels in capitals stay in English with a translation in brackets.
+  translated. Write UI labels as the app shows them in that language, in bold without
+  quote marks. Where the app shows English, keep the English label and add a translation
+  in brackets the first time on the page.
 - Keep identical between languages: heading levels, figure IDs (`{#fig-...}`), anchors,
   admonition keywords (`!!! note`), link targets, and **image references** (every
   language references the English file name; see "Images").
@@ -63,7 +65,8 @@ Write each language in one consistent variant, matching the existing pages:
   utilizador, ecrã, separador, registar, gerir, planeamento, contacto, equipa, partilhar;
   "estar a + infinitivo"; address the reader in the third person or the imperative, not
   "você". A separate Brazilian Portuguese version is proposed in issue #43; until it
-  exists, don't write Brazilian forms into `.pt.md` pages.
+  exists, don't write Brazilian forms into `.pt.md` pages, except the app's own UI labels
+  (e.g. **BAIXAR**).
 - **Spanish: neutral international Spanish** that reads naturally in Latin America:
   archivo (not fichero), computadora/equipo, "haga clic", formal *usted* imperative; avoid
   Spain-only forms (vosotros, ordenador).
@@ -72,7 +75,7 @@ Write each language in one consistent variant, matching the existing pages:
 - **English: British spelling, UN style** (Oxford spelling, as in UN editorial
   guidelines): colour, centre, programme, licence (noun), analyse, kilometre, modelling,
   but *-ize* endings (organization, optimization, visualize). Interface labels stay as
-  the app shows them (e.g. a field called *Color*). Proper names keep their own spelling
+  the app shows them (e.g. a field called **Color**). Proper names keep their own spelling
   (SpatioTemporal Asset Catalog).
 
 ## Markdown conventions
@@ -80,7 +83,8 @@ Write each language in one consistent variant, matching the existing pages:
 - Headings: one `#` H1 per page, which matches the nav title. Don't skip levels.
 - UI labels in **bold**, exactly as on screen, without quote marks (**DATASETS** tab,
   **Sort by** menu), in every language. Quotes only for quoted text such as app
-  messages; alt text stays plain. See CONTRIBUTING.md.
+  messages; `code` for values to type; alt text, page headings and link text stay plain.
+  See CONTRIBUTING.md.
 - Admonitions: `!!! note`, `!!! tip`, `!!! warning`, `!!! important`, with a space after
   `!!!` and a 4-space indented body.
 - Figures with captions (ELSA style):
