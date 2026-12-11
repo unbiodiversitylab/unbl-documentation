@@ -91,7 +91,7 @@ Pour rechercher les jeux de données disponibles :
 
 	c.	Cliquer pour développer le menu déroulant **Etiquettes du jeu de données** et sélectionner votre étiquette d'intérêt. Vous pouvez ensuite sélectionner le résultat souhaité dans la liste des résultats de recherche.
 
-3.	Cliquer sur le bouton bascule ![Interrupteur désactivé](images/icons/toggle-off.png){.inline-icon} à droite du nom du jeu de données pour charger ce jeu de données dans la vue cartographique.
+3.	Activer le bouton bascule ![Interrupteur activé](images/icons/toggle-on.png){.inline-icon} à droite du nom du jeu de données pour charger ce jeu de données dans la vue cartographique.
 
 4.	Cliquer à nouveau sur le bouton bascule ou cliquez sur l'icône ![Fermer](images/icons/cross.png){.inline-icon} dans la légende de la couche pour supprimer ce jeu de données.
 

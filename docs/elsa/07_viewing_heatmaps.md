@@ -1,6 +1,6 @@
 # Viewing heatmaps
 
-Upon executing an ELSA analysis, you will be able to view results by clicking on the toggle button ![Toggle off](images/icons/toggle-off-icon.png){.inline-icon} in the left tab. In the drop-down menu of the legend that appears on the map, you can choose between viewing the final action map or heatmap layers. We suggest that you view the heatmaps first. 
+Upon executing an ELSA analysis, you will be able to view results by clicking the toggle button on ![Toggle on](images/icons/toggle-on-icon.png){.inline-icon} in the left tab. In the drop-down menu of the legend that appears on the map, you can choose between viewing the final action map or heatmap layers. We suggest that you view the heatmaps first. 
 
 <figure markdown>
 ![Analysis run toggled on and the legend drop-down listing ELSA Action and four heatmaps](images/viewing-heatmaps-01.png){#fig-viewing-hm}

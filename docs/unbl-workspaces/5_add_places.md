@@ -38,7 +38,7 @@ To add a new place:
 	
 	!['New place' form with Title, Slug, Place type, shape upload and 'SAVE AND VIEW DETAILS'](images/add-places-02.png)
 	
-4.	Once you save your new place, you will be brought to the place’s edit page. For your place to be discoverable and viewable in the map view, you must publish the place by clicking the **Published** toggle button ![Toggle off](images/icons/toggle-off.png){.inline-icon}. Unpublished places remain in the admin interface until you are ready to publish them to the UNBL map view.
+4.	Once you save your new place, you will be brought to the place’s edit page. For your place to be discoverable and viewable in the map view, you must publish the place by clicking the **Published** toggle button on ![Toggle on](images/icons/toggle-on.png){.inline-icon}. Unpublished places remain in the admin interface until you are ready to publish them to the UNBL map view.
 
 	![Place edit page for a national park with the 'Published' toggle highlighted](images/add-places-03.png)
 
@@ -86,7 +86,7 @@ UNBL's standard dynamic metrics become automatically available for your place as
 		
 	![Place panel for Albania with the 'Dashboard' menu open: Metrics, Headline Indicators or Marine metrics](images/add-places-09.png)
 	
-3.	Click on the toggle button ![Toggle off](images/icons/toggle-off.png){.inline-icon} next to any specific metric if you want to view this dataset on the map. Click on the toggle button again or the ![Close](images/icons/cross.png){.inline-icon} icon in the layer legend to remove this dataset from the map view. You can also click on the upwards arrow icon to hide the metric from view in the available metrics tab, and vice versa.
+3.	Click the toggle button on ![Toggle on](images/icons/toggle-on.png){.inline-icon} next to any specific metric if you want to view this dataset on the map. Click on the toggle button again or the ![Close](images/icons/cross.png){.inline-icon} icon in the layer legend to remove this dataset from the map view. You can also click on the upwards arrow icon to hide the metric from view in the available metrics tab, and vice versa.
 
 	![Global Land Cover toggle, collapse arrow and legend close icon highlighted, layer on map](images/add-places-10.png)
 	

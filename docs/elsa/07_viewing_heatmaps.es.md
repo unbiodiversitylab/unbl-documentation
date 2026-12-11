@@ -4,7 +4,7 @@ translation_status: machine
 ---
 # Visualización de mapas de calor  
 
-Al ejecutar un análisis ELSA, podrá ver los resultados haciendo clic en el botón de activación ![Interruptor desactivado](images/icons/toggle-off-icon.png){.inline-icon} en la pestaña izquierda. En el menú desplegable de la leyenda que aparece en el mapa, puede elegir entre ver el mapa de acciones final o las capas del mapa de calor. Le sugerimos que vea primero los mapas de calor.   
+Al ejecutar un análisis ELSA, podrá ver los resultados activando el botón ![Interruptor activado](images/icons/toggle-on-icon.png){.inline-icon} en la pestaña izquierda. En el menú desplegable de la leyenda que aparece en el mapa, puede elegir entre ver el mapa de acciones final o las capas del mapa de calor. Le sugerimos que vea primero los mapas de calor.   
 
 <figure markdown>
 ![Ejecución de análisis activada y menú desplegable de la leyenda con «Acción ELSA» y cuatro mapas de calor](images/viewing-heatmaps-01.png){#fig-viewing-hm}

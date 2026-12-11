@@ -42,7 +42,7 @@ Para agregar un nuevo lugar:
 
 	![Formulario 'Nuevo lugar' con Título, Slug, Tipo de lugar, carga del archivo de forma y 'GUARDAR Y VER DETALLES'](images/add-places-02.png)
 
-4.	Una vez que guarde su nuevo lugar, será llevado a la página de edición del lugar. Para que su lugar sea descubrible y visible en la vista del mapa, debe publicar el lugar haciendo clic en el botón de activación **Publicado** ![Interruptor desactivado](images/icons/toggle-off.png){.inline-icon}. Los lugares no publicados permanecen en la interfaz de administración hasta que esté listo para publicarlos en la vista del mapa UNBL.
+4.	Una vez que guarde su nuevo lugar, será llevado a la página de edición del lugar. Para que su lugar sea descubrible y visible en la vista del mapa, debe publicar el lugar activando el botón **Publicado** ![Interruptor activado](images/icons/toggle-on.png){.inline-icon}. Los lugares no publicados permanecen en la interfaz de administración hasta que esté listo para publicarlos en la vista del mapa UNBL.
 
 	![Página de edición de un parque nacional con el botón de activación 'Publicado' resaltado](images/add-places-03.png)
 
@@ -90,7 +90,7 @@ Las métricas dinámicas estándar de UNBL se vuelven automáticamente disponibl
 
 	![Panel del lugar Albania con el menú 'Tablero' abierto: 'Métricas', 'Indicadores de Cabecera' o 'Métricas marinas'](images/add-places-09.png)
 
-3.	Haga clic en el botón de activación ![Interruptor desactivado](images/icons/toggle-off.png){.inline-icon} junto a cualquier métrica específica si desea ver este conjunto de datos en el mapa. Haga clic en el botón de alternancia de nuevo o en el icono ![Cerrar](images/icons/cross.png){.inline-icon} en la leyenda de la capa para eliminar este conjunto de datos de la vista del mapa. También puede hacer clic en el icono de flecha hacia arriba para ocultar la métrica de la vista en la pestaña de métricas disponibles, y viceversa.
+3.	Active el botón ![Interruptor activado](images/icons/toggle-on.png){.inline-icon} junto a cualquier métrica específica si desea ver este conjunto de datos en el mapa. Haga clic en el botón de alternancia de nuevo o en el icono ![Cerrar](images/icons/cross.png){.inline-icon} en la leyenda de la capa para eliminar este conjunto de datos de la vista del mapa. También puede hacer clic en el icono de flecha hacia arriba para ocultar la métrica de la vista en la pestaña de métricas disponibles, y viceversa.
 
 	![Botón de activación y flecha de plegado de la métrica Global Land Cover e icono de cierre de la leyenda resaltados, con la capa en el mapa](images/add-places-10.png)
 

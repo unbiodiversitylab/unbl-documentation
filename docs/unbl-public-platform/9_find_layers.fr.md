@@ -43,7 +43,7 @@ Les données du UN Biodiversity Lab comprennent les meilleurs ensembles de donn�
 	![Flèche des filtres et menu déroulant des étiquettes d'ensembles de données mis en évidence, avec la liste des étiquettes](images/find-layers-02.png){ width="300" }
 	![Filtres avec l'étiquette DPG Open Data et la catégorie Agriculture sélectionnées et mises en évidence](images/find-layers-03.png){ width="300" }
 
-3. Cliquez sur le bouton à bascule ![Interrupteur désactivé](images/icons/toggle-off-icon.png){.inline-icon} situé à droite du nom de l'ensemble de données pour charger cet ensemble de données sur la carte.
+3. Activez le bouton à bascule ![Interrupteur activé](images/icons/toggle-on-icon.png){.inline-icon} situé à droite du nom de l'ensemble de données pour charger cet ensemble de données sur la carte.
 
 4. Cliquez à nouveau sur le bouton bascule, ou cliquez sur l'icône **X** dans la légende de l'ensemble de données pour supprimer cet ensemble de données.
 

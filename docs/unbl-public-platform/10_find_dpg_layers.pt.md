@@ -31,7 +31,7 @@ O UN Biodiversity Lab é certificado como uma plataforma de Bem Público Digital
 
 4.	Para restringir a lista, também pode selecionar uma categoria do conjunto de dados, como **Agricultura**. Recolha a lista de **FILTROS** e visualize a lista de Dados Abertos DPG no UNBL. Para remover todos os filtros, clique em **LIMPAR** junto a **FILTROS**.
 
-5.	Clique no botão de alternância ![Interruptor desligado](images/icons/toggle-off-icon.png){.inline-icon} à direita do nome do conjunto de dados para carregar o conjunto de dados de interesse no mapa.
+5.	Ative o botão de alternância ![Interruptor ligado](images/icons/toggle-on-icon.png){.inline-icon} à direita do nome do conjunto de dados para carregar o conjunto de dados de interesse no mapa.
 
 6.	Clique no botão de alternância novamente ou clique no ícone **X** na legenda do conjunto de dados para remover este conjunto de dados.
 

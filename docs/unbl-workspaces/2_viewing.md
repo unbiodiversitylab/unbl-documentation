@@ -86,7 +86,7 @@ To search for available datasets:
 	
 	c.	Click to expand the **Dataset tags** dropdown menu and select your tag of interest. You then can select the desired result in the search result list.
 	
-3.	Click the toggle button ![Toggle off](images/icons/toggle-off.png){.inline-icon} to the right of the dataset name to load this dataset to the map view. 
+3.	Click the toggle button on ![Toggle on](images/icons/toggle-on.png){.inline-icon} to the right of the dataset name to load this dataset to the map view. 
 
 4.	Click the toggle button again or click the ![Close](images/icons/cross.png){.inline-icon} icon in the layer legend to remove this dataset.
 

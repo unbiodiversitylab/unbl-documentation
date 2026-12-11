@@ -90,7 +90,7 @@ Para buscar conjuntos de datos disponibles:
 
 	c.	Hacer clic para expandir el menú desplegable **Dataset tags** y seleccionar su etiqueta de interés. Luego puede seleccionar el resultado deseado en la lista de resultados de búsqueda.
 
-3.	Haga clic en el botón de alternancia ![Interruptor desactivado](images/icons/toggle-off.png){.inline-icon} a la derecha del nombre del conjunto de datos para cargar este conjunto de datos en la vista del mapa.
+3.	Active el botón de alternancia ![Interruptor activado](images/icons/toggle-on.png){.inline-icon} a la derecha del nombre del conjunto de datos para cargar este conjunto de datos en la vista del mapa.
 
 4.	Haga clic en el botón de alternancia de nuevo o haga clic en el icono ![Cerrar](images/icons/cross.png){.inline-icon} en la leyenda de la capa para eliminar este conjunto de datos.
 
