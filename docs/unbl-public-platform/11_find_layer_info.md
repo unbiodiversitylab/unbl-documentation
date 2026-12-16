@@ -36,13 +36,13 @@
 4. To collapse the information, click the ![Information (expanded)](images/icons/info-icon-expanded.png){.inline-icon} icon again.
 
 !!! tip
-    You can also read a dataset's information before loading it. In the **DATASETS** tab, click the ![Information](images/icons/info-icon.png){.inline-icon} icon next to the dataset's toggle. The information opens in a panel beside the sidebar; click the close button (X) to close it.
+    You can also read a dataset's information before loading it. In the **DATASETS** tab, click the ![Information](images/icons/info-icon.png){.inline-icon} icon next to the dataset's toggle ![Toggle off](images/icons/toggle-off-icon.png){.inline-icon}. The information opens in a panel beside the sidebar; click the close button (X) to close it.
 
 ## Information about an area of a vector dataset
 
 Some datasets on UN Biodiversity Lab are vector datasets: they are made of shapes, such as polygons, rather than a continuous image. For these datasets, you can click a shape on the map to see more information about that area.
 
-1. In the **DATASETS** tab, open **FILTERS** and select **Vector** under **Dataset type** to list the vector datasets, then load one of them on the map.
+1. In the **DATASETS** tab, open **FILTERS** ![Filters](images/icons/filter-icon.png){.inline-icon} and select **Vector** under **Dataset type** to list the vector datasets, then load one of them on the map.
 
 2. Click one of its shapes on the map. A pop-up opens with information about that area. What it shows depends on the dataset.
 

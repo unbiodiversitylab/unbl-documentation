@@ -1,5 +1,5 @@
 ---
-source_rev: dc318f7766f3fbc319f18635e48a8a643d60eeba
+source_rev: 992a680de550446ca9274506b2da560063a20990
 translation_status: machine
 ---
 
@@ -23,11 +23,11 @@ El UN Biodiversity Lab le proporciona acceso a conjuntos de datos que muestran l
 
 Para visualizar conjuntos de datos de series temporales:
 
-1. En la pestaña «DATOS», abra «FILTROS» y seleccione la etiqueta «Time series» en «Etiquetas del conjunto de datos» para ver los conjuntos de datos disponibles como series temporales.
+1. En la pestaña **DATOS**, abra **FILTROS** ![Filtros](images/icons/filter-icon.png){.inline-icon} y seleccione la etiqueta **Time series** en **Etiquetas del conjunto de datos** para ver los conjuntos de datos disponibles como series temporales.
 
     ![Filtros abiertos en la pestaña DATOS, con la etiqueta Time series seleccionada en Etiquetas del conjunto de datos](images/time-series-data-01.png){style="width:380px !important"}
 
-2. Active el conjunto de datos que le interese. Su leyenda muestra una línea de tiempo debajo del nombre del conjunto de datos.
+2. Active el conjunto de datos que le interese ![Interruptor activado](images/icons/toggle-on-icon.png){.inline-icon}. Su leyenda muestra una línea de tiempo debajo del nombre del conjunto de datos.
 
 3. Utilice la línea de tiempo para elegir lo que muestra el mapa:
 

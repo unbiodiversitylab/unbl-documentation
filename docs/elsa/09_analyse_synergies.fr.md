@@ -19,7 +19,7 @@ Vous pouvez examiner la représentation des caractéristiques de planification e
 <figcaption>Figure 19. Boîte d'informations sur les représentations des caractéristiques</figcaption>
 </figure>
 
-Vous pouvez également enregistrer ces mêmes informations sur votre ordinateur local en cliquant sur le bouton ![Plus d'options (trois points)](images/icons/ellipsis-icon.png){.inline-icon} à côté de l'entrée de votre analyse, puis en cliquant sur « Télécharger CSV » ou « Télécharger JSON », selon le format souhaité. Vous pouvez également cliquer sur « Télécharger le résumé Excel » pour télécharger une fiche d'information plus complète qui présente les descriptions des données et les métadonnées pour chaque élément de planification, les descriptions des objectifs politiques utilisés pour l'analyse, et les ressources d'analyse ELSA ainsi que les scores de représentation.
+Vous pouvez également enregistrer ces mêmes informations sur votre ordinateur local en cliquant sur le bouton ![Plus d'options (trois points)](images/icons/ellipsis-icon.png){.inline-icon} à côté de l'entrée de votre analyse, puis en cliquant sur **Télécharger CSV** ou **Télécharger JSON**, selon le format souhaité. Vous pouvez également cliquer sur **Télécharger le résumé Excel** pour télécharger une fiche d'information plus complète qui présente les descriptions des données et les métadonnées pour chaque élément de planification, les descriptions des objectifs politiques utilisés pour l'analyse, et les ressources d'analyse ELSA ainsi que les scores de représentation.
 
 <figure markdown>
 ![Menu de l'analyse avec les options « Télécharger CSV », « Télécharger JSON » et « Télécharger le résumé Excel » encadrées](images/analyse-synergies-02.png)

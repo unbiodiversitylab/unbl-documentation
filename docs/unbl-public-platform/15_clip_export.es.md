@@ -1,5 +1,5 @@
 ---
-source_rev: 84de361b4bb37116d7f5388c69d43eb4d5bb4e9d
+source_rev: ca92032be70debb3a08e69d2d09fe00e6f1a47f6
 translation_status: machine
 ---
 # ¿Cómo puedo recortar y exportar conjuntos de datos?
@@ -26,15 +26,17 @@ Los usuarios registrados en UN Biodiversity Lab pueden:
 
 Para ello:
 
-1. Haga clic en la pestaña «LUGARES» y seleccione los lugares de su interés.
+1. Asegúrese de haber iniciado sesión en su cuenta (consulte [¿Cómo me registro o inicio sesión?](1_register.md)).
 
-2. Haga clic en el icono ![Más opciones (tres puntos)](images/icons/ellipsis-icon.png){.inline-icon} situado a la derecha del nombre del país y seleccione «Descargar GeoJSON» para descargar el archivo de límites de la zona que le interese, o haga clic en «Recortar y exportar capas» si desea recortar y descargar un conjunto de datos específico. Si elige la segunda opción, siga los pasos adicionales 3 a 6 que se describen a continuación.
+2. Haga clic en la pestaña **LUGARES** y seleccione los lugares de su interés.
 
-	![Menú del lugar Colombia abierto, con «Recortar y exportar capas» y «Descargar GeoJSON»](images/clip-export-01.png)
+3. Haga clic en el icono ![Más opciones (tres puntos)](images/icons/ellipsis-icon.png){.inline-icon} situado a la derecha del nombre del país y seleccione **Descargar GeoJSON** para descargar el archivo de límites de la zona que le interese, o haga clic en **Recortar y exportar capas** si desea recortar y descargar un conjunto de datos específico. Si elige la segunda opción, siga los pasos adicionales 4 a 7 que se describen a continuación.
 
-3. Escriba el nombre o seleccione los datos que desea descargar. Si los datos contienen capas de varios años, seleccione el año que desea descargar. Tiene la opción de descargar las capas recortadas en formato ráster GeoTIFF o en formato de archivo de imagen PNG.
+	![Página del lugar Colombia con el menú de tres puntos abierto y resaltado, con «Recortar y exportar capas» y «Descargar GeoJSON»](images/clip-export-01.png)
 
-4. Haga clic en «Descargar».
+4. Escriba el nombre del conjunto de datos que desea descargar o selecciónelo en la lista **Seleccionar capa para descargar**. Si el conjunto de datos contiene varias capas, por ejemplo una por año, seleccione la que desea descargar en la segunda lista, **Seleccionar capa secundaria de** seguido del nombre del conjunto de datos. Algunos conjuntos de datos no se pueden descargar debido a restricciones del proveedor o de la licencia. Tiene la opción de descargar las capas recortadas en formato ráster GeoTIFF o en formato de archivo de imagen PNG.
+
+5. Haga clic en **DESCARGAR**.
 
 	- La fuente de datos seleccionada se recortará al cuadro delimitador que rodea al país.
 	
@@ -43,8 +45,8 @@ Para ello:
 	!!! note
 		Si descarga GeoTIFFs, se trata de datos sin procesar y no incluirán información de estilo.
 
-	![Panel de recorte y exportación con la selección de capa, el formato PNG o GeoTIFF y «Descargar» resaltados](images/clip-export-02.png)
+	![Panel de recorte y exportación de Colombia con «Densidad de carbono de biomasa superficial y subterránea 2010» y su capa secundaria «Densidad de carbono de biomasa sobre el suelo 2010» seleccionadas y visibles en el mapa; las dos listas de capas, PNG o GeoTIFF y «DESCARGAR» resaltados](images/clip-export-02.png)
 	
-5. Acceda al archivo comprimido .zip descargado en su carpeta de descargas una vez completada la descarga.
+6. Acceda al archivo comprimido .zip descargado en su carpeta de descargas una vez completada la descarga.
 
-6. Los datos descargados se pueden abrir en cualquier software SIG para su posterior análisis.
+7. Los datos descargados se pueden abrir en cualquier software SIG para su posterior análisis.

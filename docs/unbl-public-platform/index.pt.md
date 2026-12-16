@@ -1,3 +1,8 @@
+---
+source_rev: 050e116044ed36e49bf248d0e634a6c453b367db
+translation_status: machine
+---
+
 # Guia do Utilizador da Plataforma Pública do UN Biodiversity Lab (UNBL)
 
 ![Página inicial do UN Biodiversity Lab com imagem do globo e botão 'Iniciar mapa'](images/index-01.png)
@@ -13,7 +18,7 @@ Este guia aborda as seguintes questões:
 - **[Como navego entre o sítio Web do UN Biodiversity Lab e a aplicação de mapas?](3_navigate.md)**
 - **[Como altero o idioma?](4_language.md)**
 - **[Como ajusto a visualização do mapa?](5_adjust_mapview.md)**
-- **[Como adiciono/removo etiquetas de locais, estradas e a vista de satélite do mapa base?](6_manage_labels_and_basemaps.md)**
+- **[Como mostro ou oculto etiquetas de locais e estradas, ou mudo para a vista de Globo 3D ou de satélite?](6_manage_labels_and_basemaps.md)**
 - **[Como encontro o meu país?](7_find_country.md)**
 - **[Que métricas dinâmicas estão disponíveis para o meu país/área de interesse?](8_dynamic_metrics1.md)**
 - **[Como encontro conjuntos de dados adicionais para o meu país?](9_find_layers.md)**

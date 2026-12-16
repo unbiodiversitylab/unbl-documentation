@@ -1,10 +1,10 @@
 ---
-source_rev: 97b978c288b8768df861b32836c7f5ac05d8f274
+source_rev: 389ad85af90df00309fb536591de90aeca3baea0
 translation_status: machine
 ---
 # Affichage et téléchargement des cartes d'action
 
-Après avoir effectué une analyse ELSA, vous pouvez afficher la carte d'action finale associée à cette version de l'analyse en cliquant sur le bouton d'activation de l'analyse dans l'onglet de gauche. La couche « ELSA Action » qui s'affiche par défaut sur la carte est la carte d'action finale qui indique les zones prioritaires pour les actions de protection, de restauration, de gestion, et/ou de verdissement urbain dans votre pays qui peuvent le mieux contribuer à la réalisation des cibles 1 à 12 du KMGBF, ainsi que soutenir la mise en œuvre de la hiérarchie des mesures de neutralité en matière de dégradation des terres (LDN) dans le cadre de la Convention des Nations Unies sur la lutte contre la désertification (UNCCD). La hiérarchie des mesures de neutralité en matière de dégradation des terres est une approche structurée visant à atteindre la neutralité en donnant la priorité à la prévention, en minimisant la dégradation continue, et en restaurant les terres dégradées. 
+Après avoir effectué une analyse ELSA, vous pouvez afficher la carte d'action finale associée à cette version de l'analyse en activant le bouton ![Interrupteur activé](images/icons/toggle-on-icon.png){.inline-icon} de l'analyse dans l'onglet de gauche. La couche **ELSA Action** qui s'affiche par défaut sur la carte est la carte d'action finale qui indique les zones prioritaires pour les actions de protection, de restauration, de gestion, et/ou de verdissement urbain dans votre pays qui peuvent le mieux contribuer à la réalisation des cibles 1 à 12 du KMGBF, ainsi que soutenir la mise en œuvre de la hiérarchie des mesures de neutralité en matière de dégradation des terres (LDN) dans le cadre de la Convention des Nations Unies sur la lutte contre la désertification (UNCCD). La hiérarchie des mesures de neutralité en matière de dégradation des terres est une approche structurée visant à atteindre la neutralité en donnant la priorité à la prévention, en minimisant la dégradation continue, et en restaurant les terres dégradées. 
 
 Comme pour les cartes de chaleur, les utilisateurs peuvent zoomer sur des zones spécifiques à l'aide de l'interface UNBL et basculer entre les images satellite et les autres couches disponibles dans l'espace de travail/la plateforme publique UNBL afin d'évaluer les résultats finaux.
 
@@ -20,4 +20,4 @@ Les utilisateurs peuvent également télécharger les cartes d'action et les car
 <figcaption>Figure 18. Téléchargement des cartes d'analyse obtenues</figcaption>
 </figure>
 
-Le même menu propose également l'option **« Download ELSA log »** (Télécharger le journal ELSA). Le journal est un fichier contenant les messages produits par l'outil ELSA et par le solveur d'optimisation Gurobi pendant l'exécution de l'analyse. Il est utile en cas de problème : si une analyse échoue, dure anormalement longtemps ou donne des résultats inattendus, consultez le journal pour y repérer les avertissements ou les erreurs, et joignez-le lorsque vous contactez <support@unbiodiversitylab.org>.
+Le même menu propose également l'option **Download ELSA log** (Télécharger le journal ELSA). Le journal est un fichier contenant les messages produits par l'outil ELSA et par le solveur d'optimisation Gurobi pendant l'exécution de l'analyse. Il est utile en cas de problème : si une analyse échoue, dure anormalement longtemps ou donne des résultats inattendus, consultez le journal pour y repérer les avertissements ou les erreurs, et joignez-le lorsque vous contactez <support@unbiodiversitylab.org>.

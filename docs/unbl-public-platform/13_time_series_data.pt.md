@@ -1,5 +1,5 @@
 ---
-source_rev: dc318f7766f3fbc319f18635e48a8a643d60eeba
+source_rev: 992a680de550446ca9274506b2da560063a20990
 translation_status: machine
 ---
 
@@ -21,11 +21,11 @@ O UN Biodiversity Lab dá-lhe acesso a conjuntos de dados que mostram alteraçõ
   </div>
 </details>
 
-1. No separador 'CONJUNTOS DE DADOS', abra 'FILTROS' e selecione a etiqueta 'Time series' em 'Etiquetas do conjunto de dados' para listar os conjuntos de dados disponíveis como séries temporais.
+1. No separador **CONJUNTOS DE DADOS**, abra **FILTROS** ![Filtros](images/icons/filter-icon.png){.inline-icon} e selecione a etiqueta **Time series** em **Etiquetas do conjunto de dados** para listar os conjuntos de dados disponíveis como séries temporais.
 
     ![Filtros abertos no separador CONJUNTOS DE DADOS, com a etiqueta Time series selecionada em Etiquetas do conjunto de dados](images/time-series-data-01.png){style="width:380px !important"}
 
-2. Ative o conjunto de dados de interesse. A sua legenda mostra uma linha do tempo abaixo do nome do conjunto de dados.
+2. Ative o conjunto de dados de interesse ![Interruptor ligado](images/icons/toggle-on-icon.png){.inline-icon}. A sua legenda mostra uma linha do tempo abaixo do nome do conjunto de dados.
 
 3. Utilize a linha do tempo para escolher o que o mapa mostra:
 

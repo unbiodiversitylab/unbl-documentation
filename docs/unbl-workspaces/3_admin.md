@@ -4,9 +4,9 @@
 
 To add and manage users, places, and datasets in your workspace, you need to access the admin interface of your workspace. To do this:
 
-1.	Click on the ‘WORKSPACES’ button in the top-left corner.
+1.	Click on the **WORKSPACES** button in the top-left corner.
   
-2.	Select the 'ADMIN' button associated with the workspace of your choice.
+2.	Select the **ADMIN** button associated with the workspace of your choice.
 
 3.	Your workspace admin page can also be accessed at the following URL:  
 
@@ -20,7 +20,7 @@ You can navigate the admin interface by using the dropdown menu in the upper sec
 
 To access the various components:
 
-1.	Click on the ‘Home’ button to expand the dropdown menu.
+1.	Click on the **Home** button to expand the dropdown menu.
 
 2.	Select the component you would like to view. More information on each component is provided in later sections of this user guide.
 

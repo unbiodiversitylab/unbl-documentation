@@ -1,10 +1,10 @@
 ---
-source_rev: 84de361b4bb37116d7f5388c69d43eb4d5bb4e9d
+source_rev: 389ad85af90df00309fb536591de90aeca3baea0
 translation_status: machine
 ---
 # Visualizar mapas de calor
 
-Depois de executar uma análise ELSA, poderá ver os resultados clicando no botão de alternância no separador esquerdo. No menu pendente da legenda que aparece no mapa, pode escolher entre visualizar o mapa de ação final ou as camadas de mapa de calor. Sugerimos que visualize primeiro os mapas de calor.
+Depois de executar uma análise ELSA, poderá ver os resultados ativando o botão de alternância ![Interruptor ligado](images/icons/toggle-on-icon.png){.inline-icon} no separador esquerdo. No menu pendente da legenda que aparece no mapa, pode escolher entre visualizar o mapa de ação final ou as camadas de mapa de calor. Sugerimos que visualize primeiro os mapas de calor.
 
 <figure markdown>
 ![Execução de análise ativada e menu pendente da legenda com ELSA Action e quatro mapas de calor](images/viewing-heatmaps-01.png){#fig-viewing-hm}
@@ -16,7 +16,7 @@ Os mapas de calor identificam localizações importantes para alcançar os Objet
 Ao avaliar os mapas de calor, os especialistas em dados podem visualizar os dados agregados das características de planeamento, ponderados pelo utilizador, para determinar se os padrões correspondem às suas expectativas e ao seu conhecimento pessoal da região. Para ajudar neste processo, os utilizadores podem alternar entre os mapas de calor e as imagens de satélite subjacentes/mapas rodoviários/mapas de características de planeamento, o que ajuda a situar os mapas de calor na paisagem e a identificar que características de planeamento estão a contribuir especificamente para as áreas de grande importância para os objetivos do KMGBF.
 
 !!! important
-    Para ativar as imagens de satélite e as estradas, os utilizadores devem clicar no botão 'MAP CONTROLS' no canto inferior direito da aplicação de dados UNBL. Em seguida, podem clicar no ícone do olho na caixa da legenda para ocultar o mapa de calor e ver as imagens de satélite, ou no botão de opacidade à esquerda do ícone do olho para reduzir a opacidade do mapa de calor e ver ao mesmo tempo as imagens de satélite subjacentes e o mapa de calor.
+    Para ativar as imagens de satélite e as estradas, os utilizadores devem clicar no botão **MAP CONTROLS** no canto inferior direito da aplicação de dados UNBL. Em seguida, podem clicar no ícone do olho na caixa da legenda para ocultar o mapa de calor e ver as imagens de satélite, ou no botão de opacidade à esquerda do ícone do olho para reduzir a opacidade do mapa de calor e ver ao mesmo tempo as imagens de satélite subjacentes e o mapa de calor.
 
 <figure markdown>
 ![Mapa de calor de proteção sobre imagens de satélite, com o botão de opacidade e MAP CONTROLS destacados](images/viewing-heatmaps-02.png){#fig-eval-hm}

@@ -1,5 +1,5 @@
 ---
-source_rev: 4a9ffaad7d0237143c06c8dad6852738a9575175
+source_rev: 389ad85af90df00309fb536591de90aeca3baea0
 translation_status: machine
 ---
 # Edición de una ejecución de análisis ELSA 
@@ -21,7 +21,7 @@ translation_status: machine
 
 ## Asignación de un nombre a una ejecución de análisis ELSA  
 
-Al hacer clic en «NUEVA EJECUCIÓN DE ANÁLISIS» ([Figura 5](04_creating_analysis.md#fig-create-new-analysis)), podrá ver y editar un análisis provisional. En primer lugar, debe proporcionar un nombre nuevo y único para su ejecución de análisis. Aunque no hay restricciones en cuanto al nombre que se le da a cada ejecución, sugerimos que los nombres de las ejecuciones incluyan descripciones significativas, idealmente haciendo referencia a los parámetros utilizados (por ejemplo, incluir información como BPF 10 o Protección 38 %).
+Al hacer clic en **NUEVA EJECUCIÓN DE ANÁLISIS** ([Figura 5](04_creating_analysis.md#fig-create-new-analysis)), podrá ver y editar un análisis provisional. En primer lugar, debe proporcionar un nombre nuevo y único para su ejecución de análisis. Aunque no hay restricciones en cuanto al nombre que se le da a cada ejecución, sugerimos que los nombres de las ejecuciones incluyan descripciones significativas, idealmente haciendo referencia a los parámetros utilizados (por ejemplo, incluir información como BPF 10 o Protección 38 %).
 
 ## Selección de funciones de bloqueo  
 
@@ -32,19 +32,19 @@ Puede asegurarse de que determinadas áreas se incluyan en su mapa de acción. C
 
 Bloqueo de áreas protegidas ([Figura 6](#fig-lockin-options)):
 
-* Seleccione «Bloquear áreas protegidas existentes» si desea forzar el análisis para incluir las áreas protegidas existentes dentro de la acción «Protección» en la solución.  
-* Seleccione «No bloquear nada» si desea evaluar de forma independiente la ubicación óptima de las áreas protegidas existentes y nuevas en su país basándose en las áreas «Proteger» seleccionadas en el mapa de acciones resultante.  
+* Seleccione **Bloquear áreas protegidas existentes** si desea forzar el análisis para incluir las áreas protegidas existentes dentro de la acción «Protección» en la solución.  
+* Seleccione **No bloquear nada** si desea evaluar de forma independiente la ubicación óptima de las áreas protegidas existentes y nuevas en su país basándose en las áreas **Proteger** seleccionadas en el mapa de acciones resultante.  
 
 <figure markdown>
 ![Ventana de nueva ejecución de análisis con las opciones de bloqueo de áreas protegidas resaltadas](images/editing-analysis-01.png){#fig-lockin-options}
 <figcaption>Figura 6. Funcionalidades de bloqueo</figcaption>
 </figure>
 
-Como se ve en la [figura 6](#fig-lockin-options) para Cuba, las áreas protegidas existentes cubren el 17,08 % del país. Por lo tanto, la selección de «Bloquear áreas protegidas existentes» requiere que al menos el 17,08 % del territorio nacional se asigne bajo la meta basada en el área «Proteger».
+Como se ve en la [figura 6](#fig-lockin-options) para Cuba, las áreas protegidas existentes cubren el 17,08 % del país. Por lo tanto, la selección de **Bloquear áreas protegidas existentes** requiere que al menos el 17,08 % del territorio nacional se asigne bajo la meta basada en el área **Proteger**.
 
 ## Zonas alternativas
 
-Los usuarios no pueden definir las zonas por sí mismos, pero para algunas acciones puede haber tanto una zona predeterminada como una zona alternativa que se puede seleccionar. Por ejemplo, algunas herramientas pueden tener la opción de considerar «Solo zonas agrícolas» para la acción de gestión, o «Solo zonas forestales» para la acción de restauración, en función de las necesidades y prioridades individuales de los usuarios y los países. 
+Los usuarios no pueden definir las zonas por sí mismos, pero para algunas acciones puede haber tanto una zona predeterminada como una zona alternativa que se puede seleccionar. Por ejemplo, algunas herramientas pueden tener la opción de considerar **Solo zonas agrícolas** para la acción de gestión, o **Solo zonas forestales** para la acción de restauración, en función de las necesidades y prioridades individuales de los usuarios y los países. 
 
 <figure markdown>
 ![Ventana de nueva ejecución de análisis con las opciones de zonas alternativas de gestión y restauración resaltadas](images/editing-analysis-02.png){#fig-alt-zone-options}
@@ -100,7 +100,7 @@ Pasos:
 
 ## Edición de las ponderaciones de las características de planificación  
 
-Para editar las ponderaciones de las características de planificación, haga clic en el botón «ESTABLECER PONDERACIONES DE CARACTERÍSTICAS» situado en la esquina superior derecha de la ventana emergente de ejecución del análisis.   
+Para editar las ponderaciones de las características de planificación, haga clic en el botón **ESTABLECER PONDERACIONES DE CARACTERÍSTICAS** situado en la esquina superior derecha de la ventana emergente de ejecución del análisis.   
 
 Debe introducir una ponderación para cada característica de planificación en la lista de datos de entrada. Recomendamos una escala de 0 a 10, basada en el nivel de prioridad de cada característica de planificación y en su confianza en la precisión del conjunto de datos de su país:   
 
@@ -109,7 +109,7 @@ Debe introducir una ponderación para cada característica de planificación en 
 * 5,0: importancia media 
 * 10: máxima importancia 
 
-Para que los usuarios puedan tomar la decisión más informada posible, se enumeran el tema (biodiversidad/cambio climático/bienestar humano), las acciones pertinentes y el objetivo político del MMB-KM sustitutivo (u otro objetivo político nacional/ENBPA pertinente) para cada característica de planificación. Puede evaluar el nivel de prioridad de cada característica de planificación y asignarle una ponderación informada decidiendo la importancia relativa de cada una de las características de planificación utilizadas para trazar los objetivos MMB-KM (u otros objetivos NBSAP/políticas nacionales relevantes definidos de otro modo por su país) en su país. Por ejemplo, si la meta 1 del MMB-KM es de especial importancia para su país, entonces se debe dar mayor peso (> 3) a características de planificación como el índice de hábitats de biodiversidad y el índice de integridad de la biodiversidad. Por otra parte, si cree que los ecosistemas amenazados de su país están especialmente degradados y deben tenerse en cuenta para identificar las áreas prioritarias para la restauración de la Meta 2 del MMB-KM, puede asignar una ponderación mayor a la característica de planificación «Ecosistemas amenazados para la restauración», que cartografía específicamente estas áreas.
+Para que los usuarios puedan tomar la decisión más informada posible, se enumeran el tema (biodiversidad/cambio climático/bienestar humano), las acciones pertinentes y el objetivo político del MMB-KM sustitutivo (u otro objetivo político nacional/ENBPA pertinente) para cada característica de planificación. Puede evaluar el nivel de prioridad de cada característica de planificación y asignarle una ponderación informada decidiendo la importancia relativa de cada una de las características de planificación utilizadas para trazar los objetivos MMB-KM (u otros objetivos NBSAP/políticas nacionales relevantes definidos de otro modo por su país) en su país. Por ejemplo, si la meta 1 del MMB-KM es de especial importancia para su país, entonces se debe dar mayor peso (> 3) a características de planificación como el índice de hábitats de biodiversidad y el índice de integridad de la biodiversidad. Por otra parte, si cree que los ecosistemas amenazados de su país están especialmente degradados y deben tenerse en cuenta para identificar las áreas prioritarias para la restauración de la Meta 2 del MMB-KM, puede asignar una ponderación mayor a la característica de planificación **Ecosistemas amenazados para la restauración**, que cartografía específicamente estas áreas.
 
 Para obtener una lista completa de los datos de entrada, así como de las Metas del MMB-KM para los que se utilizan, consulte el [anexo 2](13_annex2.md).
 
@@ -125,22 +125,22 @@ Para obtener una lista completa de los datos de entrada, así como de las Metas 
 
 Si desea ver las características de planificación antes de establecer las ponderaciones, puede:
 
-- Minimizar y arrastrar la ventana emergente, y seleccionar las capas que desea ver haciendo clic en el botón de activación de la columna *View on Map* (Ver en el mapa)
+- Minimizar y arrastrar la ventana emergente, y seleccionar las capas que desea ver activando el botón ![Interruptor activado](images/icons/toggle-on-icon.png){.inline-icon} de la columna **View on Map** (Ver en el mapa)
 
-- Salir de la ventana emergente haciendo clic en «GUARDAR PARA MÁS TARDE» en la esquina inferior derecha (podrá volver a su borrador de análisis guardado después de ver las características de planificación deseadas) y, a continuación, hacer clic en la opción «CAPAS DE ENTRADA» junto a la opción «ANÁLISIS EJECUTADOS» en la pestaña de herramientas de la izquierda. Haga clic en el botón de activación para ver capas específicas.
+- Salir de la ventana emergente haciendo clic en **GUARDAR PARA MÁS TARDE** en la esquina inferior derecha (podrá volver a su borrador de análisis guardado después de ver las características de planificación deseadas) y, a continuación, hacer clic en la opción **CAPAS DE ENTRADA** junto a la opción **ANÁLISIS EJECUTADOS** en la pestaña de herramientas de la izquierda. Active el botón ![Interruptor activado](images/icons/toggle-on-icon.png){.inline-icon} para ver capas específicas.
 
 <figure markdown>
 ![Pestaña «CAPAS DE ENTRADA», botón de minimizar y botón de activación View on Map resaltados sobre un mapa de Cuba](images/editing-analysis-06.png)
 <figcaption> Figura 11. Visualización de zonas de acción y características de planificación en el UNBL</figcaption>
 </figure>
 
-Cada capa de características de planificación de entrada individual incluida en el análisis ELSA está específicamente diseñada para ayudar a identificar las áreas prioritarias para la implementación del MMB-KM, así como la implementación de la ENBPA/otras políticas nacionales, si su país lo solicita específicamente. Si consulta las capas a través de la lista «CAPAS DE ENTRADA» de la pestaña de herramientas de la izquierda, también puede ver (opcionalmente) las características de bloqueo (es decir, las áreas protegidas existentes) en su país, así como la capa de cada zona de acción que define dónde es posible llevar a cabo cada acción en su país para el análisis.
+Cada capa de características de planificación de entrada individual incluida en el análisis ELSA está específicamente diseñada para ayudar a identificar las áreas prioritarias para la implementación del MMB-KM, así como la implementación de la ENBPA/otras políticas nacionales, si su país lo solicita específicamente. Si consulta las capas a través de la lista **CAPAS DE ENTRADA** de la pestaña de herramientas de la izquierda, también puede ver (opcionalmente) las características de bloqueo (es decir, las áreas protegidas existentes) en su país, así como la capa de cada zona de acción que define dónde es posible llevar a cabo cada acción en su país para el análisis.
 
 En resumen:
 
-* Haga clic en el botón de activación de cada zona de acción/zona bloqueada/capa de características de planificación de entrada que desee mostrar.  
+* Active el botón ![Interruptor activado](images/icons/toggle-on-icon.png){.inline-icon} de cada zona de acción/zona bloqueada/capa de características de planificación de entrada que desee mostrar.  
 * Vuelva a hacer clic en el botón de activación para eliminar la capa seleccionada de la vista.  
-* Tiene la opción de ver información adicional (descripción de la capa, capas de entrada originales, fuente) para las capas actualmente activadas haciendo clic en el icono redondo «**i**» en la leyenda de la capa individual o junto al botón de activación de cada capa. 
+* Tiene la opción de ver información adicional (descripción de la capa, capas de entrada originales, fuente) para las capas actualmente activadas haciendo clic en el icono redondo **i** en la leyenda de la capa individual o junto al botón de activación de cada capa. 
 
 <figure markdown>
 ![Ventana de descripción de Urban Greening Zone abierta desde el icono i de la lista o de la leyenda](images/editing-analysis-07.png)

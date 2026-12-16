@@ -1,5 +1,5 @@
 ---
-source_rev: d69a1e5af348655fdd217792129d5fe9b446f6f7
+source_rev: 992a680de550446ca9274506b2da560063a20990
 translation_status: machine
 ---
 
@@ -43,13 +43,13 @@ translation_status: machine
 4. Para recolher as informações, clique novamente no ícone ![Informações (expandidas)](images/icons/info-icon-expanded.png){.inline-icon}.
 
 !!! tip
-    Também pode consultar as informações de um conjunto de dados antes de o carregar. No separador **CONJUNTOS DE DADOS**, clique no ícone ![Informações](images/icons/info-icon.png){.inline-icon} junto ao botão de ativação do conjunto de dados. As informações abrem-se num painel ao lado da barra lateral; clique no botão de fechar (X) para o fechar.
+    Também pode consultar as informações de um conjunto de dados antes de o carregar. No separador **CONJUNTOS DE DADOS**, clique no ícone ![Informações](images/icons/info-icon.png){.inline-icon} junto ao botão de alternância do conjunto de dados ![Interruptor desligado](images/icons/toggle-off-icon.png){.inline-icon}. As informações abrem-se num painel ao lado da barra lateral; clique no botão de fechar (X) para o fechar.
 
 ## Informações sobre uma área de um conjunto de dados vetorial
 
 Alguns conjuntos de dados do UN Biodiversity Lab são conjuntos de dados vetoriais: são constituídos por formas, como polígonos, em vez de uma imagem contínua. Nestes conjuntos de dados, pode clicar numa forma no mapa para ver mais informações sobre essa área.
 
-1. No separador **CONJUNTOS DE DADOS**, abra **FILTROS** e selecione **Vetorial** em **Tipo de conjunto de dados** para listar os conjuntos de dados vetoriais e, em seguida, carregue um deles no mapa.
+1. No separador **CONJUNTOS DE DADOS**, abra **FILTROS** ![Filtros](images/icons/filter-icon.png){.inline-icon} e selecione **Vetorial** em **Tipo de conjunto de dados** para listar os conjuntos de dados vetoriais e, em seguida, carregue um deles no mapa.
 
 2. Clique numa das suas formas no mapa. Abre-se uma janela pop-up com informações sobre essa área. O que mostra depende do conjunto de dados.
 

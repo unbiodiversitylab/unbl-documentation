@@ -1,5 +1,5 @@
 ---
-source_rev: 4a9ffaad7d0237143c06c8dad6852738a9575175
+source_rev: 389ad85af90df00309fb536591de90aeca3baea0
 translation_status: machine
 ---
 # Modification d'une analyse ELSA
@@ -21,7 +21,7 @@ translation_status: machine
 
 ## Nommer une analyse ELSA
 
-En cliquant sur « NEW ANALYSIS RUN » (NOUVELLE ANALYSE) ([Figure 5](04_creating_analysis.md#fig-create-new-analysis)), vous pourrez afficher et modifier une analyse provisoire. Vous devez d'abord donner un nom unique à votre analyse. Bien qu'il n'y ait aucune restriction quant au nom donné à chaque analyse, nous vous suggérons d'utiliser des noms descriptifs, idéalement en référence aux paramètres utilisés (par exemple, inclure des informations telles que "BPF 10" ou "Protect 38%").
+En cliquant sur **NEW ANALYSIS RUN** (NOUVELLE ANALYSE) ([Figure 5](04_creating_analysis.md#fig-create-new-analysis)), vous pourrez afficher et modifier une analyse provisoire. Vous devez d'abord donner un nom unique à votre analyse. Bien qu'il n'y ait aucune restriction quant au nom donné à chaque analyse, nous vous suggérons d'utiliser des noms descriptifs, idéalement en référence aux paramètres utilisés (par exemple, inclure des informations telles que "BPF 10" ou "Protect 38%").
 
 ## Sélection des fonctions de verrouillage
 
@@ -32,19 +32,19 @@ Vous pouvez vous assurer que certaines zones sont incluses dans votre carte d'ac
 
 Verrouillage des aires protégées ([Figure 6](#fig-lockin-options)) :
 
-- Sélectionnez « Verrouiller les aires protégées existantes » si vous souhaitez forcer l'analyse à inclure les aires protégées existantes dans l'action « Protection » de la solution.
-- Sélectionnez « Ne rien verrouiller » si vous souhaitez évaluer de manière indépendante l'emplacement optimal des aires protégées existantes et nouvelles dans votre pays en fonction des zones « Protéger » sélectionnées dans la carte d'action résultante.
+- Sélectionnez **Verrouiller les aires protégées existantes** si vous souhaitez forcer l'analyse à inclure les aires protégées existantes dans l'action « Protection » de la solution.
+- Sélectionnez **Ne rien verrouiller** si vous souhaitez évaluer de manière indépendante l'emplacement optimal des aires protégées existantes et nouvelles dans votre pays en fonction des zones **Protéger** sélectionnées dans la carte d'action résultante.
 
 <figure markdown>
 ![Fenêtre de nouvelle analyse avec les options de verrouillage des aires protégées encadrées](images/editing-analysis-01.png){#fig-lockin-options}
 <figcaption>Figure 6. Fonctionnalités de verrouillage</figcaption>
 </figure>
 
-Comme le montre la [Figure 6](#fig-lockin-options) pour Cuba, les aires protégées existantes couvrent 17,08% du territoire national. Par conséquent, le choix de « Verrouiller les aires protégées existantes » exige qu'au moins 17,08% du territoire national soit affecté à l'objectif basé sur les zones « Protéger ».
+Comme le montre la [Figure 6](#fig-lockin-options) pour Cuba, les aires protégées existantes couvrent 17,08% du territoire national. Par conséquent, le choix de **Verrouiller les aires protégées existantes** exige qu'au moins 17,08% du territoire national soit affecté à l'objectif basé sur les zones **Protéger**.
 
 ## Zones alternatives
 
-Les utilisateurs ne peuvent pas définir eux-mêmes les zones, mais pour certaines actions, il peut y avoir à la fois une zone par défaut et une zone alternative qui peuvent être sélectionnées. Par exemple, certains outils peuvent offrir la possibilité de ne prendre en compte que les « zones agricoles » pour l'action de gestion, ou que les « zones forestières » pour l'action de restauration, en fonction des besoins et des priorités individuels des utilisateurs et des pays.
+Les utilisateurs ne peuvent pas définir eux-mêmes les zones, mais pour certaines actions, il peut y avoir à la fois une zone par défaut et une zone alternative qui peuvent être sélectionnées. Par exemple, certains outils peuvent offrir la possibilité de ne prendre en compte que les **zones agricoles** pour l'action de gestion, ou que les **zones forestières** pour l'action de restauration, en fonction des besoins et des priorités individuels des utilisateurs et des pays.
 
 <figure markdown>
 ![Fenêtre de nouvelle analyse avec les options de zones alternatives de gestion et de restauration encadrées](images/editing-analysis-02.png){#fig-alt-zone-options}
@@ -99,7 +99,7 @@ Le facteur de pénalité de limites est utilisé pour favoriser la cohésion spa
 
 ## Modification des pondérations des caractéristiques de planification
 
-Pour modifier les pondérations des caractéristiques de planification, cliquez sur le bouton « SET FEATURE WEIGHTS » (Définir les pondérations des caractéristiques) situé dans le coin supérieur droit de la fenêtre contextuelle d'analyse.
+Pour modifier les pondérations des caractéristiques de planification, cliquez sur le bouton **SET FEATURE WEIGHTS** (Définir les pondérations des caractéristiques) situé dans le coin supérieur droit de la fenêtre contextuelle d'analyse.
 
 Vous devez saisir une pondération pour chaque caractéristique de planification dans la liste des données d'entrée. Nous recommandons une échelle de 0 à 10, comme suit, en fonction du niveau de priorité de chaque caractéristique de planification et de votre confiance dans l'exactitude de l'ensemble de données pour votre pays :
 
@@ -108,7 +108,7 @@ Vous devez saisir une pondération pour chaque caractéristique de planification
 - 5,0 - importance moyenne
 - 10 - importance capitale
 
-Afin de permettre aux utilisateurs de prendre la décision la plus éclairée possible, le thème (biodiversité/changement climatique/bien-être humain), les actions pertinentes et l'objectif politique KMGBF proxy (ou autre objectif SPANB/politique nationale pertinent) sont répertoriés pour chaque élément de planification. Vous pouvez évaluer le niveau de priorité de chaque élément de planification et attribuer une pondération éclairée en décidant de l'importance relative de chacun des éléments de planification utilisés pour cartographier les objectifs KMGBF (ou d'autres objectifs pertinents de la SPANB/politique nationale autrement définis par votre pays) dans votre pays. Par exemple, si l'objectif 1 du KMGBF revêt une importance particulière pour votre pays, les caractéristiques de planification telles que l'indice d'habitat de la biodiversité et l'indice d'intégrité de la biodiversité devraient se voir attribuer une pondération plus élevée (> 3). À l'inverse, si vous estimez que les écosystèmes menacés de votre pays sont particulièrement dégradés, et devraient être pris en compte pour identifier les zones prioritaires à restaurer pour l'objectif 2 du KMGBF, vous pouvez accorder une pondération plus élevée à l'élément de planification « Écosystèmes menacés à restaurer », qui cartographie spécifiquement ces zones.
+Afin de permettre aux utilisateurs de prendre la décision la plus éclairée possible, le thème (biodiversité/changement climatique/bien-être humain), les actions pertinentes et l'objectif politique KMGBF proxy (ou autre objectif SPANB/politique nationale pertinent) sont répertoriés pour chaque élément de planification. Vous pouvez évaluer le niveau de priorité de chaque élément de planification et attribuer une pondération éclairée en décidant de l'importance relative de chacun des éléments de planification utilisés pour cartographier les objectifs KMGBF (ou d'autres objectifs pertinents de la SPANB/politique nationale autrement définis par votre pays) dans votre pays. Par exemple, si l'objectif 1 du KMGBF revêt une importance particulière pour votre pays, les caractéristiques de planification telles que l'indice d'habitat de la biodiversité et l'indice d'intégrité de la biodiversité devraient se voir attribuer une pondération plus élevée (> 3). À l'inverse, si vous estimez que les écosystèmes menacés de votre pays sont particulièrement dégradés, et devraient être pris en compte pour identifier les zones prioritaires à restaurer pour l'objectif 2 du KMGBF, vous pouvez accorder une pondération plus élevée à l'élément de planification **Écosystèmes menacés à restaurer**, qui cartographie spécifiquement ces zones.
 
 Pour obtenir la liste complète des données d'entrée, ainsi que les cibles KMGBF pour lesquelles elles sont utilisées, veuillez consulter l'[Annexe 2](13_annex2.md).
 
@@ -124,22 +124,22 @@ Pour obtenir la liste complète des données d'entrée, ainsi que les cibles KMG
 
 Si vous souhaitez afficher les caractéristiques de planification avant de définir les pondérations, vous pouvez :
 
-- Réduire et faire glisser la fenêtre contextuelle, puis sélectionner les couches que vous souhaitez afficher en cliquant sur le bouton d'activation dans la colonne *View on Map* (Afficher sur la carte)
+- Réduire et faire glisser la fenêtre contextuelle, puis sélectionner les couches que vous souhaitez afficher en activant le bouton ![Interrupteur activé](images/icons/toggle-on-icon.png){.inline-icon} dans la colonne **View on Map** (Afficher sur la carte)
 
-- Quitter la fenêtre contextuelle en cliquant sur « ENREGISTRER POUR PLUS TARD » dans le coin inférieur droit (vous pourrez revenir à votre analyse préliminaire enregistrée après avoir affiché les caractéristiques de planification souhaitées), puis cliquer sur l'option « INPUT LAYERS » (COUCHES D'ENTRÉE) à côté de l'option « ANALYSIS RUNS » (EXÉCUTIONS D'ANALYSE) dans l'onglet d'outils de gauche. Cliquez sur le bouton d'activation pour afficher des couches spécifiques.
+- Quitter la fenêtre contextuelle en cliquant sur **ENREGISTRER POUR PLUS TARD** dans le coin inférieur droit (vous pourrez revenir à votre analyse préliminaire enregistrée après avoir affiché les caractéristiques de planification souhaitées), puis cliquer sur l'option **INPUT LAYERS** (COUCHES D'ENTRÉE) à côté de l'option **ANALYSIS RUNS** (EXÉCUTIONS D'ANALYSE) dans l'onglet d'outils de gauche. Activez le bouton ![Interrupteur activé](images/icons/toggle-on-icon.png){.inline-icon} pour afficher des couches spécifiques.
 
 <figure markdown>
-![Onglet « INPUT LAYERS », bouton de réduction et bouton d'activation View on Map encadrés sur une carte de Cuba](images/editing-analysis-06.png)
+![Onglet « INPUT LAYERS », bouton de réduction et bouton bascule View on Map encadrés sur une carte de Cuba](images/editing-analysis-06.png)
 <figcaption>Figure 11. Affichage des zones d'action et des caractéristiques de planification sur le UNBL</figcaption>
 </figure>
 
-Chaque couche individuelle de caractéristiques de planification d'entrée incluse dans l'analyse ELSA est spécialement conçue pour aider à identifier les zones prioritaires pour la mise en œuvre du KMGBF, ainsi que la mise en œuvre de la SPANB/d'autres politiques nationales, si votre pays en fait la demande expresse. Si vous affichez les couches à partir de la liste « INPUT LAYERS » (COUCHES D'ENTRÉE) dans l'onglet d'outils de gauche, vous pouvez également afficher (facultatif) les caractéristiques verrouillées (à savoir les aires protégées existantes) dans votre pays, ainsi que la couche correspondant à chaque zone d'action qui définit où il est possible de mener chaque action dans votre pays pour l'analyse.
+Chaque couche individuelle de caractéristiques de planification d'entrée incluse dans l'analyse ELSA est spécialement conçue pour aider à identifier les zones prioritaires pour la mise en œuvre du KMGBF, ainsi que la mise en œuvre de la SPANB/d'autres politiques nationales, si votre pays en fait la demande expresse. Si vous affichez les couches à partir de la liste **INPUT LAYERS** (COUCHES D'ENTRÉE) dans l'onglet d'outils de gauche, vous pouvez également afficher (facultatif) les caractéristiques verrouillées (à savoir les aires protégées existantes) dans votre pays, ainsi que la couche correspondant à chaque zone d'action qui définit où il est possible de mener chaque action dans votre pays pour l'analyse.
 
 En résumé :
 
-- Cliquez sur le bouton d'activation de chaque zone d'action/zone verrouillée/couche de caractéristique de planification d'entrée que vous souhaitez afficher.
-- Cliquez à nouveau sur le bouton d'activation pour retirer la couche sélectionnée de l'affichage.
-- Vous avez la possibilité d'afficher des informations supplémentaires (description de la couche, couches d'entrée d'origine, source) pour les couches actuellement activées en cliquant sur l'icône ronde « **i** » dans la légende de chaque couche ou à côté du bouton d'activation de chaque couche.
+- Activez le bouton ![Interrupteur activé](images/icons/toggle-on-icon.png){.inline-icon} de chaque zone d'action/zone verrouillée/couche de caractéristique de planification d'entrée que vous souhaitez afficher.
+- Cliquez à nouveau sur le bouton bascule pour retirer la couche sélectionnée de l'affichage.
+- Vous avez la possibilité d'afficher des informations supplémentaires (description de la couche, couches d'entrée d'origine, source) pour les couches actuellement activées en cliquant sur l'icône ronde **i** dans la légende de chaque couche ou à côté du bouton bascule de chaque couche.
 
 <figure markdown>
 ![Fenêtre de description de Urban Greening Zone ouverte depuis l'icône i de la liste ou de la légende](images/editing-analysis-07.png)

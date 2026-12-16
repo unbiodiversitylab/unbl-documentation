@@ -19,7 +19,7 @@ Data on UN Biodiversity Lab include the best available global datasets related t
   </div>
 </details>
 
-1.	Click on the 'DATASETS' tab.
+1.	Click on the **DATASETS** tab.
 
 2.	To search for a dataset, you can either:
 
@@ -27,7 +27,7 @@ Data on UN Biodiversity Lab include the best available global datasets related t
     
     **OR**
     
-    b) Click to expand the filters to view and select the dataset categories of your interest. You then can select the desired dataset from the search result list.
+    b) Click on **FILTERS** ![Filters](images/icons/filter-icon.png){.inline-icon} to expand the filters, then view and select the dataset categories of your interest. You then can select the desired dataset from the search result list.
 
 	![DATASETS tab with search box, expanded FILTERS, Dataset tags and the full list of dataset categories](images/find-layers-01.png){ width="300" }
 	
@@ -38,7 +38,7 @@ Data on UN Biodiversity Lab include the best available global datasets related t
 	![FILTERS arrow and Dataset tags dropdown highlighted, showing the list of tags](images/find-layers-02.png){ width="300" }
 	![Filters with the DPG Open Data tag and Agriculture category selected and highlighted](images/find-layers-03.png){ width="300" }
 
-3.	Click the toggle button to the right of the dataset name to load this dataset to the map. 
+3.	Click the toggle button on ![Toggle on](images/icons/toggle-on-icon.png){.inline-icon} to the right of the dataset name to load this dataset to the map. 
 
 4.	Click the toggle button again or click the **X** icon in the dataset legend to remove this dataset.
 
@@ -58,13 +58,13 @@ Above the dataset list, next to the number of datasets found, two menus change h
 
 2.	Click the arrow to the left of **Sort by** to reverse the order: A–Z or Z–A for **Name**, newest or oldest first for **Date added**. Point at the arrow to see which order is in use.
 
-3.	To browse datasets by theme, open the **Group by** menu and choose **Category**. The list is split into one heading per category, such as Agriculture, Biodiversity or Water, with the number of datasets in each.
+3.	To browse datasets by theme, open the **Group by** menu and choose **Category**. The list is split into one heading per category, such as **Agriculture**, **Biodiversity** or **Water**, with the number of datasets in each.
 
 4.	Click a category heading to see its datasets, and click it again to close it. The datasets in each category follow the order you chose in **Sort by**.
 
 5.	To go back to a single list, choose **None** in the **Group by** menu. You can also choose **Type** to group datasets into Raster and Vector data.
 
-Grouping by category helps when you do not know the name of the dataset you need. Open the theme you are working on, for example Protected and Conserved Areas or Water, and look through everything UN Biodiversity Lab holds on it. The numbers next to the headings show how much data is available for each theme. Your search text, tags and filters still apply inside each category, so you can narrow a theme down further. To see the latest additions to a theme, sort by **Date added** while grouping by **Category**.
+Grouping by category helps when you do not know the name of the dataset you need. Open the theme you are working on, for example **Protected and Conserved Areas** or **Water**, and look through everything UN Biodiversity Lab holds on it. The numbers next to the headings show how much data is available for each theme. Your search text, tags and filters still apply inside each category, so you can narrow a theme down further. To see the latest additions to a theme, sort by **Date added** while grouping by **Category**.
 
 !!! note
     A dataset can belong to more than one category, so it can appear under several headings. The numbers next to the headings can therefore add up to more than the total number of datasets.

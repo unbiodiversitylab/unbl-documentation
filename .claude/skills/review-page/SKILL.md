@@ -16,7 +16,7 @@ Run `python scripts/check_docs.py --changed origin/main` and `mkdocs build --str
 
 Check against CLAUDE.md conventions:
 
-- **Clarity**: does the page answer its title's question? Is it task-first, one action per numbered step? Are UI labels written exactly as in the interface? Remove jargon, or explain it.
+- **Clarity**: does the page answer its title's question? Is it task-first, one action per numbered step? Are UI labels written exactly as in the interface, in bold without quote marks? Remove jargon, or explain it.
 - **Accuracy hints**: steps that reference figures or buttons not shown, outdated numbers (e.g. "eleven dynamic metrics"), dates, or "coming soon" text.
 - **Accessibility**: alt text on new images; descriptive link text (not "click here"); heading levels in order; tables with header rows.
 - **Formatting**: admonition syntax (`!!! note` with a space, body indented 4 spaces), figure blocks, numbered lists that restart unintentionally (often a missing indent under a list item).

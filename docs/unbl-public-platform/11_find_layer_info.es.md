@@ -1,5 +1,5 @@
 ---
-source_rev: d69a1e5af348655fdd217792129d5fe9b446f6f7
+source_rev: 992a680de550446ca9274506b2da560063a20990
 translation_status: machine
 ---
 
@@ -43,13 +43,13 @@ translation_status: machine
 4. Para contraer la información, vuelva a hacer clic en el icono ![Información (desplegada)](images/icons/info-icon-expanded.png){.inline-icon}.
 
 !!! tip
-    También puede consultar la información de un conjunto de datos antes de cargarlo. En la pestaña **DATOS**, haga clic en el icono ![Información](images/icons/info-icon.png){.inline-icon} situado junto al botón de activación del conjunto de datos. La información se abre en un panel junto a la barra lateral; haga clic en el botón de cierre (X) para cerrarlo.
+    También puede consultar la información de un conjunto de datos antes de cargarlo. En la pestaña **DATOS**, haga clic en el icono ![Información](images/icons/info-icon.png){.inline-icon} situado junto al botón de activación del conjunto de datos ![Interruptor desactivado](images/icons/toggle-off-icon.png){.inline-icon}. La información se abre en un panel junto a la barra lateral; haga clic en el botón de cierre (X) para cerrarlo.
 
 ## Información sobre una zona de un conjunto de datos vectorial
 
 Algunos conjuntos de datos del UN Biodiversity Lab son conjuntos de datos vectoriales: están formados por formas, como polígonos, en lugar de una imagen continua. En estos conjuntos de datos, puede hacer clic en una forma del mapa para ver más información sobre esa zona.
 
-1. En la pestaña **DATOS**, abra **FILTROS** y seleccione **Vectorial** en **Tipo de conjunto de datos** para ver los conjuntos de datos vectoriales; después, cargue uno de ellos en el mapa.
+1. En la pestaña **DATOS**, abra **FILTROS** ![Filtros](images/icons/filter-icon.png){.inline-icon} y seleccione **Vectorial** en **Tipo de conjunto de datos** para ver los conjuntos de datos vectoriales; después, cargue uno de ellos en el mapa.
 
 2. Haga clic en una de sus formas en el mapa. Se abre una ventana emergente con información sobre esa zona. Lo que muestra depende del conjunto de datos.
 

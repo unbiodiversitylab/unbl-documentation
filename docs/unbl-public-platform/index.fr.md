@@ -1,5 +1,5 @@
 ---
-source_rev: 84de361b4bb37116d7f5388c69d43eb4d5bb4e9d
+source_rev: 050e116044ed36e49bf248d0e634a6c453b367db
 translation_status: machine
 ---
 
@@ -18,7 +18,7 @@ Ce guide répond aux questions suivantes :
 - **[Comment naviguer entre le site web du UN Biodiversity Lab et l'application cartographique ?](3_navigate.md)**
 - **[Comment changer la langue ?](4_language.md)**
 - **[Comment puis-je ajuster l'affichage de ma carte ?](5_adjust_mapview.md)**
-- **[Comment ajouter/supprimer des étiquettes de lieu, des routes, et la vue satellite de la carte de base ?](6_manage_labels_and_basemaps.md)**
+- **[Comment afficher ou masquer les étiquettes de lieu et les routes, ou passer à la vue Globe 3D ou satellite ?](6_manage_labels_and_basemaps.md)**
 - **[Comment trouver mon pays ?](7_find_country.md)**
 - **[Quelles métriques dynamiques sont disponibles pour mon pays/ma zone d'intérêt ?](8_dynamic_metrics1.md)**
 - **[Comment trouver des ensembles de données supplémentaires pour mon pays ?](9_find_layers.md)**

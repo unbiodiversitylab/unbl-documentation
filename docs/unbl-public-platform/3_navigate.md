@@ -16,13 +16,13 @@ Navigating between the two pages is simple:
   </div>
 </details>
 
-1. To return to the UN Biodiversity Lab website from the map app, click 'MAP VIEW' in the left-side toolbar and choose 'HOME' on the top right of the panel.
+1. To return to the UN Biodiversity Lab website from the map app, click **MAP VIEW** in the left-side toolbar and choose **Home** at the top of the menu.
 
 	!!! note
-		If you are registered on UNBL and own a workspace, please click on 'WORKSPACES' in the left-side tool bar and then on 'HOME'.
+		If you are logged in and belong to a workspace, the button says **WORKSPACES** instead of **MAP VIEW**. Click **WORKSPACES**, then **Home**.
 
 	![MAP VIEW menu open over the map with 'Home' highlighted](images/navigate-01.png)
 	
-2. To navigate to the map app from the UN Biodiversity Lab website, click on 'Launch map'.
+2. To navigate to the map app from the UN Biodiversity Lab website, click on **Launch map**.
 
 	![UNBL website home page with the 'Launch map' button highlighted](images/navigate-02.png)
