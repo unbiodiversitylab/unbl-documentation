@@ -1,5 +1,5 @@
 ---
-source_rev: ceb86007fb719d66a618e5100a31b5903c97bb94
+source_rev: 73d9d4c059fb65031a11659ea19f07f6512303a2
 translation_status: machine
 ---
 
@@ -10,6 +10,7 @@ Cambios recientes en esta guía del usuario. Si tiene preguntas, escríbanos a <
 
 ## Diciembre de 2026
 
+- **Acceso desde ArcGIS Pro** (espacios de trabajo): los miembros de un espacio de trabajo ahora pueden conectar ArcGIS Pro al catálogo STAC de UNBL y añadir rásteres de UNBL a sus mapas. Consulte [Acceder a los datos de UNBL en ArcGIS Pro (STAC)](unbl-workspaces/10_stac_arcgis_pro.md).
 - **Métricas personalizadas** (espacios de trabajo): hacer clic en **CALCULAR MÉTRICA** (CALCULATE METRIC) es ahora un paso propio, con una captura de pantalla del botón, y las capturas de los widgets muestran la vista de mapa actual. Consulte [Añadir sus propias métricas personalizadas](unbl-workspaces/7_custom_metrics.md).
 - **Pruébelo primero**: un nuevo [ejercicio práctico de planificación](elsa/planning_exercise.md) en la guía de ELSA le permite establecer usted mismo metas, ponderaciones y un factor de penalización de los límites en una cuadrícula pequeña, antes de usar la herramienta ELSA.
 - La **información de los conjuntos de datos** se abre ahora dentro de la leyenda: pasos y capturas de pantalla actualizados, y cómo volver a contraerla. Una nueva sección explica cómo hacer clic en una forma de un conjunto de datos vectorial para ver información sobre esa zona. Consulte [¿Cómo puedo encontrar más información sobre cada conjunto de datos?](unbl-public-platform/11_find_layer_info.md)
