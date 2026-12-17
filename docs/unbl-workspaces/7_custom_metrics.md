@@ -201,12 +201,12 @@ To view your custom metrics:
 
 	![PLACES tab search for Bhutan filtered by the Country place type](images/custom-metrics-18.png){style="width:400px !important" }
 	
-3. If you have the UNBL public platform workspace and/or other workspaces active alongside your own workspace, you may have to select the dashboard which contains your custom metrics to view them. In this case, a drop-down menu will appear with a list of dashboards and the associated workspaces of each dashboard. Select your dashboard from the drop-down menu.
+3. Find your dashboard in the left panel. If you have the UNBL public platform workspace or other workspaces active alongside your own, the place's dashboards are shown one after another, and a row of buttons at the top of the panel lists their names. Click your dashboard's name in that row to go straight to it. A dashboard from a workspace other than the UNBL public platform shows the workspace name after its own name, for example **Bhutan custom metrics • undp**.
 
 	!!! note
-		If the custom metrics in your dashboard do not overlap with the activated place, your dashboard will not appear in the drop-down menu.
+		If the custom metrics in your dashboard do not overlap with the activated place, your dashboard will not be shown for that place.
 
-	![Dashboard dropdown for Bhutan listing available dashboards and their workspaces](images/custom-metrics-19.png){style="width:400px !important" }
+	![Place panel for Bhutan with the row of dashboard buttons highlighted, including Bhutan custom metrics • undp](images/custom-metrics-19.png){style="width:400px !important" }
 	
 4. Custom metrics are calculated only when you ask for them. The first time a custom metric is shown for a place, its widget says *This metric has not been calculated for this place yet.* Click the **CALCULATE METRIC** button in each widget you want to view.
 
