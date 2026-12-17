@@ -1,5 +1,5 @@
 ---
-source_rev: 73d9d4c059fb65031a11659ea19f07f6512303a2
+source_rev: 0d1f5fa1807a466dcaee154162525989367ce275
 translation_status: machine
 ---
 
@@ -12,6 +12,7 @@ Modifications récentes de ce guide de l'utilisateur. Pour toute question, écri
 
 ## Décembre 2026
 
+- **Tableaux de bord** : les tableaux de bord d'un lieu s'affichent désormais les uns après les autres dans le panneau de gauche, au lieu d'un menu **Tableau de bord**, et une rangée de boutons en haut vous mène directement à chacun. Les métriques ne se replient plus une par une : cliquez sur le titre d'un tableau de bord pour le fermer ou l'ouvrir. Voir [Quelles métriques dynamiques sont disponibles pour mon pays ?](unbl-public-platform/8_dynamic_metrics1.md) et [Ajouter vos propres métriques personnalisées](unbl-workspaces/7_custom_metrics.md).
 - **Accès depuis ArcGIS Pro** (espaces de travail) : les membres d'un espace de travail peuvent désormais connecter ArcGIS Pro au catalogue STAC d'UNBL et ajouter des rasters UNBL à leurs cartes. Consultez [Accéder aux données UNBL dans ArcGIS Pro (STAC)](unbl-workspaces/10_stac_arcgis_pro.md).
 - **Métriques personnalisées** (espaces de travail) : cliquer sur **CALCULER LA MÉTRIQUE** (CALCULATE METRIC) est désormais une étape à part entière, avec une capture d'écran du bouton, et les captures d'écran des widgets montrent la vue cartographique actuelle. Voir [Ajouter vos propres métriques personnalisées](unbl-workspaces/7_custom_metrics.md).
 - **Essayez d'abord** : un nouvel [exercice pratique de planification](elsa/planning_exercise.md) dans le guide ELSA vous permet de définir vous-même des objectifs, des pondérations et un facteur de pénalité de limites sur une petite grille, avant d'utiliser l'outil ELSA.

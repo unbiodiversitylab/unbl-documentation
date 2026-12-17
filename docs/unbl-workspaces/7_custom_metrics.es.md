@@ -1,5 +1,5 @@
 ---
-source_rev: ceb86007fb719d66a618e5100a31b5903c97bb94
+source_rev: 0d1f5fa1807a466dcaee154162525989367ce275
 translation_status: machine
 ---
 
@@ -208,12 +208,12 @@ Para ver sus métricas personalizadas:
 
 	![Búsqueda de Bután en la pestaña PLACES filtrada por el tipo de lugar Country](images/custom-metrics-18.png){style="width:400px !important" }
 
-3. Si tiene la plataforma pública de UNBL y/u otros espacios de trabajo activos junto con su propio espacio de trabajo, puede que tenga que seleccionar el tablero que contiene sus métricas personalizadas para verlas. En este caso, aparecerá un menú desplegable con una lista de tableros y los espacios de trabajo asociados de cada tablero. Seleccione su tablero del menú desplegable.
+3. Busque su tablero en el panel izquierdo. Si tiene la plataforma pública de UNBL u otros espacios de trabajo activos junto con el suyo, los tableros del lugar se muestran uno tras otro y una fila de botones en la parte superior del panel muestra sus nombres. Haga clic en el nombre de su tablero en esa fila para ir directamente a él. Un tablero de un espacio de trabajo distinto de la plataforma pública de UNBL muestra el nombre del espacio de trabajo después de su propio nombre, por ejemplo **Bhutan custom metrics • undp**.
 
 	!!! note
-		Si las métricas personalizadas en su tablero no se superponen con el lugar activado, su tablero no aparecerá en el menú desplegable.
+		Si las métricas personalizadas de su tablero no se superponen con el lugar activado, su tablero no se mostrará para ese lugar.
 
-	![Menú desplegable Dashboard de Bután con los tableros disponibles y sus espacios de trabajo](images/custom-metrics-19.png){style="width:400px !important" }
+	![Panel del lugar Bután con la fila de botones de tableros resaltada, incluido Bhutan custom metrics • undp](images/custom-metrics-19.png){style="width:400px !important" }
 
 4. Las métricas personalizadas solo se calculan cuando usted lo solicita. La primera vez que se muestra una métrica personalizada para un lugar, su widget indica *Esta métrica aún no se ha calculado para este lugar.* (This metric has not been calculated for this place yet). Haga clic en el botón **CALCULAR MÉTRICA** (CALCULATE METRIC) en cada widget que desee ver.
 

@@ -1,5 +1,5 @@
 ---
-source_rev: 2b08d6d588c4fd072f20fae8c4ab7654ddb3721b
+source_rev: 0d1f5fa1807a466dcaee154162525989367ce275
 translation_status: machine
 ---
 # Agregar lugares a su espacio de trabajo y visualizar métricas dinámicas
@@ -83,16 +83,16 @@ Las métricas dinámicas estándar de UNBL se vuelven automáticamente disponibl
 	!!! note
 		Los lugares se filtran por tipo *País* por defecto al abrir la vista del mapa UNBL. Si su lugar es de una categoría diferente, como Área Protegida o Área Transfronteriza y no de tipo *País*, entonces necesita hacer clic en el botón **BORRAR** para quitar todos los filtros, o expandir el menú desplegable **FILTROS** y desmarcar la casilla de país y seleccionar su filtro de interés para encontrar su lugar.
 
-2.	Al seleccionar un lugar, las métricas dinámicas se mostrarán automáticamente en el panel izquierdo. Elija entre una lista de las diez métricas dinámicas estándar, la métrica marina o dos indicadores principales seleccionando **Métricas**, **Métricas marinas** o **Indicadores de Cabecera** en el menú **Tablero**.
+2.	Al seleccionar un lugar, las métricas dinámicas se mostrarán automáticamente en el panel izquierdo. Están agrupadas en tableros, que se muestran uno tras otro: **Métricas** (las diez métricas dinámicas estándar), **Métricas marinas** e **Indicadores de Cabecera** (los dos indicadores principales). Para ir directamente a un tablero, haga clic en su nombre en la fila de botones de la parte superior del panel.
 
 	!!! note
-		Las métricas de indicadores principales y la métrica de Protected Area solo están disponibles para lugares de tipo *País* con un código de país ISO3/M49 especificado. Por lo tanto, los lugares que no son de tipo *País* no tendrán la opción de elegir indicadores principales.
+		Las métricas de indicadores principales y la métrica de Protected Area solo están disponibles para lugares de tipo *País* con un código de país ISO3/M49 especificado. Por lo tanto, los lugares que no son de tipo *País* no mostrarán el tablero **Indicadores de Cabecera**.
 
-	![Panel del lugar Albania con el menú 'Tablero' abierto: 'Métricas', 'Indicadores de Cabecera' o 'Métricas marinas'](images/add-places-09.png)
+	![Panel del lugar Albania con la fila de botones de tableros: 'Métricas', 'Indicadores de Cabecera' y 'Métricas marinas'](images/add-places-09.png)
 
-3.	Active el botón ![Interruptor activado](images/icons/toggle-on.png){.inline-icon} junto a cualquier métrica específica si desea ver este conjunto de datos en el mapa. Haga clic en el botón de alternancia de nuevo o en el icono ![Cerrar](images/icons/cross.png){.inline-icon} en la leyenda de la capa para eliminar este conjunto de datos de la vista del mapa. También puede hacer clic en el icono de flecha hacia arriba para ocultar la métrica de la vista en la pestaña de métricas disponibles, y viceversa.
+3.	Active el botón ![Interruptor activado](images/icons/toggle-on.png){.inline-icon} junto a cualquier métrica específica si desea ver este conjunto de datos en el mapa. Haga clic en el botón de alternancia de nuevo o en el icono ![Cerrar](images/icons/cross.png){.inline-icon} en la leyenda de la capa para eliminar este conjunto de datos de la vista del mapa. También puede hacer clic en el título de un tablero para ocultar sus métricas y volver a hacer clic para mostrarlas.
 
-	![Botón de activación y flecha de plegado de la métrica Global Land Cover e icono de cierre de la leyenda resaltados, con la capa en el mapa](images/add-places-10.png)
+	![Botón de activación de la métrica Global Land Cover e icono de cierre de la leyenda resaltados, con la capa en el mapa](images/add-places-10.png)
 
 4.	Haga clic en el icono ![Información](images/icons/info.png){.inline-icon} en el widget de métricas o en la leyenda de la capa (si tiene un conjunto de datos activado) para ver la información de la capa. Las páginas de información proporcionan una breve descripción de los datos, artículos relacionados para leer, datos sin procesar para descargar (si están disponibles gratuitamente) y especificaciones de licencia.
 

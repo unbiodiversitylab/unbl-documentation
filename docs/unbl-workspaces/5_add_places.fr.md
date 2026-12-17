@@ -1,5 +1,5 @@
 ---
-source_rev: 2b08d6d588c4fd072f20fae8c4ab7654ddb3721b
+source_rev: 0d1f5fa1807a466dcaee154162525989367ce275
 translation_status: machine
 ---
 
@@ -84,16 +84,16 @@ Les métriques dynamiques standard du UNBL deviennent automatiquement disponible
 	!!! note
 		Les lieux sont filtrés par type *Pays* par défaut lors de l'ouverture de la vue cartographique UNBL. Si votre lieu est d'une catégorie différente, comme une Aire protégée ou une Zone transfrontalière et non de type *Pays*, vous devez cliquer sur le bouton **RÉINITIALISER** pour effacer tous les filtres, ou développer le menu déroulant **FILTRES** et décocher la case pays et sélectionner votre filtre d'intérêt pour trouver votre lieu.
 
-2.	Lors de la sélection d'un lieu, les métriques dynamiques seront automatiquement affichées dans le panneau de gauche. Choisissez entre une liste des dix métriques dynamiques standard, la métrique marine ou deux indicateurs principaux en sélectionnant **Métriques**, **Métriques marines** ou **Indicateurs Phares** dans le menu **Tableau de bord**.
+2.	Lors de la sélection d'un lieu, les métriques dynamiques seront automatiquement affichées dans le panneau de gauche. Elles sont regroupées en tableaux de bord, affichés les uns après les autres : **Métriques** (les dix métriques dynamiques standard), **Métriques marines** et **Indicateurs Phares** (les deux indicateurs principaux). Pour accéder directement à un tableau de bord, cliquez sur son nom dans la rangée de boutons en haut du panneau.
 
 	!!! note
-		Les métriques d'indicateurs principaux et la métrique Aires Protégées ne sont disponibles que pour les lieux de type *Pays* avec un code de pays ISO3/M49 spécifié. Les lieux qui ne sont pas de type *Pays* n'auront donc pas la possibilité de choisir les indicateurs principaux.
+		Les métriques d'indicateurs principaux et la métrique Aires Protégées ne sont disponibles que pour les lieux de type *Pays* avec un code de pays ISO3/M49 spécifié. Les lieux qui ne sont pas de type *Pays* n'afficheront donc pas le tableau de bord **Indicateurs Phares**.
 
-	![Panneau du lieu Albanie avec le menu « Tableau de bord » ouvert : « Métriques », « Indicateurs Phares » ou « Métriques marines »](images/add-places-09.png)
+	![Panneau du lieu Albanie avec la rangée de boutons des tableaux de bord : « Métriques », « Indicateurs Phares » et « Métriques marines »](images/add-places-09.png)
 
-3.	Activez le bouton bascule ![Interrupteur activé](images/icons/toggle-on.png){.inline-icon} à côté de n'importe quelle métrique spécifique si vous souhaitez visualiser ce jeu de données sur la carte. Cliquez à nouveau sur le bouton bascule ou sur l'icône ![Fermer](images/icons/cross.png){.inline-icon} dans la légende de la couche pour supprimer ce jeu de données de la vue cartographique. Vous pouvez également cliquer sur l'icône de flèche vers le haut pour masquer la métrique de la vue dans l'onglet des métriques disponibles, et vice versa.
+3.	Activez le bouton bascule ![Interrupteur activé](images/icons/toggle-on.png){.inline-icon} à côté de n'importe quelle métrique spécifique si vous souhaitez visualiser ce jeu de données sur la carte. Cliquez à nouveau sur le bouton bascule ou sur l'icône ![Fermer](images/icons/cross.png){.inline-icon} dans la légende de la couche pour supprimer ce jeu de données de la vue cartographique. Vous pouvez également cliquer sur le titre d'un tableau de bord pour masquer ses métriques, puis cliquer à nouveau pour les afficher.
 
-	![Bouton bascule et flèche de repli de la métrique Global Land Cover et icône de fermeture de la légende en surbrillance, couche affichée sur la carte](images/add-places-10.png)
+	![Bouton bascule de la métrique Global Land Cover et icône de fermeture de la légende en surbrillance, couche affichée sur la carte](images/add-places-10.png)
 
 4.	Cliquez sur l'icône ![Informations](images/icons/info.png){.inline-icon} dans le widget de métrique ou dans la légende de la couche (si vous avez un jeu de données activé) pour visualiser les informations de la couche. Les pages d'information fournissent une brève description des données, les articles scientifiques connexes à lire, les données brutes à télécharger (si disponibles gratuitement) et les spécifications de licence.
 

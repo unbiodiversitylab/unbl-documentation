@@ -1,5 +1,5 @@
 ---
-source_rev: 389ad85af90df00309fb536591de90aeca3baea0
+source_rev: 0d1f5fa1807a466dcaee154162525989367ce275
 translation_status: machine
 ---
 # Que métricas dinâmicas estão disponíveis para o meu país/área de interesse?
@@ -61,11 +61,11 @@ Para visualizar estas métricas no UN Biodiversity Lab:
 
 1.	Selecione um país específico ou área de interesse no separador **LOCAIS**.
 
-2.	Reveja as métricas no painel esquerdo. Escolha entre uma lista das dez métricas dinâmicas terrestres, dos dois indicadores principais ou das métricas marinhas, selecionando **Métricas**, **Indicadores de Referência** ou **Métricas marinhas** no menu **Painel**.
+2.	Reveja as métricas no painel esquerdo. Estão agrupadas em painéis, apresentados uns a seguir aos outros: **Métricas** (as dez métricas dinâmicas terrestres), **Indicadores de Referência** (os dois indicadores principais) e **Métricas marinhas**. Para ir diretamente para um painel, clique no respetivo nome na fila de botões no topo do painel esquerdo. Para fechar um painel ou voltar a abri-lo, clique no respetivo título.
 
 3.	Ative o botão de alternância ![Interruptor ligado](images/icons/toggle-on-icon.png){.inline-icon} ao lado de qualquer métrica específica se quiser visualizar este conjunto de dados no mapa. Clique no botão de alternância novamente ou no ícone de remover conjunto de dados na legenda para limpar o ecrã.
 
-	![Métricas da Colômbia com o menu 'Painel' aberto ('Métricas', 'Indicadores de Referência', 'Métricas marinhas'), o botão de alternância de 'Mudança na cobertura terrestre' e o ícone de remover da legenda destacados](images/dynamic-metrics1-01.png)
+	![Métricas da Colômbia com a fila de botões dos painéis ('Métricas', 'Indicadores de Referência', 'Métricas marinhas'), o botão de alternância de 'Mudança na cobertura terrestre' e o ícone de remover da legenda destacados](images/dynamic-metrics1-01.png)
 
 4.  Clique no ícone ![Informações](images/icons/info-icon.png){.inline-icon} para visualizar informações do conjunto de dados. As páginas de informações fornecem uma breve descrição dos dados, artigo relacionado para leitura, dados brutos para descarregar (se disponíveis gratuitamente) e especificações de licença.
 
