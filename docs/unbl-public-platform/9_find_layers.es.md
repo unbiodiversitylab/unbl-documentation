@@ -7,6 +7,8 @@ translation_status: machine
 
 Los datos del UN Biodiversity Lab incluyen los mejores conjuntos de datos globales disponibles relacionados con la naturaleza y el bienestar humano, que abarcan desde la biodiversidad hasta los servicios ecosistémicos, pasando por datos socioeconómicos. También incluimos conjuntos de datos regionales cuando así lo recomiendan los usuarios del UN Biodiversity Lab. Puede ver los conjuntos de datos del UN Biodiversity Lab a nivel mundial o dentro de un área de interés.
 
+Si no está seguro de qué conjunto de datos necesita, también puede describirlo con sus propias palabras al asistente UNBL. Consulte [Buscar conjuntos de datos con el asistente UNBL](#find-datasets-with-the-unbl-assistant).
+
 !!! note
 	En esta guía y en el UNBL nos referimos tanto a conjuntos de datos como a capas de datos. Cada conjunto de datos puede tener una o varias capas de datos en su interior.
 	
@@ -73,3 +75,43 @@ Agrupar por categoría resulta útil cuando no conoce el nombre del conjunto de 
 
 !!! note
     Un conjunto de datos puede pertenecer a más de una categoría, por lo que puede aparecer bajo varios encabezados. Por eso, la suma de los números junto a los encabezados puede ser mayor que el número total de conjuntos de datos.
+
+## Buscar conjuntos de datos con el asistente UNBL {#find-datasets-with-the-unbl-assistant}
+
+El asistente UNBL es un chat basado en IA que recomienda conjuntos de datos del catálogo del UN Biodiversity Lab. Describa con sus propias palabras los datos que necesita: el asistente le sugerirá los conjuntos de datos adecuados y le explicará cómo usarlos. Resulta útil cuando no sabe cómo se llama un conjunto de datos ni a qué categoría pertenece. También puede preguntarle cómo usar el UN Biodiversity Lab.
+
+1.	Abra el asistente de una de estas dos formas:
+
+    - En la pestaña **DATOS**, haga clic en ![Asistente](images/icons/assistant-icon.png){.inline-icon} a la derecha del cuadro de búsqueda.
+    - Haga clic en el botón de chat ![Chat](images/icons/chat-icon.png){.inline-icon} en la esquina inferior derecha del mapa, junto a los botones de zoom.
+
+	La ventana **Asistente UNBL** se abre a la derecha del mapa, con algunas preguntas de ejemplo.
+
+	![Pestaña DATOS y ventana Asistente UNBL abierta con preguntas de ejemplo; resaltados el botón del asistente en el cuadro de búsqueda y el botón de chat del mapa](images/find-layers-06.png){ style="width:80%" }
+
+2.	Escriba su pregunta en el cuadro de la parte superior de la ventana, por ejemplo «¿Qué conjuntos de datos muestran la deforestación en áreas protegidas?». Presione Enter o haga clic en la flecha a la derecha del cuadro. El asistente responde en el idioma en que esté escrita su pregunta.
+
+3.	La respuesta aparece al cabo de unos segundos. Si su pregunta es muy amplia, el asistente puede hacerle primero una o dos preguntas breves para acotarla. Escriba su respuesta en el mismo cuadro.
+
+4.	La respuesta empieza con un breve resumen y luego enumera los conjuntos de datos recomendados. Para cada conjunto de datos, indica:
+
+    - en qué medida responde a su pregunta: **Coincidencia exacta**, **Coincidencia parcial** o **Relacionado**
+    - qué muestra el conjunto de datos y cómo puede usarlo para su pregunta
+    - las limitaciones que debe tener en cuenta, en texto gris
+
+	Al final, el asistente puede sugerir otros conjuntos de datos que abordan su pregunta desde otro ángulo.
+
+	![Respuesta del Asistente UNBL a una pregunta sobre la deforestación en áreas protegidas: Cambio Forestal Global y Pérdida de cobertura arbórea, ambos marcados como Coincidencia exacta, cada uno con un icono de información y un botón de activación](images/find-layers-07.png){ width="300" }
+
+5.	Haga clic en el botón de activación ![Interruptor desactivado](images/icons/toggle-off-icon.png){.inline-icon} junto al nombre de un conjunto de datos para cargarlo en el mapa, o haga clic en ![Información](images/icons/info-icon.png){.inline-icon} para consultar primero más información sobre el conjunto de datos.
+
+6.	Para acotar o ampliar los resultados, haga una pregunta de seguimiento en el mismo chat: el asistente tiene en cuenta sus preguntas anteriores. Para preguntar sobre otro tema, haga clic en el botón **Nuevo chat** en la parte superior de la ventana.
+
+!!! note
+    El asistente UNBL aún está en versión **BETA**. Sus respuestas las genera la IA y pueden contener imprecisiones, por lo que debe comprobar la información de cada conjunto de datos recomendado antes de usarlo. El asistente solo recomienda conjuntos de datos del catálogo público del UN Biodiversity Lab, no datos de los espacios de trabajo seguros.
+
+!!! important
+    Antes de usar el asistente, lea las **Condiciones de uso, Política de privacidad y Aviso legal** enlazadas debajo del cuadro de preguntas. No incluya en sus preguntas información personal sobre usted ni sobre otras personas.
+
+!!! tip
+    Puede usar el asistente sin iniciar sesión, con un número limitado de preguntas al día. [Inicie sesión](1_register.md) para hacer más preguntas y para volver a abrir sus conversaciones anteriores con el botón **Historial de chats** en la parte superior de la ventana.

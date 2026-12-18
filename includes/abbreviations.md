@@ -1,3 +1,4 @@
+*[AI]: Artificial intelligence
 *[API]: Application Programming Interface
 *[BBOX]: Bounding box: the rectangle enclosing an area, given as min/max longitude and latitude
 *[BPF]: Boundary Penalty Factor
