@@ -64,8 +64,6 @@ Pour découper un jeu de données selon votre zone d'intérêt et le télécharg
 
 	c.	*Note* : en cas de téléchargement de GeoTIFFs, ce sont des données brutes qui n'incluront pas les informations de style.
 
-	![Formulaire de découpage et d'export avec le sélecteur de couche, l'option PNG ou GeoTIFF et « TELECHARGER » en surbrillance](images/viewing-04.png)
-
 5.	Les données GeoTIFF téléchargées peuvent être ouvertes dans n'importe quel logiciel SIG pour une analyse plus approfondie.
 
 ## Comment visualiser les jeux de données dans mon espace de travail ?

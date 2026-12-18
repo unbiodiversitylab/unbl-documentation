@@ -84,7 +84,7 @@ As métricas dinâmicas padrão do UNBL tornam-se automaticamente disponíveis p
 	!!! note
 		Os lugares são filtrados por tipo *Country* por defeito ao abrir a vista do mapa UNBL. Se o seu lugar for de uma categoria diferente, como Protected Area ou Cross-Boundary Area e não tipo *Country*, então precisa de clicar no botão **CLEAR** para limpar todos os filtros, ou expandir o menu suspenso **FILTERS** e desmarcar a caixa de país e selecionar o seu filtro de interesse para encontrar o seu lugar.
 
-2.	Ao selecionar um lugar, as métricas dinâmicas serão automaticamente exibidas no painel esquerdo. Estão agrupadas em painéis, apresentados uns a seguir aos outros: **Métricas** (as dez métricas dinâmicas padrão), **Métricas marinhas** e **Indicadores de Referência** (os dois indicadores principais). Para ir diretamente para um painel, clique no respetivo nome na fila de botões no topo do painel esquerdo.
+2.	Ao selecionar um lugar, as métricas dinâmicas serão automaticamente exibidas no painel esquerdo. Estão agrupadas em painéis, apresentados uns a seguir aos outros: **Métricas** (as dez métricas dinâmicas padrão), **Indicadores de Referência** (os dois indicadores principais) e **Métricas marinhas**. Para ir diretamente para um painel, clique no respetivo nome na fila de botões no topo do painel esquerdo.
 
 	!!! note
 		As métricas de indicadores principais e a métrica Protected Area apenas estão disponíveis para lugares de tipo *Country* com um código de país ISO3/M49 especificado. Os lugares que não sejam do tipo *Country* não apresentarão, portanto, o painel **Indicadores de Referência**.
@@ -101,4 +101,4 @@ As métricas dinâmicas padrão do UNBL tornam-se automaticamente disponíveis p
 
 5.	Para descarregar dados de resumo para a métrica em formato .csv, .tsv ou .json, clique no ícone ![Descarregar](images/icons/download.png){.inline-icon}. Pode então escolher se descarrega dados de resumo para o seu diretório local em formato de valores separados por vírgulas, valores separados por tabulações ou formato .json. Também pode descarregar os dados de links de fonte nas páginas de informação da camada.
 
-	![Ícone para descarregar os dados de uma métrica destacado, com um menu que oferece CSV, TSV e JSON](images/add-places-12.png)
+	![Ícone para descarregar os dados de uma métrica destacado, com um menu que oferece CSV, TSV e JSON](images/add-places-12.png){style="width:400px !important" }

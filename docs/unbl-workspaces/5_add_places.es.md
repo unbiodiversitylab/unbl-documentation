@@ -83,7 +83,7 @@ Las métricas dinámicas estándar de UNBL se vuelven automáticamente disponibl
 	!!! note
 		Los lugares se filtran por tipo *País* por defecto al abrir la vista del mapa UNBL. Si su lugar es de una categoría diferente, como Área Protegida o Área Transfronteriza y no de tipo *País*, entonces necesita hacer clic en el botón **BORRAR** para quitar todos los filtros, o expandir el menú desplegable **FILTROS** y desmarcar la casilla de país y seleccionar su filtro de interés para encontrar su lugar.
 
-2.	Al seleccionar un lugar, las métricas dinámicas se mostrarán automáticamente en el panel izquierdo. Están agrupadas en tableros, que se muestran uno tras otro: **Métricas** (las diez métricas dinámicas estándar), **Métricas marinas** e **Indicadores de Cabecera** (los dos indicadores principales). Para ir directamente a un tablero, haga clic en su nombre en la fila de botones de la parte superior del panel.
+2.	Al seleccionar un lugar, las métricas dinámicas se mostrarán automáticamente en el panel izquierdo. Están agrupadas en tableros, que se muestran uno tras otro: **Métricas** (las diez métricas dinámicas estándar), **Indicadores de Cabecera** (los dos indicadores principales) y **Métricas marinas**. Para ir directamente a un tablero, haga clic en su nombre en la fila de botones de la parte superior del panel.
 
 	!!! note
 		Las métricas de indicadores principales y la métrica de Protected Area solo están disponibles para lugares de tipo *País* con un código de país ISO3/M49 especificado. Por lo tanto, los lugares que no son de tipo *País* no mostrarán el tablero **Indicadores de Cabecera**.
@@ -100,4 +100,4 @@ Las métricas dinámicas estándar de UNBL se vuelven automáticamente disponibl
 
 5.	Para descargar datos de resumen para la métrica en formato .csv, .tsv o .json, haga clic en el icono ![Descargar](images/icons/download.png){.inline-icon}. Luego puede elegir si descargar datos de resumen a su directorio local en formato de valores separados por comas, valores separados por tabulaciones o formato .json. También puede descargar los datos desde enlaces de fuente en las páginas de información de la capa.
 
-	![Icono de descarga de una métrica resaltado, con un menú que ofrece CSV, TSV y JSON](images/add-places-12.png)
+	![Icono de descarga de una métrica resaltado, con un menú que ofrece CSV, TSV y JSON](images/add-places-12.png){style="width:400px !important" }

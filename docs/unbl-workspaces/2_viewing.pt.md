@@ -64,8 +64,6 @@ Para recortar um conjunto de dados para a sua área de interesse e descarregar:
 
 	c.	*Nota*: no caso de descarregar GeoTIFFs, estes são dados brutos e não incluirão informação de estilo.
 
-	![Formulário de recorte e exportação com o seletor de camada, a opção PNG ou GeoTIFF e 'DOWNLOAD' destacados](images/viewing-04.png)
-
 5.	Os dados GeoTIFF descarregados podem ser abertos em qualquer software SIG para análise adicional.
 
 ## Como visualizo conjuntos de dados no meu espaço de trabalho?
