@@ -1,5 +1,5 @@
 ---
-source_rev: afe71b16cc08cf9bd20faa131d14e6f94d31dfdc
+source_rev: 1e4f4c2fe9ae794c085c1ca8af1163701217e0f2
 translation_status: machine
 ---
 # Agregar lugares a su espacio de trabajo y visualizar métricas dinámicas
