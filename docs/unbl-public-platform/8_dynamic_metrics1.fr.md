@@ -62,7 +62,7 @@ Pour consulter ces indicateurs sur le UN Biodiversity Lab :
 
 1. Sélectionnez un pays ou une zone d'intérêt spécifique dans l'onglet **LIEUX**.
 
-2. Consultez les indicateurs dans le panneau de gauche. Ils sont regroupés en tableaux de bord, affichés les uns après les autres : **Métriques** (les dix métriques dynamiques terrestres), **Indicateurs Phares** (les deux indicateurs principaux) et **Métriques marines**. Pour accéder directement à un tableau de bord, cliquez sur son nom dans la rangée de boutons en haut du panneau. Pour fermer un tableau de bord ou le rouvrir, cliquez sur son titre.
+2. Consultez les indicateurs dans le panneau de gauche. Ils sont regroupés en tableaux de bord, affichés les uns après les autres : **Métriques** (les métriques dynamiques terrestres), **Indicateurs Phares** (les deux indicateurs principaux) et **Métriques marines**. Pour accéder directement à un tableau de bord, cliquez sur son nom dans la rangée de boutons en haut du panneau. Cette rangée n'apparaît que lorsqu'un lieu a plus d'un tableau de bord. Pour fermer un tableau de bord ou le rouvrir, cliquez sur son titre.
 
 3. Activez le bouton ![Interrupteur activé](images/icons/toggle-on-icon.png){.inline-icon} à côté d'une mesure spécifique si vous souhaitez afficher cet ensemble de données sur la carte. Cliquez à nouveau sur le bouton ou sur l'icône de suppression de l'ensemble de données dans la légende pour effacer l'écran.
 

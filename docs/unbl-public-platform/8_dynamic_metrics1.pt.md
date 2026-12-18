@@ -61,7 +61,7 @@ Para visualizar estas métricas no UN Biodiversity Lab:
 
 1.	Selecione um país específico ou área de interesse no separador **LOCAIS**.
 
-2.	Reveja as métricas no painel esquerdo. Estão agrupadas em painéis, apresentados uns a seguir aos outros: **Métricas** (as dez métricas dinâmicas terrestres), **Indicadores de Referência** (os dois indicadores principais) e **Métricas marinhas**. Para ir diretamente para um painel, clique no respetivo nome na fila de botões no topo do painel esquerdo. Para fechar um painel ou voltar a abri-lo, clique no respetivo título.
+2.	Reveja as métricas no painel esquerdo. Estão agrupadas em painéis, apresentados uns a seguir aos outros: **Métricas** (as métricas dinâmicas terrestres), **Indicadores de Referência** (os dois indicadores principais) e **Métricas marinhas**. Para ir diretamente para um painel, clique no respetivo nome na fila de botões no topo do painel esquerdo. A fila só aparece quando um local tem mais de um painel. Para fechar um painel ou voltar a abri-lo, clique no respetivo título.
 
 3.	Ative o botão de alternância ![Interruptor ligado](images/icons/toggle-on-icon.png){.inline-icon} ao lado de qualquer métrica específica se quiser visualizar este conjunto de dados no mapa. Clique no botão de alternância novamente ou no ícone de remover conjunto de dados na legenda para limpar o ecrã.
 

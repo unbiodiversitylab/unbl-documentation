@@ -57,7 +57,7 @@ To view these metrics on UN Biodiversity Lab:
 
 1.	Select a specific country or area of interest in the **PLACES** tab.
 
-2.	Review the metrics in the left panel. They are grouped into dashboards, shown one after another: **Metrics** (the ten terrestrial dynamic metrics), **Headline Indicators** (the two headline indicators) and **Marine metrics**. To go straight to a dashboard, click its name in the row of buttons at the top of the panel. To close a dashboard or open it again, click its title.
+2.	Review the metrics in the left panel. They are grouped into dashboards, shown one after another: **Metrics** (the terrestrial dynamic metrics), **Headline Indicators** (the two headline indicators) and **Marine metrics**. To go straight to a dashboard, click its name in the row of buttons at the top of the panel. The row only appears when a place has more than one dashboard. To close a dashboard or open it again, click its title.
 
 3.	Click the toggle button on ![Toggle on](images/icons/toggle-on-icon.png){.inline-icon} next to any specific metric if you want to view this dataset on the map. Click on the toggle button again or the remove dataset icon on the legend to clear the screen. 
 

@@ -79,7 +79,7 @@ UNBL's standard dynamic metrics become automatically available for your place as
 	!!! note
 		Places are filtered by *Country* type by default upon opening the UNBL map view.  If your place is of a different category, such as a Protected Area or Cross-Boundary Area and not *Country* type, then you need to click on the **CLEAR** button to clear all filters, or expand the **FILTERS** dropdown menu and uncheck the country box and select your filter of interest to find your place.
 
-2.	Upon selecting a place, dynamic metrics will automatically be displayed for it in the left panel. They are grouped into dashboards, shown one after another: **Metrics** (the ten standard dynamic metrics), **Headline Indicators** (the two headline indicators) and **Marine metrics**. To go straight to a dashboard, click its name in the row of buttons at the top of the panel.
+2.	Upon selecting a place, dynamic metrics will automatically be displayed for it in the left panel. They are grouped into dashboards, shown one after another: **Metrics** (the standard dynamic metrics), **Headline Indicators** (the two headline indicators) and **Marine metrics**. To go straight to a dashboard, click its name in the row of buttons at the top of the panel. The row only appears when a place has more than one dashboard.
 
 	!!! note
 		Headline indicator metrics and the Protected Area metric are only available for *Country* type places with a specified ISO3/M49 country code. Places that are not *Country* types will therefore not show the **Headline Indicators** dashboard. 

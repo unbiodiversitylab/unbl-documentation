@@ -84,7 +84,7 @@ As métricas dinâmicas padrão do UNBL tornam-se automaticamente disponíveis p
 	!!! note
 		Os lugares são filtrados por tipo *Country* por defeito ao abrir a vista do mapa UNBL. Se o seu lugar for de uma categoria diferente, como Protected Area ou Cross-Boundary Area e não tipo *Country*, então precisa de clicar no botão **CLEAR** para limpar todos os filtros, ou expandir o menu suspenso **FILTERS** e desmarcar a caixa de país e selecionar o seu filtro de interesse para encontrar o seu lugar.
 
-2.	Ao selecionar um lugar, as métricas dinâmicas serão automaticamente exibidas no painel esquerdo. Estão agrupadas em painéis, apresentados uns a seguir aos outros: **Métricas** (as dez métricas dinâmicas padrão), **Indicadores de Referência** (os dois indicadores principais) e **Métricas marinhas**. Para ir diretamente para um painel, clique no respetivo nome na fila de botões no topo do painel esquerdo.
+2.	Ao selecionar um lugar, as métricas dinâmicas serão automaticamente exibidas no painel esquerdo. Estão agrupadas em painéis, apresentados uns a seguir aos outros: **Métricas** (as métricas dinâmicas padrão), **Indicadores de Referência** (os dois indicadores principais) e **Métricas marinhas**. Para ir diretamente para um painel, clique no respetivo nome na fila de botões no topo do painel esquerdo. A fila só aparece quando um local tem mais de um painel.
 
 	!!! note
 		As métricas de indicadores principais e a métrica Protected Area apenas estão disponíveis para lugares de tipo *Country* com um código de país ISO3/M49 especificado. Os lugares que não sejam do tipo *Country* não apresentarão, portanto, o painel **Indicadores de Referência**.

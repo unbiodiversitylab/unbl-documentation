@@ -83,7 +83,7 @@ Las métricas dinámicas estándar de UNBL se vuelven automáticamente disponibl
 	!!! note
 		Los lugares se filtran por tipo *País* por defecto al abrir la vista del mapa UNBL. Si su lugar es de una categoría diferente, como Área Protegida o Área Transfronteriza y no de tipo *País*, entonces necesita hacer clic en el botón **BORRAR** para quitar todos los filtros, o expandir el menú desplegable **FILTROS** y desmarcar la casilla de país y seleccionar su filtro de interés para encontrar su lugar.
 
-2.	Al seleccionar un lugar, las métricas dinámicas se mostrarán automáticamente en el panel izquierdo. Están agrupadas en tableros, que se muestran uno tras otro: **Métricas** (las diez métricas dinámicas estándar), **Indicadores de Cabecera** (los dos indicadores principales) y **Métricas marinas**. Para ir directamente a un tablero, haga clic en su nombre en la fila de botones de la parte superior del panel.
+2.	Al seleccionar un lugar, las métricas dinámicas se mostrarán automáticamente en el panel izquierdo. Están agrupadas en tableros, que se muestran uno tras otro: **Métricas** (las métricas dinámicas estándar), **Indicadores de Cabecera** (los dos indicadores principales) y **Métricas marinas**. Para ir directamente a un tablero, haga clic en su nombre en la fila de botones de la parte superior del panel. La fila solo aparece cuando un lugar tiene más de un tablero.
 
 	!!! note
 		Las métricas de indicadores principales y la métrica de Protected Area solo están disponibles para lugares de tipo *País* con un código de país ISO3/M49 especificado. Por lo tanto, los lugares que no son de tipo *País* no mostrarán el tablero **Indicadores de Cabecera**.
