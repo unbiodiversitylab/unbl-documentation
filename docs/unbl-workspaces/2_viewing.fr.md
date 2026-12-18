@@ -1,5 +1,5 @@
 ---
-source_rev: 389ad85af90df00309fb536591de90aeca3baea0
+source_rev: 1e4f4c2fe9ae794c085c1ca8af1163701217e0f2
 translation_status: machine
 ---
 
@@ -52,7 +52,7 @@ Pour découper un jeu de données selon votre zone d'intérêt et le télécharg
 
 2.	Cliquez sur l'icône ![Plus d'options (trois points)](images/icons/ellipsis.png){.inline-icon} à droite du nom du lieu et cliquez sur **Découper et exporter des couches**.
 
-	![Panneau du lieu Colombie avec le menu des points de suspension ouvert et l'option « Couper et exporter les couches »](images/viewing-03.png)
+	![Panneau du lieu Colombie avec le menu des points de suspension ouvert et l'option « Découper et exporter des couches »](images/viewing-03.png)
 
 3.	Tapez le nom ou sélectionnez le jeu de données que vous souhaitez télécharger. Si les données contiennent des couches couvrant plusieurs années/catégories, sélectionnez l'année/catégorie que vous souhaitez télécharger. Vous avez la possibilité de télécharger des couches découpées au format raster GeoTIFF ou au format de fichier image PNG.
 
@@ -63,8 +63,6 @@ Pour découper un jeu de données selon votre zone d'intérêt et le télécharg
 	b.	Un petit tampon est ajouté à la boîte englobante, ce qui agrandira légèrement la zone du raster découpé. Cela permet de s'assurer que toute incohérence entre la limite de la zone d'intérêt utilisée dans UNBL et le fichier de limite officiel que vous souhaitez utiliser n'entraîne pas de perte de données. Cela suppose que les différences sont potentiellement faibles. Si ce n'est pas le cas, veuillez nous contacter à <support@unbiodiversitylab.org> pour obtenir de l'aide.
 
 	c.	*Note* : en cas de téléchargement de GeoTIFFs, ce sont des données brutes qui n'incluront pas les informations de style.
-
-	![Formulaire de découpage et d'export avec le sélecteur de couche, l'option PNG ou GeoTIFF et « TELECHARGER » en surbrillance](images/viewing-04.png)
 
 5.	Les données GeoTIFF téléchargées peuvent être ouvertes dans n'importe quel logiciel SIG pour une analyse plus approfondie.
 

@@ -19,6 +19,13 @@ Add an entry under **Unreleased** in the same PR as your change. Group entries a
   as a separate language (#43).
 
 ### Content
+- Place panel dashboards (#88): the custom metrics, dynamic metrics and add places pages
+  describe a place's dashboards listed one after another, with the row of dashboard
+  buttons in place of the Dashboard menu (all five languages). Their screenshots of the
+  place panel are retaken from the current map app, as are those of the clip and export
+  and workspace viewing pages: 13 screenshots, in all five languages except the custom
+  metrics page's English-only ones. The workspace viewing page's screenshot of the clip
+  and export form, which still showed the old place panel, is removed.
 - Custom metrics: clicking CALCULATE METRIC is now step 4 of Viewing dashboards and
   widgets, with a new screenshot of the button (figure 21); the two Bhutan widget
   screenshots and the final map view are retaken from the current map app, and the time

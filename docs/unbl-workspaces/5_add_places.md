@@ -79,16 +79,16 @@ UNBL's standard dynamic metrics become automatically available for your place as
 	!!! note
 		Places are filtered by *Country* type by default upon opening the UNBL map view.  If your place is of a different category, such as a Protected Area or Cross-Boundary Area and not *Country* type, then you need to click on the **CLEAR** button to clear all filters, or expand the **FILTERS** dropdown menu and uncheck the country box and select your filter of interest to find your place.
 
-2.	Upon selecting a place, dynamic metrics will automatically be displayed for it in the left panel. Choose between a list of the ten standard dynamic metrics, marine metric, or two headline indicators by selecting **Metrics**, **Marine metrics** or **Headline Indicators** from the **Dashboard** menu. 
+2.	Upon selecting a place, dynamic metrics will automatically be displayed for it in the left panel. They are grouped into dashboards, shown one after another: **Metrics** (the standard dynamic metrics), **Headline Indicators** (the two headline indicators) and **Marine metrics**. To go straight to a dashboard, click its name in the row of buttons at the top of the panel. The row only appears when a place has more than one dashboard.
 
 	!!! note
-		Headline indicator metrics and the Protected Area metric are only available for *Country* type places with a specified ISO3/M49 country code. Places that are not *Country* types will therefore not have an option to choose headline indicators. 
+		Headline indicator metrics and the Protected Area metric are only available for *Country* type places with a specified ISO3/M49 country code. Places that are not *Country* types will therefore not show the **Headline Indicators** dashboard. 
 		
-	![Place panel for Albania with the 'Dashboard' menu open: Metrics, Headline Indicators or Marine metrics](images/add-places-09.png)
+	![Place panel for Albania with the row of dashboard buttons: Metrics, Headline Indicators and Marine metrics](images/add-places-09.png)
 	
-3.	Click the toggle button on ![Toggle on](images/icons/toggle-on.png){.inline-icon} next to any specific metric if you want to view this dataset on the map. Click on the toggle button again or the ![Close](images/icons/cross.png){.inline-icon} icon in the layer legend to remove this dataset from the map view. You can also click on the upwards arrow icon to hide the metric from view in the available metrics tab, and vice versa.
+3.	Click the toggle button on ![Toggle on](images/icons/toggle-on.png){.inline-icon} next to any specific metric if you want to view this dataset on the map. Click on the toggle button again or the ![Close](images/icons/cross.png){.inline-icon} icon in the layer legend to remove this dataset from the map view. You can also click a dashboard's title to hide its metrics, and click it again to show them.
 
-	![Global Land Cover toggle, collapse arrow and legend close icon highlighted, layer on map](images/add-places-10.png)
+	![Global Land Cover toggle, Metrics dashboard title and legend close icon highlighted, layer on map](images/add-places-10.png)
 	
 4.	Click on the ![Information](images/icons/info.png){.inline-icon} icon in the metric widget or in the layer legend (if you have a dataset toggled on) to view layer info. The info pages provide a brief description of the data, related paper(s) to read, raw data to download (if freely available) and licence specifications.
 
@@ -96,7 +96,7 @@ UNBL's standard dynamic metrics become automatically available for your place as
 	
 5.	To download summary data for the metric in .csv, .tsv, or .json format, click on the ![Download](images/icons/download.png){.inline-icon} icon. You can then choose whether to download summary data to your local directory in comma-separated value, tab-separated value, or .json format. You can also download the data from source links in the layer info pages.  
 
-	![Download icon of a metric highlighted, with a menu offering CSV, TSV and JSON](images/add-places-12.png)
+	![Download icon of a metric highlighted, with a menu offering CSV, TSV and JSON](images/add-places-12.png){style="width:400px !important" }
 	
 
 

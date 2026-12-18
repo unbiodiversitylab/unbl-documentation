@@ -1,5 +1,5 @@
 ---
-source_rev: 389ad85af90df00309fb536591de90aeca3baea0
+source_rev: f82db295c1b5a17087aebff964af35df218cbf65
 translation_status: machine
 ---
 # ¿Qué métricas dinámicas hay disponibles para mi país/área de interés?
@@ -61,11 +61,11 @@ Para ver estas métricas en el UN Biodiversity Lab:
 
 1. Seleccione un país o área de interés específicos en la pestaña **LUGARES**.
 
-2. Revise las métricas en el panel izquierdo. Elija entre la lista de las diez métricas dinámicas terrestres, los dos indicadores principales o las métricas marinas seleccionando **Métricas**, **Indicadores de Cabecera** o **Métricas marinas** en el menú **Tablero**.
+2. Revise las métricas en el panel izquierdo. Están agrupadas en tableros, que se muestran uno tras otro: **Métricas** (las métricas dinámicas terrestres), **Indicadores de Cabecera** (los dos indicadores principales) y **Métricas marinas**. Para ir directamente a un tablero, haga clic en su nombre en la fila de botones de la parte superior del panel. La fila solo aparece cuando un lugar tiene más de un tablero. Para cerrar un tablero o volver a abrirlo, haga clic en su título.
 
 3. Active el botón ![Interruptor activado](images/icons/toggle-on-icon.png){.inline-icon} junto a cualquier métrica específica si desea ver este conjunto de datos en el mapa. Haga clic de nuevo en el botón de activación o en el icono de eliminar conjunto de datos de la leyenda para borrar la pantalla.
 
-	![Métricas de Colombia con el menú «Tablero» abierto («Métricas», «Indicadores de Cabecera», «Métricas marinas»), el botón de activación de «Cambio en la Cobertura del Suelo Global» y el icono de eliminar de la leyenda resaltados](images/dynamic-metrics1-01.png)
+	![Métricas de Colombia con la fila de botones de tableros («Métricas», «Indicadores de Cabecera», «Métricas marinas»), el botón de activación de «Cobertura del Suelo Global» y el icono de eliminar de la leyenda resaltados](images/dynamic-metrics1-01.png)
 	
 4. Haga clic en el ![Información](images/icons/info-icon.png){.inline-icon} icono para ver la información del conjunto de datos. Las páginas de información proporcionan una breve descripción de los datos, documentos relacionados para leer, datos sin procesar para descargar (si están disponibles gratuitamente) y especificaciones de la licencia.
 

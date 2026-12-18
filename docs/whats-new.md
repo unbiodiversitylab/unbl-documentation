@@ -4,6 +4,7 @@ Recent changes to this user guide. For questions, contact <support@unbiodiversit
 
 ## December 2026
 
+- **Dashboards** for a place are now shown one after another in the left panel, instead of in a **Dashboard** menu, and a row of buttons at the top takes you straight to each one. Metrics no longer close one by one: click a dashboard's title to close or open it. See [What dynamic metrics are available for my country/area of interest?](unbl-public-platform/8_dynamic_metrics1.md) and [Viewing dashboards and widgets](unbl-workspaces/7_custom_metrics.md#viewing-dashboards-and-widgets).
 - **ArcGIS Pro access** (workspaces): workspace members can now connect ArcGIS Pro to the UNBL STAC catalogue and add UNBL rasters to their maps. See [Accessing UNBL Data in ArcGIS Pro (STAC)](unbl-workspaces/10_stac_arcgis_pro.md).
 - **Custom metrics** (workspaces): clicking **CALCULATE METRIC** is now a step of its own, with a screenshot of the button, and the widget screenshots show the current map view. See [Viewing dashboards and widgets](unbl-workspaces/7_custom_metrics.md#viewing-dashboards-and-widgets).
 - **Try It First**: a new [hands-on planning exercise](elsa/planning_exercise.md) in the ELSA guide lets you set targets, weights and a boundary penalty factor yourself on a small grid, before you use the ELSA tool.

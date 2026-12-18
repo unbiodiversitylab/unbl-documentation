@@ -1,5 +1,5 @@
 ---
-source_rev: ceb86007fb719d66a618e5100a31b5903c97bb94
+source_rev: 0d1f5fa1807a466dcaee154162525989367ce275
 translation_status: machine
 ---
 
@@ -208,12 +208,12 @@ Para visualizar as suas métricas personalizadas:
 
 	![Pesquisa do Butão no separador PLACES filtrada pelo tipo de lugar Country](images/custom-metrics-18.png){style="width:400px !important" }
 
-3. Se tiver a plataforma pública do UNBL e/ou outros espaços de trabalho ativos juntamente com o seu próprio espaço de trabalho, poderá ter de selecionar o painel que contém as suas métricas personalizadas para as visualizar. Nesse caso, aparecerá um menu suspenso com uma lista de painéis e os espaços de trabalho associados a cada um. Selecione o seu painel no menu suspenso.
+3. Encontre o seu painel no painel esquerdo. Se tiver a plataforma pública do UNBL ou outros espaços de trabalho ativos juntamente com o seu, os painéis do lugar são apresentados uns a seguir aos outros e uma fila de botões no topo do painel esquerdo mostra os respetivos nomes. Clique no nome do seu painel nessa fila para ir diretamente para ele. Um painel de um espaço de trabalho que não seja a plataforma pública do UNBL mostra o nome do espaço de trabalho a seguir ao seu próprio nome, por exemplo **Bhutan custom metrics • undp**.
 
 	!!! note
-		Se as métricas personalizadas do seu painel não se sobrepuserem ao lugar ativado, o seu painel não aparecerá no menu suspenso.
+		Se as métricas personalizadas do seu painel não se sobrepuserem ao lugar ativado, o seu painel não será apresentado para esse lugar.
 
-	![Menu suspenso Dashboard do Butão com os painéis disponíveis e os respetivos espaços de trabalho](images/custom-metrics-19.png){style="width:400px !important" }
+	![Painel do lugar Butão com a fila de botões dos painéis destacada, incluindo Bhutan custom metrics • undp](images/custom-metrics-19.png){style="width:400px !important" }
 
 4. As métricas personalizadas só são calculadas quando as solicita. Da primeira vez que uma métrica personalizada é mostrada para um lugar, o respetivo widget indica *Esta métrica ainda não foi calculada para este local.* (This metric has not been calculated for this place yet). Clique no botão **CALCULAR MÉTRICA** (CALCULATE METRIC) em cada widget que pretende visualizar.
 

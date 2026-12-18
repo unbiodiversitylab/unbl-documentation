@@ -1,5 +1,5 @@
 ---
-source_rev: 2b08d6d588c4fd072f20fae8c4ab7654ddb3721b
+source_rev: f82db295c1b5a17087aebff964af35df218cbf65
 translation_status: machine
 ---
 
@@ -84,21 +84,21 @@ As métricas dinâmicas padrão do UNBL tornam-se automaticamente disponíveis p
 	!!! note
 		Os lugares são filtrados por tipo *Country* por defeito ao abrir a vista do mapa UNBL. Se o seu lugar for de uma categoria diferente, como Protected Area ou Cross-Boundary Area e não tipo *Country*, então precisa de clicar no botão **CLEAR** para limpar todos os filtros, ou expandir o menu suspenso **FILTERS** e desmarcar a caixa de país e selecionar o seu filtro de interesse para encontrar o seu lugar.
 
-2.	Ao selecionar um lugar, as métricas dinâmicas serão automaticamente exibidas no painel esquerdo. Escolha entre uma lista das dez métricas dinâmicas padrão, a métrica marinha ou dois indicadores principais selecionando **Métricas**, **Métricas marinhas** ou **Indicadores de Referência** no menu **Painel**.
+2.	Ao selecionar um lugar, as métricas dinâmicas serão automaticamente exibidas no painel esquerdo. Estão agrupadas em painéis, apresentados uns a seguir aos outros: **Métricas** (as métricas dinâmicas padrão), **Indicadores de Referência** (os dois indicadores principais) e **Métricas marinhas**. Para ir diretamente para um painel, clique no respetivo nome na fila de botões no topo do painel esquerdo. A fila só aparece quando um local tem mais de um painel.
 
 	!!! note
-		As métricas de indicadores principais e a métrica Protected Area apenas estão disponíveis para lugares de tipo *Country* com um código de país ISO3/M49 especificado. Os lugares que não sejam do tipo *Country* não terão, portanto, a opção de escolher indicadores principais.
+		As métricas de indicadores principais e a métrica Protected Area apenas estão disponíveis para lugares de tipo *Country* com um código de país ISO3/M49 especificado. Os lugares que não sejam do tipo *Country* não apresentarão, portanto, o painel **Indicadores de Referência**.
 
-	![Painel do lugar Albânia com o menu 'Painel' aberto: 'Métricas', 'Indicadores de Referência' ou 'Métricas marinhas'](images/add-places-09.png)
+	![Painel do lugar Albânia com a fila de botões dos painéis: 'Métricas', 'Indicadores de Referência' e 'Métricas marinhas'](images/add-places-09.png)
 
-3.	Ative o botão de alternância ![Interruptor ligado](images/icons/toggle-on.png){.inline-icon} ao lado de qualquer métrica específica se quiser ver este conjunto de dados no mapa. Clique no botão de alternância novamente ou no ícone ![Fechar](images/icons/cross.png){.inline-icon} na legenda da camada para remover este conjunto de dados da vista do mapa. Também pode clicar no ícone de seta para cima para ocultar a métrica da vista no separador de métricas disponíveis, e vice-versa.
+3.	Ative o botão de alternância ![Interruptor ligado](images/icons/toggle-on.png){.inline-icon} ao lado de qualquer métrica específica se quiser ver este conjunto de dados no mapa. Clique no botão de alternância novamente ou no ícone ![Fechar](images/icons/cross.png){.inline-icon} na legenda da camada para remover este conjunto de dados da vista do mapa. Também pode clicar no título de um painel para ocultar as respetivas métricas e voltar a clicar para as mostrar.
 
-	![Botão de alternância e seta de recolher da métrica Global Land Cover e ícone de fechar da legenda destacados, com a camada no mapa](images/add-places-10.png)
+	![Botão de alternância da métrica Cobertura terrestre global, título do painel Métricas e ícone de fechar da legenda destacados, com a camada no mapa](images/add-places-10.png)
 
 4.	Clique no ícone ![Informações](images/icons/info.png){.inline-icon} no widget de métricas ou na legenda da camada (se tiver um conjunto de dados alternado) para ver a informação da camada. As páginas de informação fornecem uma breve descrição dos dados, artigos relacionados para ler, dados brutos para descarregar (se disponíveis gratuitamente) e especificações de licença.
 
-	![Ícone de informação da métrica Global Land Cover destacado, abrindo a janela de informação da camada](images/add-places-11.png)
+	![Ícone de informação da métrica Cobertura terrestre global destacado, abrindo a janela de informação da camada](images/add-places-11.png)
 
 5.	Para descarregar dados de resumo para a métrica em formato .csv, .tsv ou .json, clique no ícone ![Descarregar](images/icons/download.png){.inline-icon}. Pode então escolher se descarrega dados de resumo para o seu diretório local em formato de valores separados por vírgulas, valores separados por tabulações ou formato .json. Também pode descarregar os dados de links de fonte nas páginas de informação da camada.
 
-	![Ícone para descarregar os dados de uma métrica destacado, com um menu que oferece CSV, TSV e JSON](images/add-places-12.png)
+	![Ícone para descarregar os dados de uma métrica destacado, com um menu que oferece CSV, TSV e JSON](images/add-places-12.png){style="width:400px !important" }

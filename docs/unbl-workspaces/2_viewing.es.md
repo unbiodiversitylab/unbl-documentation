@@ -1,5 +1,5 @@
 ---
-source_rev: 389ad85af90df00309fb536591de90aeca3baea0
+source_rev: 1e4f4c2fe9ae794c085c1ca8af1163701217e0f2
 translation_status: machine
 ---
 # Visualizar su espacio de trabajo UNBL
@@ -51,7 +51,7 @@ Para recortar un conjunto de datos a su área de interés y descargar:
 
 2.	Haga clic en el icono ![Más opciones (tres puntos)](images/icons/ellipsis.png){.inline-icon} a la derecha del nombre del lugar y haga clic en **Recortar y exportar capas**.
 
-	![Panel del lugar Colombia con el menú de puntos suspensivos abierto y la opción 'Clip and Export Layers'](images/viewing-03.png)
+	![Panel del lugar Colombia con el menú de puntos suspensivos abierto y la opción 'Recortar y exportar capas'](images/viewing-03.png)
 
 3.	Escriba el nombre o seleccione el conjunto de datos que desea descargar. Si los datos contienen capas que cubren múltiples años/categorías, seleccione el año/categoría que desea descargar. Tiene la opción de descargar capas recortadas en formato ráster GeoTIFF o formato de archivo de imagen PNG.
 
@@ -62,8 +62,6 @@ Para recortar un conjunto de datos a su área de interés y descargar:
 	b.	Se agrega un pequeño búfer al cuadro delimitador, lo que agrandará ligeramente el área del ráster recortado. Esto ayuda a asegurar que cualquier incongruencia entre el límite del área de interés utilizado en UNBL y el archivo de límite oficial que desee usar no resulte en pérdida de datos. Esto asume que las diferencias son potencialmente pequeñas. Si este no es el caso, por favor contáctenos en <support@unbiodiversitylab.org> para asistencia.
 
 	c.	*Nota*: en caso de descargar GeoTIFFs, estos son datos sin procesar y no incluirán información de estilo.
-
-	![Formulario de recorte y exportación con el selector de capa, la opción PNG o GeoTIFF y 'DESCARGA' resaltados](images/viewing-04.png)
 
 5.	Los datos GeoTIFF descargados pueden abrirse en cualquier software SIG para análisis adicional.
 

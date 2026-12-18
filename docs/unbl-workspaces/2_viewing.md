@@ -59,8 +59,6 @@ To clip a dataset to your area of interest and download:
 	
 	c.	*Note*: in case of downloading GeoTIFFs, this is raw data and will not include styling information. 
 	
-	![Clip and export form with layer selector, PNG or GeoTIFF option and 'DOWNLOAD' highlighted](images/viewing-04.png)
-	
 5.	The downloaded GeoTIFF data can be opened in any GIS software for further analysis.
 
 ## How do I view datasets within my workspace?

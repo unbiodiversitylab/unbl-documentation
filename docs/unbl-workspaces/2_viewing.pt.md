@@ -1,5 +1,5 @@
 ---
-source_rev: 389ad85af90df00309fb536591de90aeca3baea0
+source_rev: 1e4f4c2fe9ae794c085c1ca8af1163701217e0f2
 translation_status: machine
 ---
 
@@ -50,9 +50,9 @@ Para recortar um conjunto de dados para a sua área de interesse e descarregar:
 
 1.	Clique no separador **PLACES** e selecione o seu lugar de interesse.
 
-2.	Clique no ícone ![Mais opções (três pontos)](images/icons/ellipsis.png){.inline-icon} à direita do nome do lugar e clique em **Clip and Export Layers**.
+2.	Clique no ícone ![Mais opções (três pontos)](images/icons/ellipsis.png){.inline-icon} à direita do nome do lugar e clique em **Recortar e Exportar Camadas**.
 
-	![Painel do lugar Colômbia com o menu de reticências aberto e a opção 'Clip and Export Layers'](images/viewing-03.png)
+	![Painel do lugar Colômbia com o menu de reticências aberto e a opção 'Recortar e Exportar Camadas'](images/viewing-03.png)
 
 3.	Escreva o nome ou selecione o conjunto de dados que deseja descarregar. Se os dados contêm camadas cobrindo múltiplos anos/categorias, selecione o ano/categoria que deseja descarregar. Tem a opção de descarregar camadas recortadas em formato raster GeoTIFF ou formato de ficheiro de imagem PNG.
 
@@ -63,8 +63,6 @@ Para recortar um conjunto de dados para a sua área de interesse e descarregar:
 	b.	É adicionado um pequeno buffer à caixa delimitadora, o que aumentará ligeiramente a área do raster recortado. Isto ajuda a garantir que quaisquer incongruências entre o limite da área de interesse usado no UNBL e o ficheiro de limite oficial que possa desejar usar não resultem em perda de dados. Isto assume que as diferenças são potencialmente pequenas. Se este não for o caso, por favor contacte-nos em <support@unbiodiversitylab.org> para assistência.
 
 	c.	*Nota*: no caso de descarregar GeoTIFFs, estes são dados brutos e não incluirão informação de estilo.
-
-	![Formulário de recorte e exportação com o seletor de camada, a opção PNG ou GeoTIFF e 'DOWNLOAD' destacados](images/viewing-04.png)
 
 5.	Os dados GeoTIFF descarregados podem ser abertos em qualquer software SIG para análise adicional.
 

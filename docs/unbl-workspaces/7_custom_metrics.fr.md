@@ -1,5 +1,5 @@
 ---
-source_rev: ceb86007fb719d66a618e5100a31b5903c97bb94
+source_rev: 0d1f5fa1807a466dcaee154162525989367ce275
 translation_status: machine
 ---
 
@@ -208,12 +208,12 @@ Pour consulter vos métriques personnalisées :
 
 	![Recherche du Bhoutan dans l'onglet PLACES filtrée par le type de lieu Country](images/custom-metrics-18.png){style="width:400px !important" }
 
-3. Si la plateforme publique UNBL et/ou d'autres espaces de travail sont actifs en même temps que votre propre espace de travail, vous devrez peut-être sélectionner le tableau de bord contenant vos métriques personnalisées. Dans ce cas, un menu déroulant apparaîtra avec une liste de tableaux de bord et les espaces de travail associés de chaque tableau de bord. Sélectionnez votre tableau de bord dans le menu déroulant.
+3. Trouvez votre tableau de bord dans le panneau de gauche. Si la plateforme publique UNBL ou d'autres espaces de travail sont actifs en même temps que le vôtre, les tableaux de bord du lieu s'affichent les uns après les autres, et une rangée de boutons en haut du panneau indique leurs noms. Cliquez sur le nom de votre tableau de bord dans cette rangée pour y accéder directement. Un tableau de bord provenant d'un espace de travail autre que la plateforme publique UNBL affiche le nom de l'espace de travail après son propre nom, par exemple **Bhutan custom metrics • undp**.
 
 	!!! note
-		Si les métriques personnalisées de votre tableau de bord ne chevauchent pas le lieu activé, votre tableau de bord n'apparaîtra pas dans le menu déroulant.
+		Si les métriques personnalisées de votre tableau de bord ne chevauchent pas le lieu activé, votre tableau de bord ne s'affichera pas pour ce lieu.
 
-	![Menu déroulant Dashboard pour le Bhoutan listant les tableaux de bord disponibles et leurs espaces de travail](images/custom-metrics-19.png){style="width:400px !important" }
+	![Panneau du lieu Bhoutan avec la rangée de boutons des tableaux de bord mise en évidence, dont Bhutan custom metrics • undp](images/custom-metrics-19.png){style="width:400px !important" }
 
 4. Les métriques personnalisées ne sont calculées que lorsque vous le demandez. La première fois qu'une métrique personnalisée est affichée pour un lieu, son widget indique *Cette métrique n'a pas encore été calculée pour ce lieu.* (« This metric has not been calculated for this place yet. »). Cliquez sur le bouton **CALCULER LA MÉTRIQUE** (CALCULATE METRIC) dans chaque widget que vous souhaitez consulter.
 
