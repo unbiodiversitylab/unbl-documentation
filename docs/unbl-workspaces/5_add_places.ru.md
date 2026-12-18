@@ -1,5 +1,5 @@
 ---
-source_rev: 1e4f4c2fe9ae794c085c1ca8af1163701217e0f2
+source_rev: f82db295c1b5a17087aebff964af35df218cbf65
 translation_status: machine
 ---
 # Добавление мест в ваше рабочее пространство и просмотр динамических показателей
