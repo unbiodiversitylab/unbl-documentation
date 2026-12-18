@@ -88,7 +88,7 @@ UNBL's standard dynamic metrics become automatically available for your place as
 	
 3.	Click the toggle button on ![Toggle on](images/icons/toggle-on.png){.inline-icon} next to any specific metric if you want to view this dataset on the map. Click on the toggle button again or the ![Close](images/icons/cross.png){.inline-icon} icon in the layer legend to remove this dataset from the map view. You can also click a dashboard's title to hide its metrics, and click it again to show them.
 
-	![Global Land Cover toggle and legend close icon highlighted, layer on map](images/add-places-10.png)
+	![Global Land Cover toggle, Metrics dashboard title and legend close icon highlighted, layer on map](images/add-places-10.png)
 	
 4.	Click on the ![Information](images/icons/info.png){.inline-icon} icon in the metric widget or in the layer legend (if you have a dataset toggled on) to view layer info. The info pages provide a brief description of the data, related paper(s) to read, raw data to download (if freely available) and licence specifications.
 

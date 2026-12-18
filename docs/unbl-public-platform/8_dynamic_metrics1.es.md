@@ -65,7 +65,7 @@ Para ver estas métricas en el UN Biodiversity Lab:
 
 3. Active el botón ![Interruptor activado](images/icons/toggle-on-icon.png){.inline-icon} junto a cualquier métrica específica si desea ver este conjunto de datos en el mapa. Haga clic de nuevo en el botón de activación o en el icono de eliminar conjunto de datos de la leyenda para borrar la pantalla.
 
-	![Métricas de Colombia con la fila de botones de tableros («Métricas», «Indicadores de Cabecera», «Métricas marinas»), el botón de activación de «Cambio en la Cobertura del Suelo Global» y el icono de eliminar de la leyenda resaltados](images/dynamic-metrics1-01.png)
+	![Métricas de Colombia con la fila de botones de tableros («Métricas», «Indicadores de Cabecera», «Métricas marinas»), el botón de activación de «Cobertura del Suelo Global» y el icono de eliminar de la leyenda resaltados](images/dynamic-metrics1-01.png)
 	
 4. Haga clic en el ![Información](images/icons/info-icon.png){.inline-icon} icono para ver la información del conjunto de datos. Las páginas de información proporcionan una breve descripción de los datos, documentos relacionados para leer, datos sin procesar para descargar (si están disponibles gratuitamente) y especificaciones de la licencia.
 

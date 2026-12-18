@@ -52,7 +52,7 @@ Pour découper un jeu de données selon votre zone d'intérêt et le télécharg
 
 2.	Cliquez sur l'icône ![Plus d'options (trois points)](images/icons/ellipsis.png){.inline-icon} à droite du nom du lieu et cliquez sur **Découper et exporter des couches**.
 
-	![Panneau du lieu Colombie avec le menu des points de suspension ouvert et l'option « Couper et exporter les couches »](images/viewing-03.png)
+	![Panneau du lieu Colombie avec le menu des points de suspension ouvert et l'option « Découper et exporter des couches »](images/viewing-03.png)
 
 3.	Tapez le nom ou sélectionnez le jeu de données que vous souhaitez télécharger. Si les données contiennent des couches couvrant plusieurs années/catégories, sélectionnez l'année/catégorie que vous souhaitez télécharger. Vous avez la possibilité de télécharger des couches découpées au format raster GeoTIFF ou au format de fichier image PNG.
 

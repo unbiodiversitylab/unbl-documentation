@@ -51,7 +51,7 @@ Para recortar un conjunto de datos a su área de interés y descargar:
 
 2.	Haga clic en el icono ![Más opciones (tres puntos)](images/icons/ellipsis.png){.inline-icon} a la derecha del nombre del lugar y haga clic en **Recortar y exportar capas**.
 
-	![Panel del lugar Colombia con el menú de puntos suspensivos abierto y la opción 'Clip and Export Layers'](images/viewing-03.png)
+	![Panel del lugar Colombia con el menú de puntos suspensivos abierto y la opción 'Recortar y exportar capas'](images/viewing-03.png)
 
 3.	Escriba el nombre o seleccione el conjunto de datos que desea descargar. Si los datos contienen capas que cubren múltiples años/categorías, seleccione el año/categoría que desea descargar. Tiene la opción de descargar capas recortadas en formato ráster GeoTIFF o formato de archivo de imagen PNG.
 

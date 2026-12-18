@@ -65,7 +65,7 @@ Para visualizar estas métricas no UN Biodiversity Lab:
 
 3.	Ative o botão de alternância ![Interruptor ligado](images/icons/toggle-on-icon.png){.inline-icon} ao lado de qualquer métrica específica se quiser visualizar este conjunto de dados no mapa. Clique no botão de alternância novamente ou no ícone de remover conjunto de dados na legenda para limpar o ecrã.
 
-	![Métricas da Colômbia com a fila de botões dos painéis ('Métricas', 'Indicadores de Referência', 'Métricas marinhas'), o botão de alternância de 'Mudança na cobertura terrestre' e o ícone de remover da legenda destacados](images/dynamic-metrics1-01.png)
+	![Métricas da Colômbia com a fila de botões dos painéis ('Métricas', 'Indicadores de Referência', 'Métricas marinhas'), o botão de alternância de 'Cobertura terrestre global' e o ícone de remover da legenda destacados](images/dynamic-metrics1-01.png)
 
 4.  Clique no ícone ![Informações](images/icons/info-icon.png){.inline-icon} para visualizar informações do conjunto de dados. As páginas de informações fornecem uma breve descrição dos dados, artigo relacionado para leitura, dados brutos para descarregar (se disponíveis gratuitamente) e especificações de licença.
 

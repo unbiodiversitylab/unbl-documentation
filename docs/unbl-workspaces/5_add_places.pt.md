@@ -93,11 +93,11 @@ As métricas dinâmicas padrão do UNBL tornam-se automaticamente disponíveis p
 
 3.	Ative o botão de alternância ![Interruptor ligado](images/icons/toggle-on.png){.inline-icon} ao lado de qualquer métrica específica se quiser ver este conjunto de dados no mapa. Clique no botão de alternância novamente ou no ícone ![Fechar](images/icons/cross.png){.inline-icon} na legenda da camada para remover este conjunto de dados da vista do mapa. Também pode clicar no título de um painel para ocultar as respetivas métricas e voltar a clicar para as mostrar.
 
-	![Botão de alternância da métrica Global Land Cover e ícone de fechar da legenda destacados, com a camada no mapa](images/add-places-10.png)
+	![Botão de alternância da métrica Cobertura terrestre global, título do painel Métricas e ícone de fechar da legenda destacados, com a camada no mapa](images/add-places-10.png)
 
 4.	Clique no ícone ![Informações](images/icons/info.png){.inline-icon} no widget de métricas ou na legenda da camada (se tiver um conjunto de dados alternado) para ver a informação da camada. As páginas de informação fornecem uma breve descrição dos dados, artigos relacionados para ler, dados brutos para descarregar (se disponíveis gratuitamente) e especificações de licença.
 
-	![Ícone de informação da métrica Global Land Cover destacado, abrindo a janela de informação da camada](images/add-places-11.png)
+	![Ícone de informação da métrica Cobertura terrestre global destacado, abrindo a janela de informação da camada](images/add-places-11.png)
 
 5.	Para descarregar dados de resumo para a métrica em formato .csv, .tsv ou .json, clique no ícone ![Descarregar](images/icons/download.png){.inline-icon}. Pode então escolher se descarrega dados de resumo para o seu diretório local em formato de valores separados por vírgulas, valores separados por tabulações ou formato .json. Também pode descarregar os dados de links de fonte nas páginas de informação da camada.
 

@@ -50,9 +50,9 @@ Para recortar um conjunto de dados para a sua área de interesse e descarregar:
 
 1.	Clique no separador **PLACES** e selecione o seu lugar de interesse.
 
-2.	Clique no ícone ![Mais opções (três pontos)](images/icons/ellipsis.png){.inline-icon} à direita do nome do lugar e clique em **Clip and Export Layers**.
+2.	Clique no ícone ![Mais opções (três pontos)](images/icons/ellipsis.png){.inline-icon} à direita do nome do lugar e clique em **Recortar e Exportar Camadas**.
 
-	![Painel do lugar Colômbia com o menu de reticências aberto e a opção 'Clip and Export Layers'](images/viewing-03.png)
+	![Painel do lugar Colômbia com o menu de reticências aberto e a opção 'Recortar e Exportar Camadas'](images/viewing-03.png)
 
 3.	Escreva o nome ou selecione o conjunto de dados que deseja descarregar. Se os dados contêm camadas cobrindo múltiplos anos/categorias, selecione o ano/categoria que deseja descarregar. Tem a opção de descarregar camadas recortadas em formato raster GeoTIFF ou formato de ficheiro de imagem PNG.
 

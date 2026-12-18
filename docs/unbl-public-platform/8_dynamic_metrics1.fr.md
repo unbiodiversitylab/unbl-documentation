@@ -66,7 +66,7 @@ Pour consulter ces indicateurs sur le UN Biodiversity Lab :
 
 3. Activez le bouton ![Interrupteur activé](images/icons/toggle-on-icon.png){.inline-icon} à côté d'une mesure spécifique si vous souhaitez afficher cet ensemble de données sur la carte. Cliquez à nouveau sur le bouton ou sur l'icône de suppression de l'ensemble de données dans la légende pour effacer l'écran.
 
-	![Indicateurs de la Colombie avec la rangée de boutons des tableaux de bord (Métriques, Indicateurs Phares, Métriques marines), le bouton de Changement de la couverture terrestre et l'icône de suppression de la légende mis en évidence](images/dynamic-metrics1-01.png)
+	![Indicateurs de la Colombie avec la rangée de boutons des tableaux de bord (Métriques, Indicateurs Phares, Métriques marines), le bouton de Couverture terrestre mondiale et l'icône de suppression de la légende mis en évidence](images/dynamic-metrics1-01.png)
 
 4. Cliquez sur l'icône ![Informations](images/icons/info-icon.png){.inline-icon} pour afficher les informations relatives à l'ensemble de données. Les pages d'informations fournissent une brève description des données, des articles connexes à lire, des données brutes à télécharger (si elles sont disponibles gratuitement) et les spécifications de la licence.
 

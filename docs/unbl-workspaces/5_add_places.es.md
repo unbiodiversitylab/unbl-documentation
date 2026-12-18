@@ -92,11 +92,11 @@ Las métricas dinámicas estándar de UNBL se vuelven automáticamente disponibl
 
 3.	Active el botón ![Interruptor activado](images/icons/toggle-on.png){.inline-icon} junto a cualquier métrica específica si desea ver este conjunto de datos en el mapa. Haga clic en el botón de alternancia de nuevo o en el icono ![Cerrar](images/icons/cross.png){.inline-icon} en la leyenda de la capa para eliminar este conjunto de datos de la vista del mapa. También puede hacer clic en el título de un tablero para ocultar sus métricas y volver a hacer clic para mostrarlas.
 
-	![Botón de activación de la métrica Global Land Cover e icono de cierre de la leyenda resaltados, con la capa en el mapa](images/add-places-10.png)
+	![Botón de activación de la métrica Cobertura del Suelo Global, título del tablero Métricas e icono de cierre de la leyenda resaltados, con la capa en el mapa](images/add-places-10.png)
 
 4.	Haga clic en el icono ![Información](images/icons/info.png){.inline-icon} en el widget de métricas o en la leyenda de la capa (si tiene un conjunto de datos activado) para ver la información de la capa. Las páginas de información proporcionan una breve descripción de los datos, artículos relacionados para leer, datos sin procesar para descargar (si están disponibles gratuitamente) y especificaciones de licencia.
 
-	![Icono de información de la métrica Global Land Cover resaltado, que abre la ventana de información de la capa](images/add-places-11.png)
+	![Icono de información de la métrica Cobertura del Suelo Global resaltado, que abre la ventana de información de la capa](images/add-places-11.png)
 
 5.	Para descargar datos de resumen para la métrica en formato .csv, .tsv o .json, haga clic en el icono ![Descargar](images/icons/download.png){.inline-icon}. Luego puede elegir si descargar datos de resumen a su directorio local en formato de valores separados por comas, valores separados por tabulaciones o formato .json. También puede descargar los datos desde enlaces de fuente en las páginas de información de la capa.
 

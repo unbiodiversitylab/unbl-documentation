@@ -61,7 +61,7 @@ To view these metrics on UN Biodiversity Lab:
 
 3.	Click the toggle button on ![Toggle on](images/icons/toggle-on-icon.png){.inline-icon} next to any specific metric if you want to view this dataset on the map. Click on the toggle button again or the remove dataset icon on the legend to clear the screen. 
 
-	![Colombia metrics with the row of dashboard buttons (Metrics, Headline Indicators, Marine metrics), the Land Cover Change toggle and the legend remove icon highlighted](images/dynamic-metrics1-01.png)
+	![Colombia metrics with the row of dashboard buttons (Metrics, Headline Indicators, Marine metrics), the Global Land Cover toggle and the legend remove icon highlighted](images/dynamic-metrics1-01.png)
 	
 4.  Click on the ![Information](images/icons/info-icon.png){.inline-icon} icon to view dataset info. The info pages provide a brief description of the data, related paper to read, raw data to download (if freely available) and licence specifications.  
 

@@ -93,11 +93,11 @@ Les métriques dynamiques standard du UNBL deviennent automatiquement disponible
 
 3.	Activez le bouton bascule ![Interrupteur activé](images/icons/toggle-on.png){.inline-icon} à côté de n'importe quelle métrique spécifique si vous souhaitez visualiser ce jeu de données sur la carte. Cliquez à nouveau sur le bouton bascule ou sur l'icône ![Fermer](images/icons/cross.png){.inline-icon} dans la légende de la couche pour supprimer ce jeu de données de la vue cartographique. Vous pouvez également cliquer sur le titre d'un tableau de bord pour masquer ses métriques, puis cliquer à nouveau pour les afficher.
 
-	![Bouton bascule de la métrique Global Land Cover et icône de fermeture de la légende en surbrillance, couche affichée sur la carte](images/add-places-10.png)
+	![Bouton bascule de la métrique Couverture terrestre mondiale, titre du tableau de bord Métriques et icône de fermeture de la légende en surbrillance, couche affichée sur la carte](images/add-places-10.png)
 
 4.	Cliquez sur l'icône ![Informations](images/icons/info.png){.inline-icon} dans le widget de métrique ou dans la légende de la couche (si vous avez un jeu de données activé) pour visualiser les informations de la couche. Les pages d'information fournissent une brève description des données, les articles scientifiques connexes à lire, les données brutes à télécharger (si disponibles gratuitement) et les spécifications de licence.
 
-	![Icône d'information de la métrique Global Land Cover en surbrillance, ouvrant la fenêtre d'informations de la couche](images/add-places-11.png)
+	![Icône d'information de la métrique Couverture terrestre mondiale en surbrillance, ouvrant la fenêtre d'informations de la couche](images/add-places-11.png)
 
 5.	Pour télécharger les données récapitulatives de la métrique au format .csv, .tsv ou .json, cliquez sur l'icône ![Télécharger](images/icons/download.png){.inline-icon}. Vous pouvez ensuite choisir de télécharger les données récapitulatives dans votre répertoire local au format valeurs séparées par des virgules, valeurs séparées par des tabulations ou .json. Vous pouvez également télécharger les données à partir des liens sources dans les pages d'information de la couche.
 
