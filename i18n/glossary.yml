@@ -99,6 +99,16 @@ terms:
     fr: découper
     pt: recortar
     ru: вырезать
+  - en: UNBL assistant
+    es: asistente UNBL
+    fr: assistant UNBL
+    pt: assistente UNBL
+    ru: помощник UNBL
+    note: >-
+      The AI chat on the map, named as the app names it: "UNBL" after the noun,
+      with no "de"/"do"/"du". Capitalized only as a window title or at the start
+      of a sentence (Asistente UNBL, Assistant UNBL, Assistente UNBL, Помощник
+      UNBL).
   - en: admin interface
     es: interfaz de administración
     fr: interface d'administration

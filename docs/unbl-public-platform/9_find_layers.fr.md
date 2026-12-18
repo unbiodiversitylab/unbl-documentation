@@ -1,11 +1,13 @@
 ---
-source_rev: 2b08d6d588c4fd072f20fae8c4ab7654ddb3721b
+source_rev: 932b318245de189f052e288f2b79683113fcf515
 translation_status: machine
 ---
 
 # Comment trouver des ensembles de données supplémentaires pour mon pays ?
 
 Les données du UN Biodiversity Lab comprennent les meilleurs ensembles de données mondiaux disponibles liés à la nature et au bien-être humain, allant de la biodiversité aux services écosystémiques, en passant par les données socio-économiques. Nous incluons également des ensembles de données régionaux lorsque cela est recommandé par les utilisateurs du UN Biodiversity Lab. Vous pouvez consulter les ensembles de données du UN Biodiversity Lab à l'échelle mondiale ou dans une zone qui vous intéresse.
+
+Si vous ne savez pas exactement de quel ensemble de données vous avez besoin, vous pouvez aussi le décrire avec vos propres mots à l'assistant UNBL. Voir [Trouver des ensembles de données avec l'assistant UNBL](#find-datasets-with-the-unbl-assistant).
 
 !!! note
 	Nous faisons référence à la fois aux ensembles de données et aux couches de données dans ce guide et sur le UNBL. Chaque ensemble de données peut contenir une ou plusieurs couches de données.
@@ -73,3 +75,43 @@ Le regroupement par catégorie est utile lorsque vous ne connaissez pas le nom d
 
 !!! note
     Un ensemble de données peut appartenir à plusieurs catégories et donc apparaître sous plusieurs titres. La somme des nombres affichés à côté des titres peut donc dépasser le nombre total d'ensembles de données.
+
+## Trouver des ensembles de données avec l'assistant UNBL {#find-datasets-with-the-unbl-assistant}
+
+L'assistant UNBL est un chat basé sur l'IA qui recommande des ensembles de données du catalogue du UN Biodiversity Lab. Décrivez avec vos propres mots les données dont vous avez besoin : l'assistant vous suggère les ensembles de données adaptés et vous explique comment les utiliser. C'est utile lorsque vous ne connaissez pas le nom d'un ensemble de données ou la catégorie à laquelle il appartient. Vous pouvez aussi lui demander comment utiliser le UN Biodiversity Lab.
+
+1.	Ouvrez l'assistant de l'une des deux façons suivantes :
+
+    - Dans l'onglet **DONNÉES**, cliquez sur ![Assistant](images/icons/assistant-icon.png){.inline-icon} à droite de la zone de recherche.
+    - Cliquez sur le bouton de chat ![Chat](images/icons/chat-icon.png){.inline-icon} dans le coin inférieur droit de la carte, à côté des boutons de zoom.
+
+	La fenêtre **Assistant UNBL** s'ouvre à droite de la carte, avec quelques exemples de questions.
+
+	![Onglet DONNÉES et fenêtre Assistant UNBL ouverte avec des exemples de questions ; le bouton de l'assistant dans la zone de recherche et le bouton de chat de la carte mis en évidence](images/find-layers-06.png){ style="width:80%" }
+
+2.	Saisissez votre question dans la zone en haut de la fenêtre, par exemple « Quels jeux de données montrent la déforestation dans les aires protégées ? ». Appuyez sur Entrée ou cliquez sur la flèche à droite de la zone. L'assistant répond dans la langue dans laquelle votre question est rédigée.
+
+3.	La réponse s'affiche au bout de quelques secondes. Si votre question est très large, l'assistant peut d'abord vous poser une ou deux questions courtes pour la préciser. Saisissez votre réponse dans la même zone.
+
+4.	La réponse commence par un bref résumé, puis énumère les ensembles de données recommandés. Pour chacun d'eux, elle indique :
+
+    - dans quelle mesure il répond à votre question : **Correspondance exacte**, **Correspondance partielle** ou **Connexe**
+    - ce que montre l'ensemble de données et comment l'utiliser pour votre question
+    - les limites à garder à l'esprit, en texte gris
+
+	À la fin, l'assistant peut suggérer d'autres ensembles de données qui abordent votre question sous un autre angle.
+
+	![Réponse de l'Assistant UNBL à une question sur la déforestation dans les aires protégées : Perte de couverture arboriculaire et Aires Protégées Terrestres WDPCA, tous deux marqués Correspondance exacte, chacun avec une icône d'informations et un bouton bascule](images/find-layers-07.png){ width="300" }
+
+5.	Cliquez sur le bouton bascule ![Interrupteur désactivé](images/icons/toggle-off-icon.png){.inline-icon} à côté du nom d'un ensemble de données pour le charger sur la carte, ou cliquez sur ![Informations](images/icons/info-icon.png){.inline-icon} pour d'abord en savoir plus sur l'ensemble de données.
+
+6.	Pour affiner ou élargir les résultats, posez une question complémentaire dans la même conversation : l'assistant tient compte de vos questions précédentes. Pour poser une question sur un autre sujet, cliquez sur le bouton **Nouvelle conversation** en haut de la fenêtre.
+
+!!! note
+    L'assistant UNBL est encore en version **BÊTA**. Ses réponses sont générées par l'IA et peuvent contenir des inexactitudes : vérifiez donc les informations de chaque ensemble de données recommandé avant de l'utiliser. L'assistant recommande uniquement des ensembles de données du catalogue public du UN Biodiversity Lab, et non des données des espaces de travail sécurisés.
+
+!!! important
+    Avant d'utiliser l'assistant, lisez les **Conditions d'utilisation, Politique de confidentialité et Avertissement**, accessibles par le lien situé sous la zone de question. N'incluez dans vos questions aucune information personnelle vous concernant ou concernant d'autres personnes.
+
+!!! tip
+    Vous pouvez utiliser l'assistant sans vous connecter, dans la limite d'un certain nombre de questions par jour. [Connectez-vous](1_register.md) pour poser davantage de questions et pour rouvrir vos conversations précédentes avec le bouton **Historique des conversations** en haut de la fenêtre.

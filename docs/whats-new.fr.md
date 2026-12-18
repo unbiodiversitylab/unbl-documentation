@@ -1,5 +1,5 @@
 ---
-source_rev: 0d1f5fa1807a466dcaee154162525989367ce275
+source_rev: 932b318245de189f052e288f2b79683113fcf515
 translation_status: machine
 ---
 
@@ -12,6 +12,7 @@ Modifications récentes de ce guide de l'utilisateur. Pour toute question, écri
 
 ## Décembre 2026
 
+- **Assistant UNBL** : une nouvelle section explique comment décrire avec vos propres mots les données dont vous avez besoin à l'assistant UNBL basé sur l'IA, qui recommande des ensembles de données du catalogue et explique comment les utiliser. Voir [Comment trouver des ensembles de données supplémentaires pour mon pays ?](unbl-public-platform/9_find_layers.md#find-datasets-with-the-unbl-assistant)
 - **Tableaux de bord** : les tableaux de bord d'un lieu s'affichent désormais les uns après les autres dans le panneau de gauche, plutôt que dans un menu **Tableau de bord**, et une rangée de boutons en haut vous mène directement à chacun. Les métriques ne se replient plus une par une : cliquez sur le titre d'un tableau de bord pour le fermer ou l'ouvrir. Voir [Quelles métriques dynamiques sont disponibles pour mon pays ?](unbl-public-platform/8_dynamic_metrics1.md) et [Ajouter vos propres métriques personnalisées](unbl-workspaces/7_custom_metrics.md).
 - **Accès depuis ArcGIS Pro** (espaces de travail) : les membres d'un espace de travail peuvent désormais connecter ArcGIS Pro au catalogue STAC d'UNBL et ajouter des rasters UNBL à leurs cartes. Consultez [Accéder aux données UNBL dans ArcGIS Pro (STAC)](unbl-workspaces/10_stac_arcgis_pro.md).
 - **Métriques personnalisées** (espaces de travail) : cliquer sur **CALCULER LA MÉTRIQUE** (CALCULATE METRIC) est désormais une étape à part entière, avec une capture d'écran du bouton, et les captures d'écran des widgets montrent la vue cartographique actuelle. Voir [Ajouter vos propres métriques personnalisées](unbl-workspaces/7_custom_metrics.md).

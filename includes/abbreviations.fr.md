@@ -10,6 +10,7 @@
 *[FAO]: Organisation des Nations Unies pour l'alimentation et l'agriculture
 *[GEE]: Google Earth Engine
 *[GIS]: Système d'information géographique
+*[IA]: Intelligence artificielle
 *[ISO3]: Code pays ISO 3166 à trois lettres
 *[IUCN]: Union internationale pour la conservation de la nature
 *[KMGBF]: Cadre mondial de la biodiversité de Kunming-Montréal

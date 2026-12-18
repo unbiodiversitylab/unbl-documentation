@@ -19,6 +19,10 @@ Add an entry under **Unreleased** in the same PR as your change. Group entries a
   as a separate language (#43).
 
 ### Content
+- UNBL assistant: a new section, Find datasets with the UNBL assistant, on the find
+  datasets page, with two new screenshots of the assistant in all five languages and two
+  new inline icons. AI is added to the acronym tooltips, and the assistant's name in each
+  language to the glossary.
 - Place panel dashboards (#88): the custom metrics, dynamic metrics and add places pages
   describe a place's dashboards listed one after another, with the row of dashboard
   buttons in place of the Dashboard menu (all five languages). Their screenshots of the
